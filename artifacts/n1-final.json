@@ -1,0 +1,147 @@
+[
+ {
+  "model": "qwen3.5:4b",
+  "n": 40,
+  "right": 40,
+  "cost_rub": 0.2472,
+  "rub_per_correct": 0.00618,
+  "tasks": {
+   "extract": {
+    "right": 10,
+    "rub": 0.0299,
+    "rub_per_correct": 0.00299
+   },
+   "rag": {
+    "right": 10,
+    "rub": 0.0673,
+    "rub_per_correct": 0.00673
+   },
+   "sum": {
+    "right": 10,
+    "rub": 0.0244,
+    "rub_per_correct": 0.00244
+   },
+   "code": {
+    "right": 10,
+    "rub": 0.1256,
+    "rub_per_correct": 0.01256
+   }
+  }
+ },
+ {
+  "model": "qwen3:8b",
+  "n": 40,
+  "right": 40,
+  "cost_rub": 0.3057,
+  "rub_per_correct": 0.00764,
+  "tasks": {
+   "extract": {
+    "right": 10,
+    "rub": 0.0365,
+    "rub_per_correct": 0.00365
+   },
+   "rag": {
+    "right": 10,
+    "rub": 0.0519,
+    "rub_per_correct": 0.00519
+   },
+   "sum": {
+    "right": 10,
+    "rub": 0.0418,
+    "rub_per_correct": 0.00418
+   },
+   "code": {
+    "right": 10,
+    "rub": 0.1755,
+    "rub_per_correct": 0.01755
+   }
+  }
+ },
+ {
+  "model": "mannix/hermes-3-llama-3.1-8b:q6_k",
+  "n": 40,
+  "right": 38,
+  "cost_rub": 0.5419,
+  "rub_per_correct": 0.01426,
+  "tasks": {
+   "extract": {
+    "right": 9,
+    "rub": 0.0406,
+    "rub_per_correct": 0.00451
+   },
+   "rag": {
+    "right": 10,
+    "rub": 0.1025,
+    "rub_per_correct": 0.01025
+   },
+   "sum": {
+    "right": 9,
+    "rub": 0.1113,
+    "rub_per_correct": 0.01236
+   },
+   "code": {
+    "right": 10,
+    "rub": 0.2875,
+    "rub_per_correct": 0.02875
+   }
+  }
+ },
+ {
+  "model": "qwen3.5:9b",
+  "n": 40,
+  "right": 40,
+  "cost_rub": 0.5864,
+  "rub_per_correct": 0.01466,
+  "tasks": {
+   "extract": {
+    "right": 10,
+    "rub": 0.0335,
+    "rub_per_correct": 0.00335
+   },
+   "rag": {
+    "right": 10,
+    "rub": 0.0931,
+    "rub_per_correct": 0.00931
+   },
+   "sum": {
+    "right": 10,
+    "rub": 0.0504,
+    "rub_per_correct": 0.00504
+   },
+   "code": {
+    "right": 10,
+    "rub": 0.4094,
+    "rub_per_correct": 0.04094
+   }
+  }
+ },
+ {
+  "model": "qwen3:14b",
+  "n": 40,
+  "right": 40,
+  "cost_rub": 0.6797,
+  "rub_per_correct": 0.01699,
+  "tasks": {
+   "extract": {
+    "right": 10,
+    "rub": 0.0252,
+    "rub_per_correct": 0.00252
+   },
+   "rag": {
+    "right": 10,
+    "rub": 0.0518,
+    "rub_per_correct": 0.00518
+   },
+   "sum": {
+    "right": 10,
+    "rub": 0.0714,
+    "rub_per_correct": 0.00714
+   },
+   "code": {
+    "right": 10,
+    "rub": 0.5313,
+    "rub_per_correct": 0.05313
+   }
+  }
+ }
+]

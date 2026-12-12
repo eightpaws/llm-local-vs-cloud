@@ -1,0 +1,679 @@
+{
+ "card": "N18",
+ "date": "2026-12-12 17:22",
+ "model": "bge-reranker-v2-m3",
+ "device": "cpu",
+ "threads": 16,
+ "n": 60,
+ "cands": 20,
+ "load_s": 6.9,
+ "hit1_before": 44,
+ "hit1_after": 48,
+ "hit5_before": 49,
+ "hit1_before_pct": 73.3,
+ "hit1_after_pct": 80.0,
+ "rerank_p50_s": 0.03,
+ "rerank_p95_s": 0.03,
+ "rows": [
+  {
+   "i": 0,
+   "q": "Сколько стоит Набор фиалок Махровый 8?",
+   "before1": "product:2196",
+   "after1": "product:2196",
+   "gold": [
+    "product:2196"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 1,
+   "q": "Гортензия Зорро Блу есть в наличии?",
+   "before1": "product:4512",
+   "after1": "product:4512",
+   "gold": [
+    "product:4512"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 2,
+   "q": "Какой артикул у товара Фиалка Circus Blue, укорененный?",
+   "before1": "product:2707",
+   "after1": "product:2707",
+   "gold": [
+    "product:2707"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 3,
+   "q": "Расскажи про Пион Касабланка",
+   "before1": "product:5106",
+   "after1": "product:5106",
+   "gold": [
+    "product:5106"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 4,
+   "q": "Сколько стоит Гортензия Литл Спуки?",
+   "before1": "product:4947",
+   "after1": "product:4947",
+   "gold": [
+    "product:4947"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 5,
+   "q": "Фиалка Raspberry Rampage, укорененный есть в наличии?",
+   "before1": "product:2715",
+   "after1": "product:2715",
+   "gold": [
+    "product:2715"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 6,
+   "q": "Какой артикул у товара Горец Палитра художника?",
+   "before1": "product:2280",
+   "after1": "product:2280",
+   "gold": [
+    "product:2280"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 7,
+   "q": "Расскажи про Гортензия Полар Бир (Полярный медведь)",
+   "before1": "product:2653",
+   "after1": "product:2653",
+   "gold": [
+    "product:2653"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 8,
+   "q": "Сколько стоит Адениум, Мультипрививка 16?",
+   "before1": "product:4637",
+   "after1": "product:4637",
+   "gold": [
+    "product:4637"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 9,
+   "q": "Фиалка ЕК-Вечерний Наряд есть в наличии?",
+   "before1": "product:2025",
+   "after1": "product:2025",
+   "gold": [
+    "product:2025"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 10,
+   "q": "Какой артикул у товара Фиалка Raspberry Rampage, стартер?",
+   "before1": "product:2927",
+   "after1": "product:2927",
+   "gold": [
+    "product:2927"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 11,
+   "q": "Расскажи про Шлюмбергера",
+   "before1": "product:3414",
+   "after1": "product:3414",
+   "gold": [
+    "product:3414"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 12,
+   "q": "Сколько стоит Бересклет, Голден Харлеквин?",
+   "before1": "product:3326",
+   "after1": "product:3326",
+   "gold": [
+    "product:3326"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 13,
+   "q": "Фиалка ЛЕ-Злата есть в наличии?",
+   "before1": "product:4553",
+   "after1": "product:4553",
+   "gold": [
+    "product:4553"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 14,
+   "q": "Какой артикул у товара Фиалка Ma&#8217;s Winter Moon?",
+   "before1": "product:2408",
+   "after1": "product:2408",
+   "gold": [
+    "product:2408"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 15,
+   "q": "Расскажи про Фиалка АВ-Прелестница, укорененный",
+   "before1": "product:3504",
+   "after1": "product:3504",
+   "gold": [
+    "product:3504"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 16,
+   "q": "Сколько стоит Фиалка Нил-Шамаханская Царица,укоренный?",
+   "before1": "product:3553",
+   "after1": "product:3553",
+   "gold": [
+    "product:3553"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 17,
+   "q": "Хоста Brim Cap есть в наличии?",
+   "before1": "product:2349",
+   "after1": "product:2349",
+   "gold": [
+    "product:2349"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 18,
+   "q": "Какой артикул у товара Набор фиалок Каемчатый12?",
+   "before1": "product:2168",
+   "after1": "product:2168",
+   "gold": [
+    "product:2168"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 19,
+   "q": "Расскажи про Гортензия Даймонд Руж",
+   "before1": "product:3021",
+   "after1": "product:3021",
+   "gold": [
+    "product:3021"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 20,
+   "q": "Сколько стоит Адениум Gypsophila, 1?",
+   "before1": "product:4250",
+   "after1": "product:4250",
+   "gold": [
+    "product:4250"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 21,
+   "q": "Бугенвиллия Panda,взрослое есть в наличии?",
+   "before1": "product:4839",
+   "after1": "product:4839",
+   "gold": [
+    "product:4839"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 22,
+   "q": "Какой артикул у товара Примула Желтая высокая?",
+   "before1": "product:2269",
+   "after1": "product:2269",
+   "gold": [
+    "product:2269"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 23,
+   "q": "Расскажи про Ирис Kissing Circle",
+   "before1": "product:2541",
+   "after1": "product:2541",
+   "gold": [
+    "product:2541"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 24,
+   "q": "Сколько стоит Пион Корнелия Шейлор?",
+   "before1": "product:5111",
+   "after1": "product:5111",
+   "gold": [
+    "product:5111"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 25,
+   "q": "Набор фиалок Каемчатый 8 детки есть в наличии?",
+   "before1": "product:2975",
+   "after1": "product:2975",
+   "gold": [
+    "product:2975"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 26,
+   "q": "Какой артикул у товара Фиалка РС-Тайный Знак, детка?",
+   "before1": "product:3050",
+   "after1": "product:3050",
+   "gold": [
+    "product:3050"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 27,
+   "q": "Расскажи про Фиалка Emergency",
+   "before1": "product:1995",
+   "after1": "product:1995",
+   "gold": [
+    "product:1995"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 28,
+   "q": "Сколько стоит Фиалка Р-гори гори ясно,укорененный?",
+   "before1": "product:4903",
+   "after1": "product:4903",
+   "gold": [
+    "product:4903"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 29,
+   "q": "Адениум KO 24 есть в наличии?",
+   "before1": "product:4624",
+   "after1": "product:4624",
+   "gold": [
+    "product:4624"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 30,
+   "q": "Какой артикул у товара Фиалка ЕК-Сибирская Царевна, укорененный?",
+   "before1": "product:2828",
+   "after1": "product:2828",
+   "gold": [
+    "product:2828"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 31,
+   "q": "Расскажи про Фиалка Ян-Каприз",
+   "before1": "product:3461",
+   "after1": "product:3461",
+   "gold": [
+    "product:3461"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 32,
+   "q": "Сколько стоит Адениум привитый Та2?",
+   "before1": "product:4074",
+   "after1": "product:4074",
+   "gold": [
+    "product:4074"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 33,
+   "q": "Фиалка ЕК-Красный Бархат есть в наличии?",
+   "before1": "product:2018",
+   "after1": "product:2018",
+   "gold": [
+    "product:2018"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 34,
+   "q": "Какой артикул у товара Гортензия Металлика?",
+   "before1": "product:5007",
+   "after1": "product:5007",
+   "gold": [
+    "product:5007"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 35,
+   "q": "Расскажи про Фиалка Reigning Beauty",
+   "before1": "product:2420",
+   "after1": "product:2420",
+   "gold": [
+    "product:2420"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 36,
+   "q": "Сколько стоит Физостегия розовая?",
+   "before1": "product:2298",
+   "after1": "product:2298",
+   "gold": [
+    "product:2298"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 37,
+   "q": "Фиалка РС-Бог Солнца есть в наличии?",
+   "before1": "product:2606",
+   "after1": "product:2606",
+   "gold": [
+    "product:2606"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 38,
+   "q": "Какой артикул у товара Морозник розовый, Т?",
+   "before1": "product:3132",
+   "after1": "product:3132",
+   "gold": [
+    "product:3132"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 39,
+   "q": "Расскажи про Фиалка Fantasy Fiesta",
+   "before1": "product:1931",
+   "after1": "product:1931",
+   "gold": [
+    "product:1931"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 40,
+   "q": "В каком регионе находится указанный индекс?",
+   "before1": "page:politika-konfidencialnosti:0",
+   "after1": "page:fotootchet-o-zakaze-1526:0",
+   "gold": [
+    "page:dostavka-i-oplata:1"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 41,
+   "q": "На какой e-mail нужно отправить претензию по качеству?",
+   "before1": "page:pretenzii-po-kachestvu:2",
+   "after1": "page:pretenzii-po-kachestvu:2",
+   "gold": [
+    "page:pretenzii-po-kachestvu:2"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 42,
+   "q": "Как посмотреть свои заказы?",
+   "before1": "page:kak-posmotret-svoi-zakazy:2",
+   "after1": "page:kak-posmotret-svoi-zakazy:2",
+   "gold": [
+    "page:kak-posmotret-svoi-zakazy:7"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 43,
+   "q": "В какие месяцы осуществляется доставка?",
+   "before1": "page:dostavka-i-oplata:1",
+   "after1": "page:kak-sdelat-zakaz:5",
+   "gold": [
+    "page:oferta:0"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 44,
+   "q": "Сколько времени есть у покупателя, чтобы направить претензию продавцу при повреждении растений?",
+   "before1": "page:pretenzii-po-kachestvu:2",
+   "after1": "page:oferta:1",
+   "gold": [
+    "page:oferta:1"
+   ],
+   "hit1_before": false,
+   "hit1_after": true
+  },
+  {
+   "i": 46,
+   "q": "Как отследить заказ?",
+   "before1": "page:kak-posmotret-svoi-zakazy:3",
+   "after1": "page:kak-posmotret-svoi-zakazy:3",
+   "gold": [
+    "page:chasto-zadavaemye-voprosy:0"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 47,
+   "q": "Какой подарок получила Валентина Кашина?",
+   "before1": "page:fotootchet-o-zakaze-1156:0",
+   "after1": "page:fotootchet-o-zakaze-1156:0",
+   "gold": [
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:10"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 48,
+   "q": "Какая минимальная сумма заказа?",
+   "before1": "page:sluzhba-zaboty:2",
+   "after1": "page:sluzhba-zaboty:2",
+   "gold": [
+    "page:instrukcija-polzovatelja:4"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 50,
+   "q": "Как подписаться на новости сайта Beautyflora.ru?",
+   "before1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+   "after1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+   "gold": [
+    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 51,
+   "q": "Какой процент скидки получит покупатель на следующий заказ?",
+   "before1": "page:fotootchet-o-zakaze-1304:1",
+   "after1": "page:akciya-fotootchet-v-socsetyax:1",
+   "gold": [
+    "page:fotootchet-o-zakaze-1545:0"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 52,
+   "q": "Сколько лет команда коллекционеров занимается выращиванием растений?",
+   "before1": "page:pochemu-vybirajut-nas:1",
+   "after1": "page:inphormacija-o-magazine:0",
+   "gold": [
+    "page:inphormacija-o-magazine:0"
+   ],
+   "hit1_before": false,
+   "hit1_after": true
+  },
+  {
+   "i": 53,
+   "q": "Как войти в личный кабинет?",
+   "before1": "page:login-i-parol-dlya-sajta-beautyflora:0",
+   "after1": "page:kak-posmotret-svoi-zakazy:1",
+   "gold": [
+    "page:kak-posmotret-svoi-zakazy:1"
+   ],
+   "hit1_before": false,
+   "hit1_after": true
+  },
+  {
+   "i": 54,
+   "q": "Где можно посмотреть свежие отзывы?",
+   "before1": "page:kak-napisat-otzyv:0",
+   "after1": "page:otzyvy-pokupatelej:0",
+   "gold": [
+    "page:otzyvy-pokupatelej:0"
+   ],
+   "hit1_before": false,
+   "hit1_after": true
+  },
+  {
+   "i": 55,
+   "q": "Какой процент скидки предоставили Татьяне Ивановне на второй заказ?",
+   "before1": "page:fotootchet-o-zakaze-1023:0",
+   "after1": "page:fotootchet-o-zakaze-1023:0",
+   "gold": [
+    "page:fotootchet-o-zakaze-1023:0"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 56,
+   "q": "Какой срок доставки был у заказа 3725?",
+   "before1": "page:kak-sdelat-zakaz:5",
+   "after1": "page:gostevaya-kniga:0",
+   "gold": [
+    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:6"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 57,
+   "q": "Сколько писем в неделю присылает Beautyflora?",
+   "before1": "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+   "after1": "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+   "gold": [
+    "page:podpishi-na-novosti-sajta-beautyfloraru:0"
+   ],
+   "hit1_before": true,
+   "hit1_after": true
+  },
+  {
+   "i": 58,
+   "q": "Как подписаться на новости магазина?",
+   "before1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+   "after1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+   "gold": [
+    "page:dostavka-i-oplata:4"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 59,
+   "q": "Какой год указан на странице отзывов?",
+   "before1": "page:otzyvy-pokupatelej:0",
+   "after1": "page:otzyvy-pokupatelej:0",
+   "gold": [
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:6"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 60,
+   "q": "Какой сайт магазина BeautyFlora?",
+   "before1": "page:instrukcija-polzovatelja:0",
+   "after1": "page:inphormacija-o-magazine:0",
+   "gold": [
+    "page:pochemu-vybirajut-nas:2"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  },
+  {
+   "i": 61,
+   "q": "В каком году написан отзыв?",
+   "before1": "page:kak-napisat-otzyv:1",
+   "after1": "page:gostevaya-kniga:7",
+   "gold": [
+    "page:otzyvy-2021g:2"
+   ],
+   "hit1_before": false,
+   "hit1_after": false
+  }
+ ]
+}

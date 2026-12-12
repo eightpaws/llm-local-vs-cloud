@@ -1,0 +1,527 @@
+{
+ "card": "G9",
+ "date": "2026-12-12",
+ "test": "те же 40 фактов НПА, что в E7, промпт и судья те же",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "provider": "routerai.ru",
+ "modes": {
+  "with_ctx": {
+   "n": 40,
+   "right": 39,
+   "acc_pct": 97.5,
+   "tokens_in": 7057,
+   "tokens_out": 2605,
+   "rub_provider_cost": 0.22573,
+   "rub_total": 0.2257,
+   "rub_per_answer": 0.00564,
+   "rub_per_correct": 0.0058,
+   "p50_s": 1.24,
+   "rows": [
+    {
+     "gold": "12",
+     "answer": "12",
+     "ok": true,
+     "sec": 1.44
+    },
+    {
+     "gold": "8",
+     "answer": "8",
+     "ok": true,
+     "sec": 1.26
+    },
+    {
+     "gold": "50",
+     "answer": "50",
+     "ok": true,
+     "sec": 1.3
+    },
+    {
+     "gold": "496",
+     "answer": "496",
+     "ok": true,
+     "sec": 2.03
+    },
+    {
+     "gold": "3",
+     "answer": "3",
+     "ok": true,
+     "sec": 1.39
+    },
+    {
+     "gold": "30",
+     "answer": "30",
+     "ok": true,
+     "sec": 1.21
+    },
+    {
+     "gold": "22",
+     "answer": "22",
+     "ok": true,
+     "sec": 1.17
+    },
+    {
+     "gold": "4",
+     "answer": "4",
+     "ok": true,
+     "sec": 1.11
+    },
+    {
+     "gold": "5",
+     "answer": "5",
+     "ok": true,
+     "sec": 1.23
+    },
+    {
+     "gold": "9",
+     "answer": "9",
+     "ok": true,
+     "sec": 1.7
+    },
+    {
+     "gold": "401",
+     "answer": "We need answer one numbe",
+     "ok": true,
+     "sec": 2.61
+    },
+    {
+     "gold": "10",
+     "answer": "10",
+     "ok": true,
+     "sec": 1.16
+    },
+    {
+     "gold": "7",
+     "answer": "7",
+     "ok": true,
+     "sec": 1.23
+    },
+    {
+     "gold": "2",
+     "answer": "2",
+     "ok": true,
+     "sec": 1.25
+    },
+    {
+     "gold": "6",
+     "answer": "6",
+     "ok": true,
+     "sec": 1.14
+    },
+    {
+     "gold": "15",
+     "answer": "15",
+     "ok": true,
+     "sec": 1.55
+    },
+    {
+     "gold": "40",
+     "answer": "40",
+     "ok": true,
+     "sec": 1.2
+    },
+    {
+     "gold": "12",
+     "answer": "12",
+     "ok": true,
+     "sec": 1.2
+    },
+    {
+     "gold": "10",
+     "answer": "10",
+     "ok": true,
+     "sec": 1.11
+    },
+    {
+     "gold": "3",
+     "answer": "3",
+     "ok": true,
+     "sec": 1.25
+    },
+    {
+     "gold": "10",
+     "answer": "10",
+     "ok": true,
+     "sec": 1.29
+    },
+    {
+     "gold": "2",
+     "answer": "2",
+     "ok": true,
+     "sec": 1.31
+    },
+    {
+     "gold": "10",
+     "answer": "10",
+     "ok": true,
+     "sec": 1.29
+    },
+    {
+     "gold": "3",
+     "answer": "3",
+     "ok": true,
+     "sec": 1.2
+    },
+    {
+     "gold": "30",
+     "answer": "30",
+     "ok": true,
+     "sec": 1.09
+    },
+    {
+     "gold": "15.0",
+     "answer": "15.0",
+     "ok": true,
+     "sec": 1.89
+    },
+    {
+     "gold": "20",
+     "answer": "20",
+     "ok": true,
+     "sec": 1.26
+    },
+    {
+     "gold": "5",
+     "answer": "5",
+     "ok": true,
+     "sec": 1.18
+    },
+    {
+     "gold": "30",
+     "answer": "30",
+     "ok": true,
+     "sec": 1.12
+    },
+    {
+     "gold": "45",
+     "answer": "45",
+     "ok": true,
+     "sec": 1.14
+    },
+    {
+     "gold": "2",
+     "answer": "2",
+     "ok": true,
+     "sec": 1.17
+    },
+    {
+     "gold": "50",
+     "answer": "50",
+     "ok": true,
+     "sec": 1.17
+    },
+    {
+     "gold": "3",
+     "answer": "3",
+     "ok": true,
+     "sec": 1.21
+    },
+    {
+     "gold": "3",
+     "answer": "3",
+     "ok": true,
+     "sec": 1.11
+    },
+    {
+     "gold": "30",
+     "answer": "30",
+     "ok": true,
+     "sec": 1.12
+    },
+    {
+     "gold": "06.2016",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.83
+    },
+    {
+     "gold": "5",
+     "answer": "5",
+     "ok": true,
+     "sec": 1.98
+    },
+    {
+     "gold": "10",
+     "answer": "10",
+     "ok": true,
+     "sec": 1.32
+    },
+    {
+     "gold": "15",
+     "answer": "15",
+     "ok": true,
+     "sec": 1.27
+    },
+    {
+     "gold": "30",
+     "answer": "30",
+     "ok": true,
+     "sec": 1.28
+    }
+   ]
+  },
+  "no_ctx": {
+   "n": 40,
+   "right": 11,
+   "acc_pct": 27.5,
+   "tokens_in": 4645,
+   "tokens_out": 14055,
+   "rub_provider_cost": 1.05641,
+   "rub_total": 1.0564,
+   "rub_per_answer": 0.02641,
+   "rub_per_correct": 0.096,
+   "p50_s": 2.81,
+   "rows": [
+    {
+     "gold": "12",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.83
+    },
+    {
+     "gold": "8",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.9
+    },
+    {
+     "gold": "50",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.85
+    },
+    {
+     "gold": "496",
+     "answer": "We need answer. Need ide",
+     "ok": false,
+     "sec": 2.8
+    },
+    {
+     "gold": "3",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.04
+    },
+    {
+     "gold": "30",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.54
+    },
+    {
+     "gold": "22",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.8
+    },
+    {
+     "gold": "4",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.19
+    },
+    {
+     "gold": "5",
+     "answer": "We need answer in Russia",
+     "ok": false,
+     "sec": 2.61
+    },
+    {
+     "gold": "9",
+     "answer": "1",
+     "ok": false,
+     "sec": 2.09
+    },
+    {
+     "gold": "401",
+     "answer": "We need answer one numbe",
+     "ok": true,
+     "sec": 2.5
+    },
+    {
+     "gold": "10",
+     "answer": "10",
+     "ok": true,
+     "sec": 2.52
+    },
+    {
+     "gold": "7",
+     "answer": "7",
+     "ok": true,
+     "sec": 2.08
+    },
+    {
+     "gold": "2",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.51
+    },
+    {
+     "gold": "6",
+     "answer": "6",
+     "ok": true,
+     "sec": 2.48
+    },
+    {
+     "gold": "15",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.0
+    },
+    {
+     "gold": "40",
+     "answer": "40",
+     "ok": true,
+     "sec": 1.23
+    },
+    {
+     "gold": "12",
+     "answer": "12",
+     "ok": true,
+     "sec": 1.87
+    },
+    {
+     "gold": "10",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.85
+    },
+    {
+     "gold": "3",
+     "answer": "We need answer one numbe",
+     "ok": true,
+     "sec": 3.07
+    },
+    {
+     "gold": "10",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.04
+    },
+    {
+     "gold": "2",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.91
+    },
+    {
+     "gold": "10",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.16
+    },
+    {
+     "gold": "3",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.98
+    },
+    {
+     "gold": "30",
+     "answer": "20",
+     "ok": false,
+     "sec": 1.73
+    },
+    {
+     "gold": "15.0",
+     "answer": "15",
+     "ok": false,
+     "sec": 2.23
+    },
+    {
+     "gold": "20",
+     "answer": "20",
+     "ok": true,
+     "sec": 1.17
+    },
+    {
+     "gold": "5",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.73
+    },
+    {
+     "gold": "30",
+     "answer": "We need answer one numbe",
+     "ok": true,
+     "sec": 3.0
+    },
+    {
+     "gold": "45",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.79
+    },
+    {
+     "gold": "2",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 4.07
+    },
+    {
+     "gold": "50",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.14
+    },
+    {
+     "gold": "3",
+     "answer": "We need answer one numbe",
+     "ok": true,
+     "sec": 3.01
+    },
+    {
+     "gold": "3",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.64
+    },
+    {
+     "gold": "30",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.18
+    },
+    {
+     "gold": "06.2016",
+     "answer": "Мы должны ответить одним",
+     "ok": false,
+     "sec": 3.08
+    },
+    {
+     "gold": "5",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.95
+    },
+    {
+     "gold": "10",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 3.3
+    },
+    {
+     "gold": "15",
+     "answer": "We need answer one numbe",
+     "ok": false,
+     "sec": 2.75
+    },
+    {
+     "gold": "30",
+     "answer": "30",
+     "ok": true,
+     "sec": 1.97
+    }
+   ]
+  }
+ },
+ "local_baseline_E7": {
+  "with_ctx_pct": 95.0,
+  "no_ctx_pct": 30.0,
+  "rub_per_correct_with_ctx": 0.0077
+ },
+ "actual_billed_rub": {
+  "rub": 0,
+  "requests": 0,
+  "tokens_out": 0
+ }
+}

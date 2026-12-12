@@ -1,0 +1,302 @@
+{
+ "qwen3.5:4b": {
+  "right": 10,
+  "n": 10,
+  "acc_pct": 100.0,
+  "busy_s": 24.4,
+  "rub": 0.1256,
+  "rub_per_correct": 0.01256,
+  "rows": [
+   {
+    "q": "Напиши функцию Python, которая возвращает сумму чисел списка. Только код.",
+    "answer": "```python\ndef sum_numbers(numbers):\n    return sum(numbers)\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: все строки orders, где amount > 100.",
+    "answer": "Вот запрос на SQL для получения всех строк из таблицы `orders`, где сумма заказа (`amount`) больше 100:\n\n```sql\nSELECT * \nFROM orders \nWHERE amount > 100;\n```\n\n**Примечание:** Если в таблице есть столбцы с одинаковыми именами (например, несколько полей `amount`), лучше использовать конкретные имена колонок вместо `*`, чтобы избежать неоднозначности. В этом случае запрос будет выглядеть так:\n\n```sq",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая считает количество слов в строке. Только код.",
+    "answer": "```python\ndef count_words(text: str) -> int:\n    return len(text.split())\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: количество заказов по каждому клиенту.",
+    "answer": "Для получения количества заказов по каждому клиенту, обычно требуется объединить данные из двух таблиц: `клиенты` (или `clients`) и `заказы` (или `orders`). Поскольку структура вашей базы данных может отличаться, вот универсальный пример на стандартном SQL (подходит для PostgreSQL, MySQL, SQL Server):\n\n```sql\nSELECT \n    c.id AS client_id,      -- ID клиента\n    c.name AS client_name,  -- Имя клие",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая переворачивает строку. Только код.",
+    "answer": "```python\ndef reverse_string(s: str) -> str:\n    return s[::-1]\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: средняя сумма заказа за январь 2026.",
+    "answer": "Для получения средней суммы заказа за январь 2026 года, вам понадобится таблица заказов (обычно она называется `orders` или `заказы`). Предполагается, что в таблице есть колонка для даты заказа (`order_date`) и колонка для суммы заказа (`amount` или `total`).\n\nВот SQL-запрос:\n\n```sql\nSELECT AVG(amount) AS avg_order_sum\nFROM orders\nWHERE order_date >= '2026-01-01' \n  AND order_date < '2026-02-01';\n",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая убирает дубликаты из списка с сохранением порядка.",
+    "answer": "Вот простая и эффективная функция на Python, которая удаляет дубликаты из списка, сохраняя при этом исходный порядок элементов:\n\n```python\ndef remove_duplicates_preserve_order(lst):\n    \"\"\"\n    Удаляет дубликаты из списка, сохраняя порядок элементов.\n    \n    Аргументы:\n        lst (list): Исходный список с возможными дубликатами.\n        \n    Возвращает:\n        list: Новый список без дубликатов ",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: топ-5 товаров по числу продаж.",
+    "answer": "Вот пример запроса на SQL для получения топ-5 товаров по количеству продаж.\n\nПредполагаем, что у вас есть две основные таблицы:\n1.  `products` (товары) — содержит идентификатор товара (`product_id`) и название (`product_name`).\n2.  `orders` или `order_items` (заказы/позаказы) — содержит информацию о продажах. Обычно здесь используется таблица `order_items`, так как в одном заказе может быть нескол",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая проверяет, что число чётное.",
+    "answer": "Вот простая функция на Python, которая проверяет, является ли число чётным:\n\n```python\ndef is_even(number):\n    \"\"\"\n    Проверяет, что число чётное.\n    \n    Args:\n        number (int): Число для проверки.\n        \n    Returns:\n        bool: True, если число чётное, иначе False.\n    \"\"\"\n    return number % 2 == 0\n\n# Пример использования:\nprint(is_even(10))   # Вывод: True\nprint(is_even(7))    # Вы",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: строки, где email заканчивается на example.ru.",
+    "answer": "Вот пример запроса к базе данных (например, к таблице `users`), который выбирает строки, где поле `email` заканчивается на `example.ru`.\n\nИспользуется оператор `LIKE` с диким совпадением `%`, который заменяет любую последовательность символов перед окончанием:\n\n```sql\nSELECT * \nFROM users \nWHERE email LIKE '%example.ru';\n```\n\n**Пояснение:**\n*   `SELECT *` — выбирает все колонки (можно заменить на ",
+    "ok": true
+   }
+  ]
+ },
+ "qwen3:8b": {
+  "right": 10,
+  "n": 10,
+  "acc_pct": 100.0,
+  "busy_s": 34.1,
+  "rub": 0.1755,
+  "rub_per_correct": 0.01755,
+  "rows": [
+   {
+    "q": "Напиши функцию Python, которая возвращает сумму чисел списка. Только код.",
+    "answer": "```python\ndef sum_list(numbers):\n    return sum(numbers)\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: все строки orders, где amount > 100.",
+    "answer": "Вот SQL-запрос, который выбирает все строки из таблицы `orders`, где значение `amount` больше 100:\n\n```sql\nSELECT *\nFROM orders\nWHERE amount > 100;\n```\n\nЕсли у тебя есть какие-то дополнительные условия или ограничения, напиши — помогу адаптировать запрос.",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая считает количество слов в строке. Только код.",
+    "answer": "```python\ndef count_words(text):\n    return len(text.split())\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: количество заказов по каждому клиенту.",
+    "answer": "Вот пример SQL-запроса, который вычисляет количество заказов по каждому клиенту:\n\n```sql\nSELECT \n    клиенты.КлиентID, \n    COUNT(заказы.ЗаказID) AS КоличествоЗаказов\nFROM \n    клиенты\nLEFT JOIN \n    заказы ON клиенты.КлиентID = заказы.КлиентID\nGROUP BY \n    клиенты.КлиентID;\n```\n\n### Пояснение:\n- **клиенты** — таблица с информацией о клиентах.\n- **заказы** — таблица с информацией о заказах.\n- **L",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая переворачивает строку. Только код.",
+    "answer": "```python\ndef reverse_string(s):\n    return s[::-1]\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: средняя сумма заказа за январь 2026.",
+    "answer": "Вот пример SQL-запроса для вычисления средней суммы заказа за январь 2026:\n\n```sql\nSELECT AVG(order_total) AS average_order_value\nFROM orders\nWHERE order_date BETWEEN '2026-01-01' AND '2026-01-31';\n```\n\n### Пояснение:\n- `order_total` — это столбец, в котором хранится сумма заказа (например, `DECIMAL` или `FLOAT`).\n- `order_date` — это дата оформления заказа.\n- `BETWEEN '2026-01-01' AND '2026-01-31",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая убирает дубликаты из списка с сохранением порядка.",
+    "answer": "Вот функция на Python, которая удаляет дубликаты из списка, сохраняя порядок элементов:\n\n```python\ndef remove_duplicates(lst):\n    seen = set()\n    result = []\n    for item in lst:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result\n```\n\n### Пример использования:\n\n```python\nmy_list = [1, 2, 2, 3, 1, 4, 5, 5, 6]\nprint(remove_duplicates(my_list))",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: топ-5 товаров по числу продаж.",
+    "answer": "Вот пример SQL-запроса для получения топ-5 товаров по числу продаж:\n\n```sql\nSELECT \n    product_id, \n    COUNT(*) AS total_sales\nFROM \n    sales\nGROUP BY \n    product_id\nORDER BY \n    total_sales DESC\nLIMIT 5;\n```\n\n### Пояснение:\n- `sales` — это таблица с записями о продажах.\n- `product_id` — идентификатор товара.\n- `COUNT(*)` — подсчитывает количество продаж для каждого товара.\n- `GROUP BY produc",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая проверяет, что число чётное.",
+    "answer": "Вот простая функция на Python, которая проверяет, является ли число чётным:\n\n```python\ndef is_even(number):\n    return number % 2 == 0\n```\n\n### Как это работает:\n- Оператор `%` в Python возвращает остаток от деления.\n- Если `number % 2 == 0`, то число чётное, и функция возвращает `True`.\n- В противном случае возвращает `False`.\n\n### Пример использования:\n```python\nprint(is_even(4))  # True\nprint(i",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: строки, где email заканчивается на example.ru.",
+    "answer": "Вот SQL-запрос, который выбирает строки, где поле `email` заканчивается на `example.ru`:\n\n```sql\nSELECT *\nFROM your_table\nWHERE email LIKE '%example.ru';\n```\n\n### Пояснение:\n- `LIKE` — оператор сравнения в SQL.\n- `%` — это диктатор \"любое количество символов\" (включая ноль).\n- `%example.ru` означает, что строка должна заканчиваться на `example.ru`.\n\nЕсли ты хочешь быть более строгим и проверить, ч",
+    "ok": true
+   }
+  ]
+ },
+ "qwen3.5:9b": {
+  "right": 10,
+  "n": 10,
+  "acc_pct": 100.0,
+  "busy_s": 79.7,
+  "rub": 0.4094,
+  "rub_per_correct": 0.04094,
+  "rows": [
+   {
+    "q": "Напиши функцию Python, которая возвращает сумму чисел списка. Только код.",
+    "answer": "```python\ndef sum_list(numbers):\n    return sum(numbers)\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: все строки orders, где amount > 100.",
+    "answer": "Вот правильный запрос на SQL:\n\n```sql\nSELECT * \nFROM orders \nWHERE amount > 100;\n```\n\n**Разбор:**\n*   `SELECT *` — выбирает все столбцы из таблицы.\n*   `FROM orders` — указывает имя таблицы.\n*   `WHERE amount > 100` — фильтр, который оставляет только строки, где значение в колонке `amount` строго больше 100.",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая считает количество слов в строке. Только код.",
+    "answer": "```python\ndef count_words(text: str) -> int:\n    return len(text.split())\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: количество заказов по каждому клиенту.",
+    "answer": "Для выполнения этой задачи обычно требуется две таблицы: `orders` (заказы) и `customers` (клиенты), где они связаны через поле ID клиента (например, `customer_id`).\n\nВот стандартный запрос на SQL:\n\n```sql\nSELECT \n    c.customer_id,\n    c.name AS customer_name,\n    COUNT(o.order_id) AS order_count\nFROM \n    customers c\nLEFT JOIN \n    orders o ON c.customer_id = o.customer_id\nGROUP BY \n    c.custome",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая переворачивает строку. Только код.",
+    "answer": "```python\ndef reverse_string(s: str) -> str:\n    return s[::-1]\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: средняя сумма заказа за январь 2026.",
+    "answer": "Вот пример SQL-запроса для расчета средней суммы заказа за январь 2026 года.\n\nПредположим, что у вас есть таблица с именем `orders`, а колонка с суммой называется `amount` (или `total_amount`). Также предполагается, что даты хранятся в формате стандартного типа `DATE` или `TIMESTAMP`.\n\n```sql\nSELECT AVG(amount) AS avg_order_sum\nFROM orders\nWHERE date_part('year', order_date) = 2026 \n  AND date_par",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая убирает дубликаты из списка с сохранением порядка.",
+    "answer": "Вот простая и эффективная функция на Python, которая удаляет дубликаты из списка, сохраняя порядок появления элементов:\n\n```python\ndef remove_duplicates(lst):\n    seen = set()\n    result = []\n    \n    for item in lst:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n            \n    return result\n\n# Пример использования\noriginal_list = [1, 2, 2, 3, 4, 4, 5, 1",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: топ-5 товаров по числу продаж.",
+    "answer": "Вот пример запроса на SQL для получения топ-5 товаров по количеству продаж.\n\nПредположим, что у вас есть таблица `sales` (продажи) со следующими колонками:\n*   `product_id` — идентификатор товара.\n*   `quantity` — количество проданных единиц в конкретной транзакции.\n\n```sql\nSELECT \n    product_id,\n    SUM(quantity) AS total_sold\nFROM \n    sales\nGROUP BY \n    product_id\nORDER BY \n    total_sold DES",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая проверяет, что число чётное.",
+    "answer": "Вот простая функция на Python, которая проверяет, является ли переданное число чётным:\n\n```python\ndef is_even(number):\n    \"\"\"\n    Проверяет, является ли число чётным.\n\n    Аргументы:\n        number (int или float): Число для проверки.\n\n    Возвращает:\n        bool: True, если число чётное, иначе False.\n    \"\"\"\n    # Преобразуем к целому типу, чтобы обработать случаи с плавающей точкой\n    if not ",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: строки, где email заканчивается на example.ru.",
+    "answer": "Вот пример запроса для выборки строк, где поле `email` заканчивается на `example.ru`:\n\n```sql\nSELECT *\nFROM your_table_name\nWHERE email LIKE '%example.ru';\n```\n\n**Пояснение:**\n*   `LIKE` — оператор сравнения с подстановочными знаками.\n*   `%` — символ, обозначающий любое количество любых символов (включая ноль). Он ставится перед `example.ru`, чтобы захватить всё, что идет до этого домена (наприме",
+    "ok": true
+   }
+  ]
+ },
+ "qwen3:14b": {
+  "right": 10,
+  "n": 10,
+  "acc_pct": 100.0,
+  "busy_s": 103.4,
+  "rub": 0.5313,
+  "rub_per_correct": 0.05313,
+  "rows": [
+   {
+    "q": "Напиши функцию Python, которая возвращает сумму чисел списка. Только код.",
+    "answer": "```python\ndef sum_list(numbers):\n    return sum(numbers)\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: все строки orders, где amount > 100.",
+    "answer": "Вот SQL-запрос, который выбирает все строки из таблицы `orders`, где значение в колонке `amount` больше 100:\n\n```sql\nSELECT *\nFROM orders\nWHERE amount > 100;\n```\n\nЕсли у тебя есть дополнительные условия или таблицы, связанные с `orders`, можешь уточнить — я помогу с более сложным запросом.",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая считает количество слов в строке. Только код.",
+    "answer": "```python\ndef count_words(s):\n    return len(s.split())\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: количество заказов по каждому клиенту.",
+    "answer": "Чтобы получить количество заказов по каждому клиенту, можно использовать следующий SQL-запрос:\n\n```sql\nSELECT \n    client_id,\n    COUNT(order_id) AS number_of_orders\nFROM \n    orders\nGROUP BY \n    client_id;\n```\n\n### Пояснение:\n- `client_id` — идентификатор клиента (предполагается, что в таблице `orders` есть такой столбец).\n- `order_id` — идентификатор заказа.\n- `COUNT(order_id)` — подсчитывает к",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая переворачивает строку. Только код.",
+    "answer": "```python\ndef reverse_string(s):\n    return s[::-1]\n```",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: средняя сумма заказа за январь 2026.",
+    "answer": "Чтобы написать SQL-запрос для вычисления **средней суммы заказа за январь 2026 года**, нужно знать структуру таблицы, в которой хранятся данные о заказах. Однако, предположим, что у вас есть таблица `orders` с такими полями:\n\n- `order_id` — идентификатор заказа\n- `order_date` — дата заказа (тип `DATE` или `DATETIME`)\n- `amount` — сумма заказа\n\nТогда SQL-запрос будет выглядеть так:\n\n```sql\nSELECT A",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая убирает дубликаты из списка с сохранением порядка.",
+    "answer": "Вот функция на Python, которая удаляет дубликаты из списка, сохраняя исходный порядок элементов:\n\n```python\ndef remove_duplicates_preserve_order(lst):\n    seen = set()\n    result = []\n    for item in lst:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result\n```\n\n### Пример использования:\n\n```python\nmy_list = [1, 2, 2, 3, 4, 3, 5]\nunique_list = r",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: топ-5 товаров по числу продаж.",
+    "answer": "Вот пример SQL-запроса для получения **топ-5 товаров по числу продаж**:\n\n```sql\nSELECT product_id, product_name, SUM(quantity) AS total_sales\nFROM sales\nGROUP BY product_id, product_name\nORDER BY total_sales DESC\nLIMIT 5;\n```\n\n### Пояснение:\n- `sales` — имя таблицы с продажами.\n- `product_id` и `product_name` — поля, идентифицирующие товар.\n- `quantity` — количество проданных единиц товара.\n- `SUM",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая проверяет, что число чётное.",
+    "answer": "Вот пример функции на Python, которая проверяет, является ли число чётным:\n\n```python\ndef is_even(number):\n    return number % 2 == 0\n```\n\n### Как работает эта функция:\n- Функция принимает один аргумент `number`.\n- Использует оператор `%` (остаток от деления).\n- Если остаток от деления числа на 2 равен 0, число чётное — функция возвращает `True`.\n- В противном случае возвращает `False`.\n\n### Приме",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: строки, где email заканчивается на example.ru.",
+    "answer": "Чтобы выбрать строки, где поле `email` заканчивается на `example.ru`, можно использовать SQL-запрос с оператором `LIKE` и соответствующим шаблоном:\n\n```sql\nSELECT *\nFROM your_table\nWHERE email LIKE '%example.ru';\n```\n\n### Пояснение:\n- `%` — это дикий символ в SQL, который соответствует любому количеству любых символов (включая ноль).\n- `LIKE '%example.ru'` — означает, что строка должна заканчивать",
+    "ok": true
+   }
+  ]
+ },
+ "mannix/hermes-3-llama-3.1-8b:q6_k": {
+  "right": 10,
+  "n": 10,
+  "acc_pct": 100.0,
+  "busy_s": 56.0,
+  "rub": 0.2875,
+  "rub_per_correct": 0.02875,
+  "rows": [
+   {
+    "q": "Напиши функцию Python, которая возвращает сумму чисел списка. Только код.",
+    "answer": "Вот функция Python, которая возвращает сумму чисел списка:\n\n```python\ndef sum_numbers(numbers):\n    return sum(numbers)\n```\n\nЭта функция использует встроенную функцию `sum()`, которая вычисляет сумму элементов итерируемого объекта, такого как список.\n\nПример использования:\n```python\nmy_list = [1, 2, 3, 4, 5]\nresult = sum_numbers(my_list)\nprint(result)  # Выведет: 15\n```\n\nФункция `sum_numbers()` пр",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: все строки orders, где amount > 100.",
+    "answer": "Вот SQL-запрос для выборки всех строк из таблицы orders, где поле amount превышает 100:\n\n```sql\nSELECT *\nFROM orders\nWHERE amount > 100;\n```\n\nЭтот запрос делает следующее:\n- `SELECT *` выбирает все столбцы из таблицы.\n- `FROM orders` указывает на таблицу orders, из которой мы хотим получить данные.\n- `WHERE amount > 100` фильтрует строки, где значение в поле amount превышает 100.\n\nЗапрос вернет вс",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая считает количество слов в строке. Только код.",
+    "answer": "Вот функция Python, которая считает количество слов в строке:\n\n```python\ndef count_words(string):\n    words = string.split()\n    return len(words)\n```\n\nЭта функция делает следующее:\n\n1. Принимает один параметр `string`, который представляет собой строку, в которой нужно подсчитать количество слов.\n\n2. Использует метод `split()` для разделения строки на слова. Метод `split()` по умолчанию разделяет",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: количество заказов по каждому клиенту.",
+    "answer": "Вот пример SQL-запроса для получения количества заказов по каждому клиенту:\n\n```sql\nSELECT \n    c.customer_id,\n    c.customer_name,\n    COUNT(o.order_id) AS order_count\nFROM \n    customers c\n    LEFT JOIN orders o ON c.customer_id = o.customer_id\nGROUP BY \n    c.customer_id, c.customer_name;\n```\n\nЭтот запрос делает следующее:\n\n1. Сначала мы выбираем столбцы `customer_id` и `customer_name` из табли",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая переворачивает строку. Только код.",
+    "answer": "Вот функция Python, которая переворачивает строку:\n\n```python\ndef reverse_string(string):\n    return string[::-1]\n```\n\nЭта функция использует срезирование (`[::-1]`) для получения обратного порядка символов в строке. Она возвращает новую строку с символами в обратном порядке.\n\nПример использования:\n```python\noriginal_string = \"Hello, World!\"\nreversed_string = reverse_string(original_string)\nprint(",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: средняя сумма заказа за январь 2026.",
+    "answer": "Вот SQL-запрос для вычисления средней суммы заказа за январь 2026:\n\n```sql\nSELECT AVG(order_total) AS avg_order_amount\nFROM orders\nWHERE EXTRACT(MONTH FROM order_date) = 1\n  AND EXTRACT(YEAR FROM order_date) = 2026;\n```\n\nЭтот запрос делает следующее:\n\n1. Выбирает среднее значение (`AVG`) из столбца `order_total` таблицы `orders`. Это вычисляет среднюю сумму заказов.\n\n2. Фильтрует результаты с помо",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая убирает дубликаты из списка с сохранением порядка.",
+    "answer": "Вот функция Python, которая удаляет дубликаты из списка с сохранением порядка:\n\n```python\ndef remove_duplicates_preserve_order(lst):\n    seen = set()\n    result = []\n    for item in lst:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result\n```\n\nЭта функция работает следующим образом:\n\n1. Мы создаем пустой набор `seen` для отслеживания уникальных",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: топ-5 товаров по числу продаж.",
+    "answer": "Вот SQL-запрос для получения топ-5 товаров по числу продаж:\n\n```sql\nSELECT product_name, COUNT(*) AS sales_count\nFROM sales\nGROUP BY product_name\nORDER BY sales_count DESC\nLIMIT 5;\n```\n\nЭтот запрос делает следующее:\n\n1. `SELECT product_name`: Выбирает имя товара из таблицы `sales`.\n\n2. `COUNT(*) AS sales_count`: Считает количество строк для каждого товара и называет это поле `sales_count`.\n\n3. `FR",
+    "ok": true
+   },
+   {
+    "q": "Напиши функцию Python, которая проверяет, что число чётное.",
+    "answer": "Вот функция Python, которая проверяет, что число чётное:\n\n```python\ndef is_even(number):\n    if number % 2 == 0:\n        return True\n    else:\n        return False\n```\n\nЭта функция принимает в качестве аргумента число `number` и проверяет, делится ли оно на 2 без остатка. Если число делится на 2 без остатка, функция возвращает `True`, указывая, что число чётное. В противном случае функция возвраща",
+    "ok": true
+   },
+   {
+    "q": "Напиши SQL: строки, где email заканчивается на example.ru.",
+    "answer": "Вот SQL-запрос для выборки строк, где поле email заканчивается на \"example.ru\":\n\n```sql\nSELECT *\nFROM users\nWHERE email LIKE '%example.ru';\n```\n\nОбъяснение:\n- `SELECT *` выбирает все столбцы из таблицы.\n- `FROM users` указывает на таблицу, из которой мы хотим получить данные (в данном случае \"users\").\n- `WHERE email LIKE '%example.ru'` фильтрует строки, где значение в поле email заканчивается на \"",
+    "ok": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "answers_c34_draft_base.jsonl": {
+  "file": "answers_c34_draft_base.jsonl",
+  "n": 110,
+  "right": 110,
+  "pct": 100.0,
+  "ci": [
+   100.0,
+   100.0
+  ],
+  "coverage": 0.63
+ },
+ "answers_c34_final_base.jsonl": {
+  "file": "answers_c34_final_base.jsonl",
+  "n": 110,
+  "right": 103,
+  "pct": 93.6,
+  "ci": [
+   89.1,
+   98.2
+  ],
+  "coverage": 3.3
+ }
+}

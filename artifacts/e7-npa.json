@@ -1,0 +1,603 @@
+{
+ "card": "E7",
+ "date": "2026-12-12",
+ "task": "npa_evals",
+ "n": 40,
+ "set": "/home/hermes/eval/e7_npa.json",
+ "judge": "точное совпадение числа, вторая модель не используется",
+ "modes": {
+  "with_ctx": "фрагмент выдан, проверка извлечения",
+  "no_ctx": "фрагмента нет, проверка знания"
+ },
+ "models": [
+  {
+   "model": "30b",
+   "with_ctx": {
+    "n": 40,
+    "right": 38,
+    "acc_pct": 95.0,
+    "tokens_in": 7600,
+    "tokens_out": 108,
+    "rub_total": 0.2912,
+    "rub_per_answer": 0.00728,
+    "rub_per_correct": 0.0077,
+    "p50_s": 0.08,
+    "rows": [
+     {
+      "gold": "12",
+      "answer": "12",
+      "ok": true,
+      "sec": 0.18,
+      "src": "0001202612010032.txt"
+     },
+     {
+      "gold": "8",
+      "answer": "8",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202612010030.txt"
+     },
+     {
+      "gold": "50",
+      "answer": "50",
+      "ok": true,
+      "sec": 0.09,
+      "src": "0001202607040006.txt"
+     },
+     {
+      "gold": "496",
+      "answer": "496",
+      "ok": true,
+      "sec": 0.09,
+      "src": "0001202603270008.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "3",
+      "ok": true,
+      "sec": 0.1,
+      "src": "0001202604220010.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "30",
+      "ok": true,
+      "sec": 0.11,
+      "src": "mintrud-finance-18.txt"
+     },
+     {
+      "gold": "22",
+      "answer": "22",
+      "ok": true,
+      "sec": 0.1,
+      "src": "16594097.txt"
+     },
+     {
+      "gold": "4",
+      "answer": "4",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202610120034.txt"
+     },
+     {
+      "gold": "5",
+      "answer": "5",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202611300058.txt"
+     },
+     {
+      "gold": "9",
+      "answer": "9",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202606020049.txt"
+     },
+     {
+      "gold": "401",
+      "answer": "401",
+      "ok": true,
+      "sec": 0.09,
+      "src": "0001202604090005.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.1,
+      "src": "laws-72.txt"
+     },
+     {
+      "gold": "7",
+      "answer": "7",
+      "ok": true,
+      "sec": 0.08,
+      "src": "agreements-151.txt"
+     },
+     {
+      "gold": "2",
+      "answer": "2",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202605160012.txt"
+     },
+     {
+      "gold": "6",
+      "answer": "6",
+      "ok": true,
+      "sec": 0.08,
+      "src": "mintrud-payment-97.txt"
+     },
+     {
+      "gold": "15",
+      "answer": "15",
+      "ok": true,
+      "sec": 0.08,
+      "src": "14107880.txt"
+     },
+     {
+      "gold": "40",
+      "answer": "40",
+      "ok": true,
+      "sec": 0.08,
+      "src": "agreements-1261.txt"
+     },
+     {
+      "gold": "12",
+      "answer": "12",
+      "ok": true,
+      "sec": 0.08,
+      "src": "government-postan-116.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202605300011.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "3",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202606250007.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.09,
+      "src": "0139100007724000008.txt"
+     },
+     {
+      "gold": "2",
+      "answer": "2",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202604300036.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.08,
+      "src": "agreements-127.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "3",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202606240034.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "30",
+      "ok": true,
+      "sec": 0.08,
+      "src": "others-10.txt"
+     },
+     {
+      "gold": "15.0",
+      "answer": "15",
+      "ok": false,
+      "sec": 0.09,
+      "src": "0373100014521000073.txt"
+     },
+     {
+      "gold": "20",
+      "answer": "20",
+      "ok": true,
+      "sec": 0.08,
+      "src": "agreements-116.txt"
+     },
+     {
+      "gold": "5",
+      "answer": "5",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202610120037.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "30",
+      "ok": true,
+      "sec": 0.09,
+      "src": "0001202612070055.txt"
+     },
+     {
+      "gold": "45",
+      "answer": "45",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202610220010.txt"
+     },
+     {
+      "gold": "2",
+      "answer": "2",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202611190002.txt"
+     },
+     {
+      "gold": "50",
+      "answer": "50",
+      "ok": true,
+      "sec": 0.1,
+      "src": "0001202612040035.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "3",
+      "ok": true,
+      "sec": 0.09,
+      "src": "mintrud-orders-208.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "3",
+      "ok": true,
+      "sec": 0.07,
+      "src": "0001202606180010.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "30",
+      "ok": true,
+      "sec": 0.1,
+      "src": "0001202610140033.txt"
+     },
+     {
+      "gold": "06.2016",
+      "answer": "2016",
+      "ok": false,
+      "sec": 0.1,
+      "src": "6144591.txt"
+     },
+     {
+      "gold": "5",
+      "answer": "5",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202604030037.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202603240017.txt"
+     },
+     {
+      "gold": "15",
+      "answer": "15",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202611270019.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "30",
+      "ok": true,
+      "sec": 0.08,
+      "src": "agreements-1327.txt"
+     }
+    ]
+   },
+   "no_ctx": {
+    "n": 40,
+    "right": 12,
+    "acc_pct": 30.0,
+    "tokens_in": 4839,
+    "tokens_out": 116,
+    "rub_total": 0.1872,
+    "rub_per_answer": 0.00468,
+    "rub_per_correct": 0.0156,
+    "p50_s": 0.07,
+    "rows": [
+     {
+      "gold": "12",
+      "answer": "6",
+      "ok": false,
+      "sec": 0.06,
+      "src": "0001202612010032.txt"
+     },
+     {
+      "gold": "8",
+      "answer": "24",
+      "ok": false,
+      "sec": 0.07,
+      "src": "0001202612010030.txt"
+     },
+     {
+      "gold": "50",
+      "answer": "10",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202607040006.txt"
+     },
+     {
+      "gold": "496",
+      "answer": "100",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202603270008.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "6",
+      "ok": false,
+      "sec": 0.07,
+      "src": "0001202604220010.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "60",
+      "ok": false,
+      "sec": 0.08,
+      "src": "mintrud-finance-18.txt"
+     },
+     {
+      "gold": "22",
+      "answer": "18",
+      "ok": false,
+      "sec": 0.08,
+      "src": "16594097.txt"
+     },
+     {
+      "gold": "4",
+      "answer": "5",
+      "ok": false,
+      "sec": 0.06,
+      "src": "0001202610120034.txt"
+     },
+     {
+      "gold": "5",
+      "answer": "5",
+      "ok": true,
+      "sec": 0.07,
+      "src": "0001202611300058.txt"
+     },
+     {
+      "gold": "9",
+      "answer": "12",
+      "ok": false,
+      "sec": 0.07,
+      "src": "0001202606020049.txt"
+     },
+     {
+      "gold": "401",
+      "answer": "400",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202604090005.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.09,
+      "src": "laws-72.txt"
+     },
+     {
+      "gold": "7",
+      "answer": "7",
+      "ok": true,
+      "sec": 0.06,
+      "src": "agreements-151.txt"
+     },
+     {
+      "gold": "2",
+      "answer": "27",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202605160012.txt"
+     },
+     {
+      "gold": "6",
+      "answer": "6",
+      "ok": true,
+      "sec": 0.07,
+      "src": "mintrud-payment-97.txt"
+     },
+     {
+      "gold": "15",
+      "answer": "13.5",
+      "ok": false,
+      "sec": 0.08,
+      "src": "14107880.txt"
+     },
+     {
+      "gold": "40",
+      "answer": "40",
+      "ok": true,
+      "sec": 0.07,
+      "src": "agreements-1261.txt"
+     },
+     {
+      "gold": "12",
+      "answer": "12",
+      "ok": true,
+      "sec": 0.08,
+      "src": "government-postan-116.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "15",
+      "ok": false,
+      "sec": 0.07,
+      "src": "0001202605300011.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "1",
+      "ok": false,
+      "sec": 0.07,
+      "src": "0001202606250007.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0139100007724000008.txt"
+     },
+     {
+      "gold": "2",
+      "answer": "2",
+      "ok": true,
+      "sec": 0.07,
+      "src": "0001202604300036.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "15",
+      "ok": false,
+      "sec": 0.07,
+      "src": "agreements-127.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "1",
+      "ok": false,
+      "sec": 0.07,
+      "src": "0001202606240034.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "15",
+      "ok": false,
+      "sec": 0.07,
+      "src": "others-10.txt"
+     },
+     {
+      "gold": "15.0",
+      "answer": "10",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0373100014521000073.txt"
+     },
+     {
+      "gold": "20",
+      "answer": "20",
+      "ok": true,
+      "sec": 0.06,
+      "src": "agreements-116.txt"
+     },
+     {
+      "gold": "5",
+      "answer": "15",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202610120037.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "15",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202612070055.txt"
+     },
+     {
+      "gold": "45",
+      "answer": "10",
+      "ok": false,
+      "sec": 0.07,
+      "src": "0001202610220010.txt"
+     },
+     {
+      "gold": "2",
+      "answer": "10",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202611190002.txt"
+     },
+     {
+      "gold": "50",
+      "answer": "100",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202612040035.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "1",
+      "ok": false,
+      "sec": 0.07,
+      "src": "mintrud-orders-208.txt"
+     },
+     {
+      "gold": "3",
+      "answer": "3",
+      "ok": true,
+      "sec": 0.06,
+      "src": "0001202606180010.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "30",
+      "ok": true,
+      "sec": 0.08,
+      "src": "0001202610140033.txt"
+     },
+     {
+      "gold": "06.2016",
+      "answer": "2023",
+      "ok": false,
+      "sec": 0.08,
+      "src": "6144591.txt"
+     },
+     {
+      "gold": "5",
+      "answer": "10",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202604030037.txt"
+     },
+     {
+      "gold": "10",
+      "answer": "10",
+      "ok": true,
+      "sec": 0.07,
+      "src": "0001202603240017.txt"
+     },
+     {
+      "gold": "15",
+      "answer": "10",
+      "ok": false,
+      "sec": 0.08,
+      "src": "0001202611270019.txt"
+     },
+     {
+      "gold": "30",
+      "answer": "28",
+      "ok": false,
+      "sec": 0.07,
+      "src": "agreements-1327.txt"
+     }
+    ]
+   }
+  }
+ ]
+}

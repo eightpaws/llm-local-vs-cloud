@@ -1,0 +1,23 @@
+{
+ "boot": 10000,
+ "sets": [
+  {
+   "name": "g9-cloud-20261212T121020.json · with_ctx",
+   "n": 40,
+   "right": 39,
+   "pct": 97.5,
+   "ci_low": 92.5,
+   "ci_high": 100.0,
+   "half_width": 3.7
+  },
+  {
+   "name": "g9-cloud-20261212T121020.json · no_ctx",
+   "n": 40,
+   "right": 11,
+   "pct": 27.5,
+   "ci_low": 15.0,
+   "ci_high": 42.5,
+   "half_width": 13.8
+  }
+ ]
+}

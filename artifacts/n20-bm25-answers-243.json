@@ -1,0 +1,3666 @@
+{
+ "card": "N17",
+ "date": "2026-12-12 17:20",
+ "retriever": "dense bge-m3",
+ "n": 243,
+ "k": 5,
+ "docs": 1151,
+ "hit_at_k": {
+  "right": 212,
+  "n": 243,
+  "pct": 87.2,
+  "ci_low": 83.1,
+  "ci_high": 91.4
+ },
+ "answer": {
+  "right": 236,
+  "n": 243,
+  "pct": 97.1,
+  "ci_low": 95.1,
+  "ci_high": 99.2
+ },
+ "p50_s": 1.6,
+ "rows": [
+  {
+   "i": 0,
+   "q": "Сколько стоит Набор фиалок Махровый 8?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "600 RUB (ir504nab)",
+   "top": [
+    "product:2985",
+    "product:2196",
+    "product:2953",
+    "product:2184",
+    "product:2983"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "Гортензия Зорро Блу есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Гортензия Зорро Блу).",
+   "top": [
+    "product:4512",
+    "product:4566",
+    "product:4581",
+    "product:3258",
+    "product:2313"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Какой артикул у товара Фиалка Circus Blue, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir015zar-raz (Фиалка Circus Blue, укорененный)",
+   "top": [
+    "product:2707",
+    "product:2919",
+    "product:1921",
+    "product:2888",
+    "product:2783"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "Расскажи про Пион Касабланка",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Пион Касабланка — сорт с крупными (до 20 см) белыми махровыми цветами, ароматный, с кремовым оттенком (фрагмент описания товара).",
+   "top": [
+    "product:5106",
+    "page:glavnaya:1",
+    "product:4789",
+    "product:4690",
+    "product:4780"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "Сколько стоит Гортензия Литл Спуки?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "800 RUB (Гортензия Литл Спуки)",
+   "top": [
+    "product:4947",
+    "product:4715",
+    "product:4658",
+    "product:4741",
+    "product:4738"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Фиалка Raspberry Rampage, укорененный есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (ir58sar-raz).",
+   "top": [
+    "product:2715",
+    "product:1962",
+    "product:2927",
+    "product:3153",
+    "product:5002"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "Какой артикул у товара Горец Палитра художника?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir128sad (фрагмент 1)",
+   "top": [
+    "product:2280",
+    "product:2188",
+    "product:4713",
+    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:otzyvy-pokupatelej-beautyflora-2019-god:5"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "Расскажи про Гортензия Полар Бир (Полярный медведь)",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Гортензия Полар Бир (Полярный медведь) — сорт с плотными коническими соцветиями до 40 см, цветет с июля по сентябрь, цветы меняют оттенки от фисташкового до белого, кремового и нежно-розового (ir857go",
+   "top": [
+    "product:2653",
+    "product:5074",
+    "product:4770",
+    "product:4980",
+    "product:3258"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "Сколько стоит Адениум, Мультипрививка 16?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "1000 RUB (Адениум, Мультипрививка 16)",
+   "top": [
+    "product:4637",
+    "product:4817",
+    "product:4783",
+    "product:4785",
+    "product:4815"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "Фиалка ЕК-Вечерний Наряд есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (фрагмент 1).",
+   "top": [
+    "product:2025",
+    "product:2814",
+    "page:glavnaya:1",
+    "product:2057",
+    "product:2052"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "Какой артикул у товара Фиалка Raspberry Rampage, стартер?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir358detk (Фиалка Raspberry Rampage, стартер)",
+   "top": [
+    "product:2927",
+    "product:1962",
+    "product:2715",
+    "product:2924",
+    "product:2922"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "Расскажи про Шлюмбергера",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Шлюмбергера — это суккулент из семейства Кakteusовые, также известный как декабрист или рождественник. Цветет в зимнее время, имеет крупные зеленые зубчатые листья и белые цветы с малиновым горлом (ис",
+   "top": [
+    "product:3414",
+    "product:2227",
+    "product:4998",
+    "page:konkurs-nashe-cvetochnoe-schaste:1",
+    "page:konkurs-nashe-cvetochnoe-schaste:0"
+   ]
+  },
+  {
+   "i": 12,
+   "q": "Сколько стоит Бересклет, Голден Харлеквин?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "150 RUB (Бересклет, Голден Харлеквин)",
+   "top": [
+    "product:3326",
+    "product:3950",
+    "product:3295",
+    "product:3589",
+    "product:3322"
+   ]
+  },
+  {
+   "i": 13,
+   "q": "Фиалка ЛЕ-Злата есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Фиалка ЛЕ-Злата).",
+   "top": [
+    "product:4553",
+    "product:4702",
+    "product:4607",
+    "product:3569",
+    "product:2070"
+   ]
+  },
+  {
+   "i": 14,
+   "q": "Какой артикул у товара Фиалка Ma&#8217;s Winter Moon?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir361sar (Фиалка Ma&#8217;s Winter Moon)",
+   "top": [
+    "product:2408",
+    "product:2005",
+    "product:1980",
+    "product:2891",
+    "product:2152"
+   ]
+  },
+  {
+   "i": 15,
+   "q": "Расскажи про Фиалка АВ-Прелестница, укорененный",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка АВ-Прелестница, укорененный — это пестролистная фиалка с махровыми белыми цветами-звездами с розовыми тенями, зеленоватыми нижними лепестками и белой с зеленым розеткой (описание товара: ir2017",
+   "top": [
+    "product:3504",
+    "product:3299",
+    "product:3885",
+    "product:4038",
+    "product:4900"
+   ]
+  },
+  {
+   "i": 16,
+   "q": "Сколько стоит Фиалка Нил-Шамаханская Царица,укоренный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "140 RUB (Фиалка Нил-Шамаханская Царица,укоренный)",
+   "top": [
+    "product:3553",
+    "product:3428",
+    "product:3495",
+    "product:4860",
+    "product:3551"
+   ]
+  },
+  {
+   "i": 17,
+   "q": "Хоста Brim Cap есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Хоста Brim Cap).",
+   "top": [
+    "product:2349",
+    "product:2910",
+    "product:3470",
+    "product:3877",
+    "product:2905"
+   ]
+  },
+  {
+   "i": 18,
+   "q": "Какой артикул у товара Набор фиалок Каемчатый12?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir511nab (фрагмент 1)",
+   "top": [
+    "product:2168",
+    "product:2192",
+    "product:2973",
+    "product:2180",
+    "product:2975"
+   ]
+  },
+  {
+   "i": 19,
+   "q": "Расскажи про Гортензия Даймонд Руж",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Гортензия Даймонд Руж — метельчатая гортензия с цветками, меняющими окраску от белого до красно-фиолетового (описание в первом фрагменте).",
+   "top": [
+    "product:3021",
+    "product:3258",
+    "product:2313",
+    "product:4472",
+    "product:4519"
+   ]
+  },
+  {
+   "i": 20,
+   "q": "Сколько стоит Адениум Gypsophila, 1?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "1000 RUB (Артикул: irGyp1)",
+   "top": [
+    "product:4250",
+    "product:4270",
+    "product:4639",
+    "product:4677",
+    "product:4267"
+   ]
+  },
+  {
+   "i": 21,
+   "q": "Бугенвиллия Panda,взрослое есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (фрагмент 1).",
+   "top": [
+    "product:4839",
+    "product:3905",
+    "product:3420",
+    "product:3430",
+    "product:4199"
+   ]
+  },
+  {
+   "i": 22,
+   "q": "Какой артикул у товара Примула Желтая высокая?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir121sad (первый фрагмент)",
+   "top": [
+    "product:2269",
+    "product:3736",
+    "product:2669",
+    "product:4401",
+    "product:2261"
+   ]
+  },
+  {
+   "i": 23,
+   "q": "Расскажи про Ирис Kissing Circle",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Ирис Kissing Circle — ранний сорт с синими верхними лепестками и белым пятном с каймой (описание товара).",
+   "top": [
+    "product:2541",
+    "product:1943",
+    "product:4321",
+    "product:3238",
+    "product:3036"
+   ]
+  },
+  {
+   "i": 24,
+   "q": "Сколько стоит Пион Корнелия Шейлор?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "700 RUB (фрагмент описания товара Пион Корнелия Шейлор)",
+   "top": [
+    "product:5111",
+    "page:glavnaya:1",
+    "product:5108",
+    "page:voprosy-i-otvety:1",
+    "product:4789"
+   ]
+  },
+  {
+   "i": 25,
+   "q": "Набор фиалок Каемчатый 8 детки есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (ir501detki)",
+   "top": [
+    "product:2975",
+    "product:2973",
+    "product:2192",
+    "product:2939",
+    "product:2180"
+   ]
+  },
+  {
+   "i": 26,
+   "q": "Какой артикул у товара Фиалка РС-Тайный Знак, детка?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir3224denk (Фиалка РС-Тайный Знак, детка)",
+   "top": [
+    "product:3050",
+    "product:2088",
+    "product:3318",
+    "product:2935",
+    "product:2933"
+   ]
+  },
+  {
+   "i": 27,
+   "q": "Расскажи про Фиалка Emergency",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка Emergency — сорт с простыми красными цветками с белой бахромчатой каймой и темно-зеленой волнистой листвой с красной изнанкой (источник: [Фиалка Emergency](https://example.com/ir251sar)).",
+   "top": [
+    "product:1995",
+    "product:2922",
+    "product:2710",
+    "page:konkurs-nashe-cvetochnoe-schaste:1",
+    "page:konkurs-nashe-cvetochnoe-schaste:0"
+   ]
+  },
+  {
+   "i": 28,
+   "q": "Сколько стоит Фиалка Р-гори гори ясно,укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "170 RUB (ir2GoG24)",
+   "top": [
+    "product:4903",
+    "product:4768",
+    "product:4652",
+    "page:voprosy-i-otvety:1",
+    "product:5002"
+   ]
+  },
+  {
+   "i": 29,
+   "q": "Адениум KO 24 есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Адениум KO 24).",
+   "top": [
+    "product:4624",
+    "product:4282",
+    "product:4647",
+    "product:4179",
+    "product:4288"
+   ]
+  },
+  {
+   "i": 30,
+   "q": "Какой артикул у товара Фиалка ЕК-Сибирская Царевна, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir429k-raz (фрагмент 1)",
+   "top": [
+    "product:2828",
+    "product:2048",
+    "product:2529",
+    "product:2878",
+    "product:2732"
+   ]
+  },
+  {
+   "i": 31,
+   "q": "Расскажи про Фиалка Ян-Каприз",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка Ян-Каприз — сорт с махровыми сливочно-белыми цветами и зеленоватыми зубчиками на краях лепестков, цветение шапочкой, листья зеленые, волнистые с белой пестролистностью (описание товара ir576new",
+   "top": [
+    "product:3461",
+    "product:3489",
+    "product:3935",
+    "product:2533",
+    "product:2216"
+   ]
+  },
+  {
+   "i": 32,
+   "q": "Сколько стоит Адениум привитый Та2?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "400 RUB (Адениум привитый Та2)",
+   "top": [
+    "product:4074",
+    "product:4187",
+    "product:4092",
+    "product:4417",
+    "product:4316"
+   ]
+  },
+  {
+   "i": 33,
+   "q": "Фиалка ЕК-Красный Бархат есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Фиалка ЕК-Красный Бархат).",
+   "top": [
+    "product:2018",
+    "product:2822",
+    "product:4497",
+    "product:2308",
+    "product:4529"
+   ]
+  },
+  {
+   "i": 34,
+   "q": "Какой артикул у товара Гортензия Металлика?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "irMetal (Гортензия Металлика)",
+   "top": [
+    "product:5007",
+    "product:4827",
+    "product:3258",
+    "product:2313",
+    "product:4472"
+   ]
+  },
+  {
+   "i": 35,
+   "q": "Расскажи про Фиалка Reigning Beauty",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка Reigning Beauty — сорт с сине-лавандовыми цветами и светлой каймой (описание товара: ir656sar).",
+   "top": [
+    "product:2420",
+    "product:3192",
+    "page:konkurs-nashe-cvetochnoe-schaste:1",
+    "page:konkurs-nashe-cvetochnoe-schaste:0",
+    "page:my-na-svjazi:0"
+   ]
+  },
+  {
+   "i": 36,
+   "q": "Сколько стоит Физостегия розовая?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "130 RUB (Физостегия розовая)",
+   "top": [
+    "product:2298",
+    "product:2549",
+    "product:2219",
+    "product:2741",
+    "product:2247"
+   ]
+  },
+  {
+   "i": 37,
+   "q": "Фиалка РС-Бог Солнца есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Фиалка РС-Бог Солнца).",
+   "top": [
+    "product:2606",
+    "product:2749",
+    "product:2462",
+    "product:2082",
+    "product:2092"
+   ]
+  },
+  {
+   "i": 38,
+   "q": "Какой артикул у товара Морозник розовый, Т?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir7_Тепл (первый фрагмент)",
+   "top": [
+    "product:3132",
+    "product:3245",
+    "product:2259",
+    "product:3867",
+    "product:3139"
+   ]
+  },
+  {
+   "i": 39,
+   "q": "Расскажи про Фиалка Fantasy Fiesta",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка Fantasy Fiesta — сорт с крупными полумахровыми светло-розовыми цветами с синим фэнтези и белой каймой, светло-зеленый простой лист (источник: [Фиалка Fantasy Fiesta](#фрагмент1)).",
+   "top": [
+    "product:1931",
+    "product:3189",
+    "product:4218",
+    "product:3585",
+    "product:4412"
+   ]
+  },
+  {
+   "i": 40,
+   "q": "В каком регионе находится указанный индекс?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Факт: Индекс указан в Смоленской области (источник: [Вопросы и ответы, Цветы почтой | BeautyFlora]).",
+   "top": [
+    "page:oplata:2",
+    "page:kak-posmotret-svoi-zakazy:1",
+    "page:kak-posmotret-svoi-zakazy:0",
+    "page:kak-posmotret-svoi-zakazy:3",
+    "page:voprosy-i-otvety:4"
+   ]
+  },
+  {
+   "i": 41,
+   "q": "На какой e-mail нужно отправить претензию по качеству?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "irina@beautyflora.ru (фрагмент 1)",
+   "top": [
+    "page:pretenzii-po-kachestvu:2",
+    "page:pretenzii-po-kachestvu:1",
+    "page:vozvrat-i-obmen:0",
+    "page:pretenzii-po-kachestvu:3",
+    "page:pretenzii-po-kachestvu:0"
+   ]
+  },
+  {
+   "i": 42,
+   "q": "Как посмотреть свои заказы?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чтобы посмотреть свои заказы, войдите в личный кабинет на сайте beautyflora.ru (источник: фрагменты текста).",
+   "top": [
+    "page:kak-posmotret-svoi-zakazy:7",
+    "page:kak-posmotret-svoi-zakazy:1",
+    "page:kak-posmotret-svoi-zakazy:0",
+    "page:kak-posmotret-svoi-zakazy:6",
+    "page:kak-posmotret-svoi-zakazy:2"
+   ]
+  },
+  {
+   "i": 43,
+   "q": "В какие месяцы осуществляется доставка?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Доставка осуществляется круглый год. (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora)",
+   "top": [
+    "page:instrukcija-polzovatelja:3",
+    "page:oplata:1",
+    "page:dostavka-i-oplata:4",
+    "page:inphormacija-o-magazine:4",
+    "page:dostavka-i-oplata:0"
+   ]
+  },
+  {
+   "i": 44,
+   "q": "Сколько времени есть у покупателя, чтобы направить претензию продавцу при повреждении растений?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "24 часа (Возврат и обмен).",
+   "top": [
+    "page:oferta:1",
+    "page:vozvrat-i-obmen:0",
+    "page:inphormacija-o-magazine:4",
+    "page:oferta:0",
+    "page:upakovka-rastenij:6"
+   ]
+  },
+  {
+   "i": 46,
+   "q": "Как отследить заказ?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Номер посылки присылаем письмом после отправки. Отслеживать можно на сайте Почты России (Как отследить заказ).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy:0",
+    "page:sluzhba-zaboty:0",
+    "page:voprosy-i-otvety:3",
+    "page:voprosy-i-otvety:4",
+    "page:dostavka-i-oplata:2"
+   ]
+  },
+  {
+   "i": 47,
+   "q": "Какой подарок получила Валентина Кашина?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Валентина Кашина получила подарки (отзывы покупателей BeautyFlora 2017 год).",
+   "top": [
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:2",
+    "page:fotootchet-o-zakaze-1080:0",
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:10",
+    "page:fotootchet-o-zakaze-1156:0",
+    "page:otzyvy-pokupatelej-beautyflora-2020-god:1"
+   ]
+  },
+  {
+   "i": 48,
+   "q": "Какая минимальная сумма заказа?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Минимальная сумма заказа — 1000 ₽ (указано в фрагментах о службе заботы, инструкции пользователя и часто задаваемых вопросах).",
+   "top": [
+    "page:sluzhba-zaboty:2",
+    "page:instrukcija-polzovatelja:4",
+    "page:oferta:0",
+    "page:chasto-zadavaemye-voprosy:0",
+    "page:fotootchet-o-zakaze-1424:1"
+   ]
+  },
+  {
+   "i": 50,
+   "q": "Как подписаться на новости сайта Beautyflora.ru?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чтобы подписаться на новости сайта Beautyflora.ru, нужно зарегистрироваться на сайте, зайти в Личный кабинет (зеленый значок с белым человечком в правом верхнем углу), найти раздел «Подписка на рассыл",
+   "top": [
+    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:podpishi-na-novosti-sajta-beautyfloraru:1",
+    "page:karta-sajta:0",
+    "page:karta-sajta:1"
+   ]
+  },
+  {
+   "i": 51,
+   "q": "Какой процент скидки получит покупатель на следующий заказ?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "5% (акция \"Фотоотчет в соцсетях\").",
+   "top": [
+    "page:akciya-fotootchet-v-socsetyax:1",
+    "page:fotootchet-o-zakaze-1023:0",
+    "page:kak-posmotret-svoi-zakazy:4",
+    "page:kak-napisat-otzyv:3",
+    "page:fotootchet-o-zakaze-1127:0"
+   ]
+  },
+  {
+   "i": 52,
+   "q": "Сколько лет команда коллекционеров занимается выращиванием растений?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "15 лет (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora)",
+   "top": [
+    "page:inphormacija-o-magazine:0",
+    "page:inphormacija-o-magazine:4",
+    "page:pochemu-vybirajut-nas:0",
+    "page:pretenzii-po-kachestvu:0",
+    "page:inphormacija-o-magazine:5"
+   ]
+  },
+  {
+   "i": 53,
+   "q": "Как войти в личный кабинет?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чтобы войти в личный кабинет, перейдите на страницу авторизации, введите логин (e-mail) и пароль, затем нажмите «Войти» (источник: [Логин и пароль для сайта BeautyFlora]).",
+   "top": [
+    "page:login-i-parol-dlya-sajta-beautyflora:0",
+    "page:kak-posmotret-svoi-zakazy:1",
+    "page:kak-posmotret-svoi-zakazy:0",
+    "page:kak-posmotret-svoi-zakazy:4",
+    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0"
+   ]
+  },
+  {
+   "i": 54,
+   "q": "Где можно посмотреть свежие отзывы?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "В гостевой книге (источник: [Отзывы покупателей]).",
+   "top": [
+    "page:kak-posmotret-svoi-zakazy:7",
+    "page:sluzhba-zaboty:0",
+    "page:otzyvy-pokupatelej:0",
+    "page:kak-posmotret-svoi-zakazy:6",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:5"
+   ]
+  },
+  {
+   "i": 55,
+   "q": "Какой процент скидки предоставили Татьяне Ивановне на второй заказ?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "10% (отзыв о заказе 1023)",
+   "top": [
+    "page:fotootchet-o-zakaze-1023:0",
+    "page:fotootchet-o-zakaze-1091:0",
+    "page:fotootchet-o-zakaze-1515:0",
+    "page:gostevaya-kniga:4",
+    "page:voprosy-i-otvety:0"
+   ]
+  },
+  {
+   "i": 56,
+   "q": "Какой срок доставки был у заказа 3725?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Срок доставки не указан (информация о конкретном заказе отсутствует).",
+   "top": [
+    "page:oplata:1",
+    "page:kak-my-rabotaem:1",
+    "page:instrukcija-polzovatelja:3",
+    "page:gostevaya-kniga:0",
+    "page:instrukcija-polzovatelja:2"
+   ]
+  },
+  {
+   "i": 57,
+   "q": "Сколько писем в неделю присылает Beautyflora?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "1-2 письма в неделю (новости сайта Beautyflora.ru).",
+   "top": [
+    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:inphormacija-o-magazine:4",
+    "page:voprosy-i-otvety:1",
+    "page:voprosy-i-otvety:7",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:2"
+   ]
+  },
+  {
+   "i": 58,
+   "q": "Как подписаться на новости магазина?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чтобы подписаться на новости магазина, зарегистрируйтесь на сайте или войдите в Личный кабинет, затем активируйте подписку на рассылку (beautyflora.ru).",
+   "top": [
+    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:karta-sajta:0",
+    "page:kak-posmotret-svoi-zakazy:7",
+    "page:voprosy-i-otvety:6"
+   ]
+  },
+  {
+   "i": 59,
+   "q": "Какой год указан на странице отзывов?",
+   "hit": false,
+   "ok": false,
+   "why": "числа вне документа",
+   "answer": "2026 (в разделе \"Отзывы 2026 года\")",
+   "top": [
+    "page:sluzhba-zaboty:2",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:0",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:3",
+    "page:kak-napisat-otzyv:1",
+    "page:sluzhba-zaboty:3"
+   ]
+  },
+  {
+   "i": 60,
+   "q": "Какой сайт магазина BeautyFlora?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "BeautyFlora.ru (фрагмент [Акции]).",
+   "top": [
+    "page:akcii-i-konkursy:0",
+    "page:voprosy-i-otvety:6",
+    "page:inphormacija-o-magazine:4",
+    "page:inphormacija-o-magazine:0",
+    "page:kak-posmotret-svoi-zakazy:5"
+   ]
+  },
+  {
+   "i": 61,
+   "q": "В каком году написан отзыв?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет данных о годе написания отзыва (текст не содержит информации о дате).",
+   "top": [
+    "page:kak-napisat-otzyv:4",
+    "page:kak-napisat-otzyv:0",
+    "page:kak-napisat-otzyv:1",
+    "page:dostavka-i-oplata:4",
+    "page:kak-napisat-otzyv:2"
+   ]
+  },
+  {
+   "i": 62,
+   "q": "Какой процент растений доставляется в идеальном состоянии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Более 98% (информация с сайта BeautyFlora в разделе \"Вопросы-ответы\").",
+   "top": [
+    "page:inphormacija-o-magazine:3",
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:voprosy-i-otvety:4",
+    "page:otzyvy-pokupatelej-beautyflora-2020-god:3",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:2"
+   ]
+  },
+  {
+   "i": 63,
+   "q": "Как сделать заказ?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чтобы сделать заказ, перейдите в каталог, выберите растение и оформите его в корзине (источник: [Как сделать заказ] Как сделать заказ).",
+   "top": [
+    "page:kak-sdelat-zakaz:7",
+    "page:kak-sdelat-zakaz:6",
+    "page:kak-sdelat-zakaz:0",
+    "page:karta-sajta:1",
+    "page:karta-sajta:0"
+   ]
+  },
+  {
+   "i": 64,
+   "q": "Нужно ли оплачивать полную стоимость заказа?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (вопрос 6).",
+   "top": [
+    "page:voprosy-i-otvety:3",
+    "page:voprosy-i-otvety:2",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:dostavka-i-oplata:1",
+    "page:chasto-zadavaemye-voprosy-2:1"
+   ]
+  },
+  {
+   "i": 65,
+   "q": "Какой адрес указан в Политике конфиденциальности?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Адрес: Смоленская обл., г. Десногорск, 216400 (Политика конфиденциальности).",
+   "top": [
+    "page:pravila-kommentariev:2",
+    "page:politika-konfidencialnosti:6",
+    "page:politika-konfidencialnosti:0",
+    "page:politika-konfidencialnosti:3",
+    "page:politika-konfidencialnosti:1"
+   ]
+  },
+  {
+   "i": 66,
+   "q": "Как узнать, есть ли растение в наличии?",
+   "hit": false,
+   "ok": null,
+   "why": "нет эталона",
+   "answer": "Нужно связаться с коллекционером напрямую (Как мы работаем).",
+   "top": [
+    "page:instrukcija-polzovatelja:4",
+    "page:upakovka-rastenij:6",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:5",
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:kak-my-rabotaem:0"
+   ]
+  },
+  {
+   "i": 67,
+   "q": "Что делать, если не пришло письмо с паролем?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Проверьте папку «Спам» (shop@test.beautyflora.ru).",
+   "top": [
+    "page:sluzhba-zaboty:2",
+    "page:kak-posmotret-svoi-zakazy:4",
+    "page:sluzhba-zaboty:1",
+    "page:kak-posmotret-svoi-zakazy:5",
+    "page:login-i-parol-dlya-sajta-beautyflora:2"
+   ]
+  },
+  {
+   "i": 68,
+   "q": "Как можно связаться с поддержкой по платежам?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Телефон: +7 (910) 724-38-04 (в разделе [Как с нами связаться])",
+   "top": [
+    "page:kontakty:0",
+    "page:kak-my-rabotaem:3",
+    "page:oplata:3",
+    "page:kak-my-rabotaem:2",
+    "page:inphormacija-o-magazine:3"
+   ]
+  },
+  {
+   "i": 69,
+   "q": "Какие цветы подарила Наталья Александровна Жаркова?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Наталья Александровна Жаркова получила подарки от BeautyFlora (фрагмент из отзывов 2019 года).",
+   "top": [
+    "page:otzyvy-pokupatelej-beautyflora-2019-god:2",
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:5",
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:9",
+    "page:otzyvy-pokupatelej-beautyflora-2020-god:0",
+    "product:3481"
+   ]
+  },
+  {
+   "i": 70,
+   "q": "Какой процесс пересылки растений?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Процесс пересылки включает многослойную упаковку с фиксацией корней и защитой от перепадов температур (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:6",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:5",
+    "page:inphormacija-o-magazine:3",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:4",
+    "page:kak-napisat-otzyv:3"
+   ]
+  },
+  {
+   "i": 71,
+   "q": "Как долго шла посылка?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Факт: 3–14 дней (Инструкция пользователя сайта beautyflora).",
+   "top": [
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:1",
+    "page:otzyvy-pokupatelej-beautyflora-2020-god:0",
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:kak-my-rabotaem:5",
+    "page:instrukcija-polzovatelja:3"
+   ]
+  },
+  {
+   "i": 72,
+   "q": "Как сделать заказ на BeautyFlora?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чтобы сделать заказ, перейдите в каталог, выберите растение и оформите его в корзине (источник: [Как сделать заказ](https://beautyflora.ru/как-сделать-заказ)).",
+   "top": [
+    "page:karta-sajta:1",
+    "page:kak-sdelat-zakaz:6",
+    "page:karta-sajta:0",
+    "page:kak-sdelat-zakaz:0",
+    "page:kak-my-rabotaem:6"
+   ]
+  },
+  {
+   "i": 73,
+   "q": "Какой отзыв оставила Светлана Климова?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Светлана Климова оставила положительный отзыв о полученных садовых растениях, отметив их хорошее качество и своевременную доставку (отзыв от 8.10.2017, заказ 8885).",
+   "top": [
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:1",
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:0",
+    "page:fotootchet-o-zakaze-1117:0",
+    "page:kak-napisat-otzyv:0",
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:6"
+   ]
+  },
+  {
+   "i": 74,
+   "q": "Какой город указан в отзыве Лидии?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Город не указан (отзыв Лидии отсутствует в фрагменте гостевой книги).",
+   "top": [
+    "page:gostevaya-kniga:10",
+    "product:4656",
+    "product:2207",
+    "product:3628",
+    "product:3555"
+   ]
+  },
+  {
+   "i": 75,
+   "q": "Сколько растений было в посылке, которую получила Надежда Сергеевна Сухоносенко?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "В посылке было 2 растения (фуксии) (отзыв от 6.08.2015).",
+   "top": [
+    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:1",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:0",
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:4",
+    "page:otzyvy-pokupatelej-beautyflora-2017-god:5",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:2"
+   ]
+  },
+  {
+   "i": 76,
+   "q": "Что нужно сделать, чтобы правильно распаковать растение?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Следуйте инструкции, которая будет вложена в посылку (источник: [Как мы работаем]).",
+   "top": [
+    "page:kak-sdelat-zakaz:3",
+    "page:kak-my-rabotaem:4",
+    "page:kak-sdelat-zakaz:5",
+    "page:kak-sdelat-zakaz-ch-2:0",
+    "page:kak-sdelat-zakaz:4"
+   ]
+  },
+  {
+   "i": 77,
+   "q": "Как долго растение может находиться в упаковке?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "До 14 дней (источник: фрагмент о системе упаковки).",
+   "top": [
+    "page:upakovka-rastenij:5",
+    "page:kak-sdelat-zakaz:5",
+    "page:upakovka-rastenij:0",
+    "page:upakovka-rastenij:4",
+    "page:upakovka-rastenij:6"
+   ]
+  },
+  {
+   "i": 98,
+   "q": "Сколько времени отвечает магазин на запрос по обработке данных?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "10 рабочих дней (Политика конфиденциальности).",
+   "top": [
+    "page:politika-konfidencialnosti:0",
+    "page:politika-konfidencialnosti:4",
+    "page:oferta:1",
+    "page:politika-konfidencialnosti:3",
+    "page:inphormacija-o-magazine:4"
+   ]
+  },
+  {
+   "i": 99,
+   "q": "Какой срок для обозначения претензии по качеству?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "3 календарных дня (фрагмент 2).",
+   "top": [
+    "page:pretenzii-po-kachestvu:1",
+    "page:pretenzii-po-kachestvu:2",
+    "page:pretenzii-po-kachestvu:3",
+    "page:pretenzii-po-kachestvu:0",
+    "page:podpishi-na-novosti-sajta-beautyfloraru:1"
+   ]
+  },
+  {
+   "i": 100,
+   "q": "Как долго занимает доставка по Тверской области?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Доставка по Тверской области занимает 3–14 дней (информация с сайта BeautyFlora).",
+   "top": [
+    "page:inphormacija-o-magazine:4",
+    "page:voprosy-i-otvety:4",
+    "page:instrukcija-polzovatelja:3",
+    "page:dostavka-i-oplata:1",
+    "product:3337"
+   ]
+  },
+  {
+   "i": 101,
+   "q": "Какая скидка предоставляется на новый заказ?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Скидка 5% на следующий заказ (Акция Фотоотчет в соцсетях).",
+   "top": [
+    "page:login-i-parol-dlya-sajta-beautyflora:2",
+    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:voprosy-i-otvety:0",
+    "page:akciya-fotootchet-v-socsetyax:1",
+    "page:voprosy-i-otvety:1"
+   ]
+  },
+  {
+   "i": 102,
+   "q": "Как упаковываются неукорененные листья фиалок?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Неукорененные листья фиалок упаковываются в контейнеры, поверхность земли прикрывается слоем мха-сфагнума или бумажными салфетками, затем контейнер фиксируется в картонном тубусе (источник: [Упаковка ",
+   "top": [
+    "page:upakovka-rastenij:3",
+    "page:voprosy-i-otvety:5",
+    "product:2168",
+    "product:2176",
+    "product:2182"
+   ]
+  },
+  {
+   "i": 103,
+   "q": "Как долго нужно дать растениям отдых после прибытия?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "1–2 дня (Упаковка растений | интернет-магазин растений BeautyFlora)",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:upakovka-rastenij:5",
+    "page:karta-sajta:2",
+    "page:otzyvy-pokupatelej-beautyflora-2019-god:0",
+    "page:chasto-zadavaemye-voprosy-2:3"
+   ]
+  },
+  {
+   "i": 104,
+   "q": "Какова скидка на новый заказ после положительного отзыва?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Скидка 5% (фрагмент [Как написать отзыв]).",
+   "top": [
+    "page:kak-napisat-otzyv:2",
+    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:akciya-fotootchet-v-socsetyax:1",
+    "page:login-i-parol-dlya-sajta-beautyflora:2",
+    "page:chasto-zadavaemye-voprosy-2:1"
+   ]
+  },
+  {
+   "i": 105,
+   "q": "Какие мессенджеры можно использовать для связи с магазином?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Формы сайта, гостевая книга и мессенджеры (Политика конфиденциальности).",
+   "top": [
+    "page:politika-konfidencialnosti:1",
+    "page:politika-konfidencialnosti:2",
+    "page:login-i-parol-dlya-sajta-beautyflora:3",
+    "page:chasto-zadavaemye-voprosy-2:5",
+    "page:inphormacija-o-magazine:3"
+   ]
+  },
+  {
+   "i": 106,
+   "q": "Какие годы представлены в отзывах покупателей?",
+   "hit": true,
+   "ok": false,
+   "why": "числа вне документа",
+   "answer": "2015, 2017, 2018, 2019, 2020, 2021, 2026 (фрагменты текста)",
+   "top": [
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:0",
+    "page:otzyvy-pokupatelej:0",
+    "page:inphormacija-o-magazine:1",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:6",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:2"
+   ]
+  },
+  {
+   "i": 107,
+   "q": "Сколько времени нужно ждать после получения растения, прежде чем его поливать?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "2–3 дня (Как сделать заказ).",
+   "top": [
+    "page:pretenzii-po-kachestvu:1",
+    "page:kak-sdelat-zakaz:3",
+    "page:upakovka-rastenij:6",
+    "page:inphormacija-o-magazine:4",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:3"
+   ]
+  },
+  {
+   "i": 108,
+   "q": "Какой срок действия временного пароля при автоматической регистрации?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Временный пароль действует до момента его смены на удобный для пользователя (Инструкция пользователя сайта beautyflora).",
+   "top": [
+    "page:voprosy-i-otvety:6",
+    "page:login-i-parol-dlya-sajta-beautyflora:1",
+    "page:instrukcija-polzovatelja:0",
+    "page:chasto-zadavaemye-voprosy-2:1",
+    "page:oferta:1"
+   ]
+  },
+  {
+   "i": 109,
+   "q": "Какой размер предоплаты требуется для заказов в теплое время года?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "100% (Оплата заказов)",
+   "top": [
+    "page:oplata:0",
+    "page:voprosy-i-otvety:3",
+    "page:oplata:2",
+    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:oplata:1"
+   ]
+  },
+  {
+   "i": 110,
+   "q": "Какие способы оплаты доступны?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Оплата производится напрямую коллекционеру — обычно переводом на карту Сбербанка или другого банка (источник: [Вопросы-ответы, Цветы почтой BeautyFlora]).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:inphormacija-o-magazine:4",
+    "page:inphormacija-o-magazine:3",
+    "page:sluzhba-zaboty:2",
+    "page:oplata:0"
+   ]
+  },
+  {
+   "i": 111,
+   "q": "Какие растения можно найти в каталоге магазина?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Комнатные растения (Бугенвиллии, Адениумы, Фиалки), садовые растения (многолетники, гортензии, хосты, лилейники, астильбы, ирисы, примулы, морозники, пионы, луковичные, нарциссы), саженцы и наборы рас",
+   "top": [
+    "page:kak-sdelat-zakaz:1",
+    "page:kak-sdelat-zakaz-ch-1:0",
+    "page:inphormacija-o-magazine:1",
+    "page:akciya-fotootchet-v-socsetyax:1",
+    "page:politika-konfidencialnosti:2"
+   ]
+  },
+  {
+   "i": 112,
+   "q": "Каков срок доставки растений?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "3-14 дней (Инструкция пользователя сайта beautyflora)",
+   "top": [
+    "page:instrukcija-polzovatelja:3",
+    "page:oplata:1",
+    "page:pretenzii-po-kachestvu:0",
+    "page:dostavka-i-oplata:0",
+    "page:gostevaya-kniga:0"
+   ]
+  },
+  {
+   "i": 113,
+   "q": "Как добавить растение в корзину?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нажмите кнопку \"Купить\" — растение добавится в корзину (Инструкция пользователя сайта beautyflora).",
+   "top": [
+    "page:glavnaya:1",
+    "page:voprosy-i-otvety:1",
+    "page:kak-sdelat-zakaz-ch-2:0",
+    "page:instrukcija-polzovatelja:1",
+    "page:kak-sdelat-zakaz-ch-1:0"
+   ]
+  },
+  {
+   "i": 114,
+   "q": "Как оставить отзыв через Яндекс Картах?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Откройте страницу BeautyFlora на Яндекс Картах, нажмите «Написать отзыв», оцените работу, напишите текст и прикрепите фото (по желанию), затем нажмите «Отправить» (источник: [Как написать отзыв]).",
+   "top": [
+    "page:kak-napisat-otzyv:0",
+    "page:kak-napisat-otzyv:1",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:4",
+    "page:chasto-zadavaemye-voprosy-2:5",
+    "page:kak-napisat-otzyv:2"
+   ]
+  },
+  {
+   "i": 115,
+   "q": "Какой срок обработки заказа после оплаты?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Оплаченные заказы отправляются в течение недели после оплаты (если позволяет погода) (фрагмент [Оплата заказов]).",
+   "top": [
+    "page:oplata:1",
+    "page:kak-posmotret-svoi-zakazy:2",
+    "page:oplata:0",
+    "page:sluzhba-zaboty:2",
+    "page:instrukcija-polzovatelja:2"
+   ]
+  },
+  {
+   "i": 116,
+   "q": "Какой срок доставки у заказа 1284?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "7 дней (фотоотчет о заказе 1284).",
+   "top": [
+    "page:oplata:1",
+    "page:kak-my-rabotaem:1",
+    "page:fotootchet-o-zakaze-1284:0",
+    "page:instrukcija-polzovatelja:3",
+    "page:instrukcija-polzovatelja:2"
+   ]
+  },
+  {
+   "i": 117,
+   "q": "Сколько времени занимает ответ по электронной почте?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Ответ: Обычно в течение нескольких часов (источник: [Мы на связи, Цветы почтой BeautyFlora]).",
+   "top": [
+    "page:inphormacija-o-magazine:4",
+    "page:my-na-svjazi:0",
+    "page:kak-my-rabotaem:4",
+    "page:politika-konfidencialnosti:3",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:3"
+   ]
+  },
+  {
+   "i": 118,
+   "q": "Какие условия для участия в акции?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Факт: необходимо сделать фотоотзыв о заказе в соцсетях после получения посылки (источник: [Акции]).",
+   "top": [
+    "product:3619",
+    "page:instrukcija-polzovatelja:5",
+    "page:oplata:0",
+    "page:pretenzii-po-kachestvu:1",
+    "page:akcii-i-konkursy:0"
+   ]
+  },
+  {
+   "i": 119,
+   "q": "Какая почта используется для объединения учётных записей?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "irina@beautyflora.ru (источник: [Логин и пароль для сайта BeautyFlora])",
+   "top": [
+    "page:login-i-parol-dlya-sajta-beautyflora:3",
+    "page:login-i-parol-dlya-sajta-beautyflora:0",
+    "page:kak-posmotret-svoi-zakazy:4",
+    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:instrukcija-polzovatelja:3"
+   ]
+  },
+  {
+   "i": 120,
+   "q": "Как восстановить пароль для входа в личный кабинет?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Восстановите пароль через функцию сброса пароля на сайте (источник: [Логин и пароль для сайта BeautyFlora]).",
+   "top": [
+    "page:login-i-parol-dlya-sajta-beautyflora:0",
+    "page:login-i-parol-dlya-sajta-beautyflora:1",
+    "page:kak-posmotret-svoi-zakazy:1",
+    "page:login-i-parol-dlya-sajta-beautyflora:5",
+    "page:login-i-parol-dlya-sajta-beautyflora:2"
+   ]
+  },
+  {
+   "i": 121,
+   "q": "Как проверить правильность адреса доставки?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Проверьте адрес при оформлении заказа и в письме подтверждения («Как сделать заказ ч.2»).",
+   "top": [
+    "page:kak-my-rabotaem:1",
+    "page:kak-sdelat-zakaz-ch-2:0",
+    "page:pravila-kommentariev:0",
+    "page:pravila-kommentariev:1",
+    "page:chasto-zadavaemye-voprosy-2:5"
+   ]
+  },
+  {
+   "i": 122,
+   "q": "Какой срок для подачи претензии по качеству?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "3 календарных дня (фрагмент 3).",
+   "top": [
+    "page:pretenzii-po-kachestvu:3",
+    "page:pretenzii-po-kachestvu:1",
+    "page:pretenzii-po-kachestvu:2",
+    "page:pretenzii-po-kachestvu:0",
+    "page:podpishi-na-novosti-sajta-beautyfloraru:1"
+   ]
+  },
+  {
+   "i": 123,
+   "q": "Можно ли заказать растения в подарочную упаковку?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Вопросы-ответы, Цветы почтой BeautyFlora).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:upakovka-rastenij:6",
+    "page:chasto-zadavaemye-voprosy-2:4",
+    "page:instrukcija-polzovatelja:4",
+    "page:kak-sdelat-zakaz:5"
+   ]
+  },
+  {
+   "i": 124,
+   "q": "Можно ли оплатить при получении?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Вопросы-ответы, Цветы почтой BeautyFlora).",
+   "top": [
+    "page:sluzhba-zaboty:2",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:kak-my-rabotaem:5",
+    "page:voprosy-i-otvety:2"
+   ]
+  },
+  {
+   "i": 125,
+   "q": "Сколько времени хранятся данные заказов?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "5 лет (Политика конфиденциальности).",
+   "top": [
+    "page:politika-konfidencialnosti:4",
+    "page:politika-konfidencialnosti:3",
+    "page:inphormacija-o-magazine:4",
+    "page:politika-konfidencialnosti:5",
+    "page:politika-konfidencialnosti:1"
+   ]
+  },
+  {
+   "i": 126,
+   "q": "Где можно найти подтверждение заказа после его оформления?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Подтверждение заказа приходит на электронную почту (Инструкция пользователя).",
+   "top": [
+    "page:voprosy-i-otvety:0",
+    "page:oferta:0",
+    "page:kak-posmotret-svoi-zakazy:2",
+    "page:kak-my-rabotaem:1",
+    "page:kak-my-rabotaem:2"
+   ]
+  },
+  {
+   "i": 127,
+   "q": "Какие требования к фотографиям в конкурсе?",
+   "hit": true,
+   "ok": false,
+   "why": "числа вне документа",
+   "answer": "Фотографии должны быть в альбомном формате, с разрешением минимум 800×600 пикселей, фон — светло-серый или нейтральный (конкурс \"Наше цветочное счастье\").",
+   "top": [
+    "page:konkurs-nashe-cvetochnoe-schaste:0",
+    "page:konkurs-nashe-cvetochnoe-schaste:1",
+    "product:2640",
+    "page:pravila-kommentariev:2",
+    "product:3021"
+   ]
+  },
+  {
+   "i": 128,
+   "q": "Как подтвердить подписку на новости после получения письма?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нужно пройти по ссылке в письме (из фрагмента [Как подписаться на новости сайта Beautyflora.ru?]).",
+   "top": [
+    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:kak-my-rabotaem:2",
+    "page:kak-my-rabotaem:5",
+    "page:politika-konfidencialnosti:3"
+   ]
+  },
+  {
+   "i": 129,
+   "q": "В какое время года вы отправляете растения?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "С апреля по октябрь (источник: [Вопросы и ответы, Цветы почтой | BeautyFlora]).",
+   "top": [
+    "page:voprosy-i-otvety:4",
+    "page:kak-sdelat-zakaz:5",
+    "page:dostavka-i-oplata:0",
+    "page:oplata:0",
+    "page:voprosy-i-otvety:3"
+   ]
+  },
+  {
+   "i": 130,
+   "q": "Как упаковываются садовые растения с закрытой корневой системой?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Садовые растения с закрытой корневой системой упаковываются в контейнеры или пакеты с землёй, корневой ком увлажняется, герметизируется пищевой плёнкой или специальным пакетом, а затем фиксируется в к",
+   "top": [
+    "page:upakovka-rastenij:1",
+    "page:upakovka-rastenij:0",
+    "page:inphormacija-o-magazine:2",
+    "page:voprosy-i-otvety:5",
+    "page:glavnaya:0"
+   ]
+  },
+  {
+   "i": 131,
+   "q": "Сколько лет команда BeautyFlora занимается выращиванием растений?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "15 лет (информация о магазине коллекционеров растений Цветы почтой BeautyFlora).",
+   "top": [
+    "page:inphormacija-o-magazine:0",
+    "page:inphormacija-o-magazine:4",
+    "page:pochemu-vybirajut-nas:0",
+    "page:voprosy-i-otvety:1",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:2"
+   ]
+  },
+  {
+   "i": 132,
+   "q": "Как выбрать растения для заказа?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Выбирая растения, вы можете сортировать их по названию, цене, новинкам и наличию (1). Источник: [Как сделать заказ ч.1]",
+   "top": [
+    "page:kak-sdelat-zakaz-ch-1:0",
+    "page:voprosy-i-otvety:3",
+    "page:kak-my-rabotaem:0",
+    "page:instrukcija-polzovatelja:4",
+    "page:kak-posmotret-svoi-zakazy:2"
+   ]
+  },
+  {
+   "i": 133,
+   "q": "Какой статус заказа появляется после оплаты?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "\"Оплачено\" (Инструкция: как посмотреть свои заказы)",
+   "top": [
+    "page:kak-posmotret-svoi-zakazy:2",
+    "page:oplata:0",
+    "page:oplata:1",
+    "page:sluzhba-zaboty:2",
+    "page:instrukcija-polzovatelja:2"
+   ]
+  },
+  {
+   "i": 134,
+   "q": "Как узнать стоимость почтовой пересылки?",
+   "hit": true,
+   "ok": false,
+   "why": "числа вне документа",
+   "answer": "Чтобы узнать стоимость почтовой пересылки, используйте калькулятор Почты России, введя индексы отправителя (216400) и получателя, вес и размеры посылки (BeautyFlora).",
+   "top": [
+    "page:dostavka-i-oplata:1",
+    "page:voprosy-i-otvety:2",
+    "page:voprosy-i-otvety:3",
+    "page:voprosy-i-otvety:0",
+    "page:instrukcija-polzovatelja:2"
+   ]
+  },
+  {
+   "i": 135,
+   "q": "Какой срок действия претензии по внешним повреждениям растений?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "3 календарных дня (фрагмент [Претензии по качеству]).",
+   "top": [
+    "page:pretenzii-po-kachestvu:2",
+    "page:pretenzii-po-kachestvu:1",
+    "page:oferta:1",
+    "page:pretenzii-po-kachestvu:0",
+    "page:vozvrat-i-obmen:0"
+   ]
+  },
+  {
+   "i": 136,
+   "q": "Как узнать трек-номер посылки?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Трек-номер вы получите на e-mail после отправки посылки (см. раздел \"E-mail уведомления\" и \"Как мы работаем\").",
+   "top": [
+    "page:instrukcija-polzovatelja:3",
+    "page:kak-my-rabotaem:3",
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:pretenzii-po-kachestvu:2",
+    "page:sluzhba-zaboty:1"
+   ]
+  },
+  {
+   "i": 137,
+   "q": "Как происходит оплата заказа?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка (Вопросы-ответы, Цветы почтой BeautyFlora).",
+   "top": [
+    "page:kak-my-rabotaem:0",
+    "page:voprosy-i-otvety:6",
+    "page:voprosy-i-otvety:5",
+    "product:4852",
+    "page:chasto-zadavaemye-voprosy-2:2"
+   ]
+  },
+  {
+   "i": 138,
+   "q": "Как зарегистрироваться на сайте?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Для регистрации нажмите «Войти» в правом верхнем углу, затем выберите «Регистрация» (источник: [Вопросы-ответы, Цветы почтой BeautyFlora]).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:0",
+    "page:voprosy-i-otvety:6",
+    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+    "page:kak-posmotret-svoi-zakazy:1",
+    "page:instrukcija-polzovatelja:0"
+   ]
+  },
+  {
+   "i": 139,
+   "q": "Какой срок рассмотрения обращений государственных органов?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Срок рассмотрения обращений государственных органов — в сроки, установленные законом (указано в правилах комментариев).",
+   "top": [
+    "page:pravila-kommentariev:2",
+    "page:pretenzii-po-kachestvu:2",
+    "page:pretenzii-po-kachestvu:1",
+    "page:pravila-kommentariev:1",
+    "product:3811"
+   ]
+  },
+  {
+   "i": 140,
+   "q": "Как происходит согласование заказа?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Согласование заказа происходит после выбора растения и связи с коллекционером, который подтверждает детали заказа (источник: [Как мы работаем]).",
+   "top": [
+    "page:kak-my-rabotaem:0",
+    "page:voprosy-i-otvety:6",
+    "page:voprosy-i-otvety:5",
+    "product:4852",
+    "page:chasto-zadavaemye-voprosy-2:2"
+   ]
+  },
+  {
+   "i": 141,
+   "q": "Какой срок для подачи претензии при повреждении растений?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "24 часа с момента получения (фрагмент [Возврат и обмен]).",
+   "top": [
+    "page:vozvrat-i-obmen:0",
+    "page:pretenzii-po-kachestvu:1",
+    "page:oferta:1",
+    "page:pretenzii-po-kachestvu:2",
+    "page:pretenzii-po-kachestvu:0"
+   ]
+  },
+  {
+   "i": 142,
+   "q": "Когда отправляют заказы?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "С апреля по ноябрь, с учётом погоды (Источник: \"Часто задаваемые вопросы | BeautyFlora — ответы на все вопросы\").",
+   "top": [
+    "page:instrukcija-polzovatelja:4",
+    "page:dostavka-i-oplata:1",
+    "page:sluzhba-zaboty:0",
+    "page:chasto-zadavaemye-voprosy:0",
+    "page:dostavka-i-oplata:0"
+   ]
+  },
+  {
+   "i": 143,
+   "q": "Какие данные не передаются нам?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Данные банковских карт — не передаются (Политика конфиденциальности).",
+   "top": [
+    "page:politika-konfidencialnosti:1",
+    "page:politika-konfidencialnosti:3",
+    "page:politika-konfidencialnosti:0",
+    "page:politika-konfidencialnosti:4",
+    "page:podpishi-na-novosti-sajta-beautyfloraru:0"
+   ]
+  },
+  {
+   "i": 144,
+   "q": "Какие часы работы по телефону для вопросов по платежам?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "С 8:00 до 20:00 МСК (фрагмент [Оплата заказов]).",
+   "top": [
+    "page:oplata:3",
+    "page:politika-konfidencialnosti:1",
+    "page:politika-konfidencialnosti:4",
+    "page:dostavka-i-oplata:3",
+    "page:chasto-zadavaemye-voprosy-2:5"
+   ]
+  },
+  {
+   "i": 145,
+   "q": "Сколько времени занимает согласование заказа?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Информация о времени согласования заказа не указана (в предоставленных фрагментах).",
+   "top": [
+    "page:inphormacija-o-magazine:4",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:3",
+    "page:kak-my-rabotaem:4",
+    "page:politika-konfidencialnosti:3",
+    "page:politika-konfidencialnosti:4"
+   ]
+  },
+  {
+   "i": 146,
+   "q": "Какие данные собираются при оформлении заказа?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ФИО, адрес с индексом, телефон, email (Вопросы-ответы, Цветы почтой BeautyFlora)",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:4",
+    "page:politika-konfidencialnosti:2",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:politika-konfidencialnosti:0",
+    "page:oferta:0"
+   ]
+  },
+  {
+   "i": 147,
+   "q": "Как зарегистрироваться на сайте без предварительного оформления заказа?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чтобы зарегистрироваться на сайте без предварительного оформления заказа, нажмите «Войти» в правом верхнем углу, затем выберите «Регистрация» и заполните поля: email, пароль, имя и телефон (Инструкция",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:0",
+    "page:instrukcija-polzovatelja:0",
+    "page:voprosy-i-otvety:6",
+    "page:kak-posmotret-svoi-zakazy:0",
+    "page:kak-posmotret-svoi-zakazy:1"
+   ]
+  },
+  {
+   "i": 148,
+   "q": "Как оплатить заказ после подтверждения менеджером?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Оплата производится переводом на карту коллекционера (Инструкция пользователя сайта beautyflora).",
+   "top": [
+    "page:kak-my-rabotaem:1",
+    "page:chasto-zadavaemye-voprosy:0",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:instrukcija-polzovatelja:2",
+    "page:kak-my-rabotaem:5"
+   ]
+  },
+  {
+   "i": 149,
+   "q": "Как долго растения могут находиться в пересылке?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "До 14 дней (Упаковка растений | интернет-магазин растений BeautyFlora).",
+   "top": [
+    "page:upakovka-rastenij:5",
+    "page:upakovka-rastenij:6",
+    "page:vozvrat-i-obmen:0",
+    "page:kak-sdelat-zakaz:6",
+    "page:instrukcija-polzovatelja:4"
+   ]
+  },
+  {
+   "i": 150,
+   "q": "Как восстановить доступ к личному кабинету, если забыли пароль?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Восстановите пароль через страницу сброса пароля, указав email. (Источник: [Логин и пароль для сайта BeautyFlora])",
+   "top": [
+    "page:login-i-parol-dlya-sajta-beautyflora:2",
+    "page:login-i-parol-dlya-sajta-beautyflora:1",
+    "page:kak-posmotret-svoi-zakazy:1",
+    "page:sluzhba-zaboty:3",
+    "page:kak-posmotret-svoi-zakazy:5"
+   ]
+  },
+  {
+   "i": 151,
+   "q": "Сколько времени занимает доставка заказа?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "В среднем от 3 до 14 дней (информация о магазине Цветы почтой BeautyFlora).",
+   "top": [
+    "page:inphormacija-o-magazine:4",
+    "page:dostavka-i-oplata:4",
+    "page:dostavka-i-oplata:0",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:3",
+    "page:voprosy-i-otvety:1"
+   ]
+  },
+  {
+   "i": 152,
+   "q": "Сколько времени занимает доставка растений?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "От 3 до 14 дней (информация о магазине).",
+   "top": [
+    "page:inphormacija-o-magazine:4",
+    "page:voprosy-i-otvety:1",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:3",
+    "page:dostavka-i-oplata:0",
+    "page:kak-my-rabotaem:4"
+   ]
+  },
+  {
+   "i": 153,
+   "q": "Как оплатить заказ и нужно ли сообщать об оплате?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка. Сообщать об оплате обязательно (источник: [Вопросы-ответы, Цветы почтой | BeautyFlora]).",
+   "top": [
+    "page:voprosy-i-otvety:2",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:kak-my-rabotaem:5",
+    "page:chasto-zadavaemye-voprosy-2:1",
+    "page:chasto-zadavaemye-voprosy:0"
+   ]
+  },
+  {
+   "i": 154,
+   "q": "Какие преимущества даёт живое общение с коллекционером?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Вы получаете консультации по уходу от человека, который вырастил растение (источник: [Как сделать заказ]).",
+   "top": [
+    "page:kak-sdelat-zakaz:1",
+    "page:inphormacija-o-magazine:2",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:0",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:3"
+   ]
+  },
+  {
+   "i": 155,
+   "q": "Как оплатить заказ полностью?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка (Вопросы-ответы, Цветы почтой | BeautyFlora).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy:0",
+    "page:kak-my-rabotaem:5",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:voprosy-i-otvety:2",
+    "page:sluzhba-zaboty:2"
+   ]
+  },
+  {
+   "i": 156,
+   "q": "Какие растения можно купить у Ирины?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Комнатные растения, садовые растения, фиалки, хосты, хойю, пролески, гортензии, ахименесы (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora; Отзывы покупателей).",
+   "top": [
+    "page:kak-sdelat-zakaz-ch-1:0",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:2",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:1",
+    "page:inphormacija-o-magazine:3",
+    "page:akciya-fotootchet-v-socsetyax:1"
+   ]
+  },
+  {
+   "i": 157,
+   "q": "Какие способы оплаты предлагает коллекционер?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Оплата производится напрямую коллекционеру — обычно переводом на карту Сбербанка или другого банка (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora).",
+   "top": [
+    "page:kak-my-rabotaem:1",
+    "page:kak-sdelat-zakaz:2",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:oplata:0",
+    "page:inphormacija-o-magazine:4"
+   ]
+  },
+  {
+   "i": 158,
+   "q": "Какую информацию нужно указать для отправки?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ФИО получателя, точный адрес с индексом, контактный телефон, email (источник: [Вопросы-ответы, Цветы почтой BeautyFlora]).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:4",
+    "page:oplata:2",
+    "page:instrukcija-polzovatelja:2",
+    "page:login-i-parol-dlya-sajta-beautyflora:3",
+    "page:voprosy-i-otvety:2"
+   ]
+  },
+  {
+   "i": 159,
+   "q": "Как восстановить пароль, если его забыли?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Используйте функцию сброса пароля на сайте — введите email, получите ссылку для сброса (источник: [Логин и пароль для сайта BeautyFlora]).",
+   "top": [
+    "page:login-i-parol-dlya-sajta-beautyflora:1",
+    "page:login-i-parol-dlya-sajta-beautyflora:2",
+    "page:sluzhba-zaboty:3",
+    "page:kak-posmotret-svoi-zakazy:1",
+    "page:chasto-zadavaemye-voprosy-2:5"
+   ]
+  },
+  {
+   "i": 160,
+   "q": "Какие условия по упаковке растений указаны в тексте?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Факт: Используются прочные двухслойные картонные коробки, пищевая плёнка, мох, бумажные салфетки и наполнители (источник: [Упаковка растений | интернет-магазин растений BeautyFlora]).",
+   "top": [
+    "page:upakovka-rastenij:0",
+    "page:dostavka-i-oplata:0",
+    "page:instrukcija-polzovatelja:4",
+    "page:upakovka-rastenij:4",
+    "page:kak-sdelat-zakaz:2"
+   ]
+  },
+  {
+   "i": 161,
+   "q": "Какая дата обновления информации на сайте?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "22 ноября 2026 года (Политика конфиденциальности).",
+   "top": [
+    "page:politika-konfidencialnosti:5",
+    "page:login-i-parol-dlya-sajta-beautyflora:6",
+    "page:kak-posmotret-svoi-zakazy:6",
+    "page:chasto-zadavaemye-voprosy-2:0",
+    "page:pravila-kommentariev:2"
+   ]
+  },
+  {
+   "i": 162,
+   "q": "Как долго идёт посылка?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "3–14 дней (Инструкция пользователя сайта beautyflora).",
+   "top": [
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:kak-my-rabotaem:5",
+    "page:instrukcija-polzovatelja:3",
+    "page:kak-my-rabotaem:3",
+    "page:otzyvy-pokupatelej-beautyflora-2015-god:1"
+   ]
+  },
+  {
+   "i": 163,
+   "q": "Как долго рассматривается жалоба на комментарий?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "В течение одного рабочего дня (shop@test.beautyflora.ru).",
+   "top": [
+    "page:pravila-kommentariev:1",
+    "page:pravila-kommentariev:2",
+    "page:vozvrat-i-obmen:0",
+    "page:instrukcija-polzovatelja:2",
+    "page:pravila-kommentariev:0"
+   ]
+  },
+  {
+   "i": 164,
+   "q": "Как долго может занимать отправка в праздничные сезоны?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Может занимать больше времени (фрагмент [Как мы работаем] Как мы работаем).",
+   "top": [
+    "page:kak-my-rabotaem:4",
+    "page:kak-my-rabotaem:2",
+    "page:oplata:1",
+    "page:kak-my-rabotaem:5",
+    "page:dostavka-i-oplata:1"
+   ]
+  },
+  {
+   "i": 165,
+   "q": "Какой срок оплаты заказа?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "3-5 дней (фрагмент [Оплата заказов]).",
+   "top": [
+    "page:oplata:1",
+    "page:sluzhba-zaboty:2",
+    "page:oplata:0",
+    "page:instrukcija-polzovatelja:2",
+    "page:instrukcija-polzovatelja:3"
+   ]
+  },
+  {
+   "i": 166,
+   "q": "Какой способ оплаты предусмотрен?",
+   "hit": false,
+   "ok": true,
+   "why": "ок",
+   "answer": "Банковский перевод, оплата картой (оплата заказов).",
+   "top": [
+    "page:sluzhba-zaboty:2",
+    "page:oplata:0",
+    "page:oplata:1",
+    "page:kak-sdelat-zakaz:2",
+    "page:login-i-parol-dlya-sajta-beautyflora:4"
+   ]
+  },
+  {
+   "i": 167,
+   "q": "До какого времени можно принять участие в конкурсе?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "До 1 марта 2014г (Конкурс \"Наше цветочное счастье\").",
+   "top": [
+    "page:konkurs-nashe-cvetochnoe-schaste:0",
+    "page:konkurs-nashe-cvetochnoe-schaste:1",
+    "page:politika-konfidencialnosti:3",
+    "product:4053",
+    "product:2234"
+   ]
+  },
+  {
+   "i": 168,
+   "q": "Какая сумма заказов требуется для получения накопительной скидки?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "18 000 руб (фрагмент 1)",
+   "top": [
+    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:login-i-parol-dlya-sajta-beautyflora:3",
+    "page:fotootchet-o-zakaze-404:0",
+    "page:oplata:0",
+    "page:login-i-parol-dlya-sajta-beautyflora:1"
+   ]
+  },
+  {
+   "i": 169,
+   "q": "Какая цена у товара Набор фиалок Крупноцветковый 8?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "600 RUB (ir502nab)",
+   "top": [
+    "product:2979",
+    "product:2194",
+    "product:2947",
+    "product:2182",
+    "product:2170"
+   ]
+  },
+  {
+   "i": 170,
+   "q": "Есть ли в наличии Лилейник, Н-5?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Лилейник, Н-5).",
+   "top": [
+    "product:3285",
+    "product:4490",
+    "product:4494",
+    "product:3292",
+    "product:3819"
+   ]
+  },
+  {
+   "i": 171,
+   "q": "Назовите артикул Вейгела, Red Prince.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Len2Veg (фрагмент 1)",
+   "top": [
+    "product:2861",
+    "product:3765",
+    "product:2480",
+    "product:2495",
+    "product:4092"
+   ]
+  },
+  {
+   "i": 172,
+   "q": "Что за растение Чубушник карликовый Silberregen?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Чубушник карликовый Silberregen — это декоративный кустарник с крупными белыми ароматными цветками, высотой 0,8–1,2 м (описание товара).",
+   "top": [
+    "product:4959",
+    "product:4661",
+    "product:3238",
+    "product:4836",
+    "product:3094"
+   ]
+  },
+  {
+   "i": 173,
+   "q": "Почём Примула belarina, Pink Ice?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "280 RUB (Примула belarina, Pink Ice)",
+   "top": [
+    "product:4173",
+    "product:4171",
+    "product:4406",
+    "product:3719",
+    "product:4168"
+   ]
+  },
+  {
+   "i": 174,
+   "q": "Адениум Black Dragon есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Факт: есть в наличии (Адениум Black Dragon, 1).",
+   "top": [
+    "product:4417",
+    "product:4227",
+    "product:4312",
+    "product:4815",
+    "product:4641"
+   ]
+  },
+  {
+   "i": 175,
+   "q": "Какой артикул у товара Хоста желто-зеленая?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir6004host (первый фрагмент)",
+   "top": [
+    "product:2910",
+    "product:3740",
+    "product:4325",
+    "product:3470",
+    "product:2335"
+   ]
+  },
+  {
+   "i": 176,
+   "q": "Расскажи про Фиалка ЛЕ-Кассиопея, стартер.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка ЛЕ-Кассиопея, стартер — это взрослая детка с розовыми махровыми цветами с синим фэнтези и зеленой каймой, на темно-зеленых волнистых листьях (источник: [Фиалка ЛЕ-Кассиопея, стартер]).",
+   "top": [
+    "product:4058",
+    "product:3569",
+    "product:3578",
+    "product:4849",
+    "product:3211"
+   ]
+  },
+  {
+   "i": 177,
+   "q": "Какая цена у товара Адениум, Мультипрививка 25?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "2800 RUB (фрагмент [Адениум, Мультипрививка 25])",
+   "top": [
+    "product:4785",
+    "product:4817",
+    "product:4783",
+    "product:4815",
+    "product:4635"
+   ]
+  },
+  {
+   "i": 178,
+   "q": "Хирита, Tamiana детка есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Хирита, Tamiana детка).",
+   "top": [
+    "product:2204",
+    "product:2998",
+    "product:3187",
+    "product:3316",
+    "product:2724"
+   ]
+  },
+  {
+   "i": 179,
+   "q": "Назовите артикул Фиалка АВ-Золотая звезда,укорененный.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir2ZolZ24 (Фиалка АВ-Золотая звезда,укорененный)",
+   "top": [
+    "product:4871",
+    "product:4762",
+    "product:3504",
+    "product:3885",
+    "product:4038"
+   ]
+  },
+  {
+   "i": 180,
+   "q": "Что за растение Набор фиалок, Крупноцветковый 10 укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Набор фиалок, Крупноцветковый 10 укорененный — это 10 укорененных черенков фиалок с крупными цветами, выбранных продавцем (источник: описание товара).",
+   "top": [
+    "product:2943",
+    "product:2947",
+    "product:2945",
+    "product:2977",
+    "product:2182"
+   ]
+  },
+  {
+   "i": 181,
+   "q": "Какая цена у товара Жимолость блестящая?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "250 RUB (Жимолость блестящая)",
+   "top": [
+    "product:4734",
+    "product:1987",
+    "product:2240",
+    "product:2724",
+    "product:2806"
+   ]
+  },
+  {
+   "i": 182,
+   "q": "Гортензия Анабель есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Гортензия Анабель).",
+   "top": [
+    "product:2313",
+    "product:4566",
+    "product:4581",
+    "product:3258",
+    "product:4472"
+   ]
+  },
+  {
+   "i": 183,
+   "q": "Назовите артикул Фиалка Misty Cloud, детка.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir546saraz (Фиалка Misty Cloud, детка)",
+   "top": [
+    "product:2713",
+    "product:1949",
+    "product:2894",
+    "product:3316",
+    "product:2724"
+   ]
+  },
+  {
+   "i": 184,
+   "q": "Что за растение Бугенвиллия Dauphine, стартер?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Бугенвиллия Dauphine, стартер — это взрослое растение с сочно-рубиновыми прицветниками и зелеными листьями с белой окантовкой (источник: [reference:0]).",
+   "top": [
+    "product:4199",
+    "product:3709",
+    "product:3341",
+    "product:4213",
+    "product:3355"
+   ]
+  },
+  {
+   "i": 185,
+   "q": "Почём Дисхидия?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "200 RUB (ир16x)",
+   "top": [
+    "product:2628"
+   ]
+  },
+  {
+   "i": 186,
+   "q": "Адениум Orange Narcissus, 2 есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (фрагмент [Адениум Orange Narcissus, 2]).",
+   "top": [
+    "product:4428",
+    "product:4328",
+    "product:4236",
+    "product:4815",
+    "product:4637"
+   ]
+  },
+  {
+   "i": 187,
+   "q": "Назовите артикул Фиалка ЛЕ-Изящный Век.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir23LE-IW (Фиалка ЛЕ-Изящный Век)",
+   "top": [
+    "product:4849",
+    "product:4537",
+    "product:4611",
+    "product:2544",
+    "product:3963"
+   ]
+  },
+  {
+   "i": 188,
+   "q": "Расскажи про Фиалка Ancient Lace.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка Ancient Lace — крупноцветковая, с нежно-розовыми полумахровыми цветами в форме бабочки и зеленоватой каймой, тёмно-зелёный волнистый лист (источник: [Фиалка Ancient Lace]).",
+   "top": [
+    "product:1909",
+    "page:konkurs-nashe-cvetochnoe-schaste:1",
+    "page:konkurs-nashe-cvetochnoe-schaste:0",
+    "page:my-na-svjazi:0",
+    "page:kak-napisat-otzyv:0"
+   ]
+  },
+  {
+   "i": 189,
+   "q": "Почём Морозник красный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "400 RUB (Морозник красный)",
+   "top": [
+    "product:2257",
+    "product:3858",
+    "product:5015",
+    "product:4777",
+    "product:3136"
+   ]
+  },
+  {
+   "i": 190,
+   "q": "Есть ли в наличии Адениум Marble Rose?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Адениум Marble Rose, 2).",
+   "top": [
+    "product:4408",
+    "product:4677",
+    "product:4332",
+    "product:4817",
+    "product:4092"
+   ]
+  },
+  {
+   "i": 191,
+   "q": "Какой артикул у товара Фиалка ЛЕ-Айседора, детка?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir02318det (Фиалка ЛЕ-Айседора, детка)",
+   "top": [
+    "product:3381",
+    "product:3483",
+    "product:3509",
+    "product:3046",
+    "product:4702"
+   ]
+  },
+  {
+   "i": 192,
+   "q": "Что за растение Тысячелистник, Жемчужница?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Многолетник с белоснежными махровыми цветками (описание в фрагменте о товаре Тысячелистник, Жемчужница).",
+   "top": [
+    "product:2857",
+    "page:gostevaya-kniga:8",
+    "page:gostevaya-kniga:7",
+    "product:4213",
+    "page:gostevaya-kniga:6"
+   ]
+  },
+  {
+   "i": 193,
+   "q": "Сколько стоит Фиалка АВ-Переменная облачность,детка?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "180 RUB (Фиалка АВ-Переменная облачность,детка)",
+   "top": [
+    "product:4759",
+    "product:4749",
+    "product:4881",
+    "product:4681",
+    "product:4700"
+   ]
+  },
+  {
+   "i": 194,
+   "q": "Есть ли в наличии Фиалка Rosie Ruffles, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Фиалка Rosie Ruffles, укорененный).",
+   "top": [
+    "product:2718",
+    "product:1967",
+    "product:1991",
+    "product:1971",
+    "product:5002"
+   ]
+  },
+  {
+   "i": 195,
+   "q": "Какой артикул у товара Фиалка Н-Андромеда?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir215and (Фиалка Н-Андромеда)",
+   "top": [
+    "product:4008",
+    "product:4465",
+    "page:otzyvy-pokupatelej-beautyflora-2019-god:5",
+    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "product:4545"
+   ]
+  },
+  {
+   "i": 196,
+   "q": "Расскажи про Бугенвиллия Pixie queen (yellow center), стартер.",
+   "hit": true,
+   "ok": false,
+   "why": "название",
+   "answer": "В наличии: нет (ir5yst9bug).",
+   "top": [
+    "product:3922",
+    "product:3168",
+    "product:3918",
+    "product:3088",
+    "product:3079"
+   ]
+  },
+  {
+   "i": 197,
+   "q": "Сколько стоит Хоста голубая?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "250 RUB (Хоста голубая)",
+   "top": [
+    "product:4670",
+    "product:3465",
+    "product:2520",
+    "product:4562",
+    "product:2565"
+   ]
+  },
+  {
+   "i": 198,
+   "q": "Есть ли в наличии Адениум Amily, 1?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Адениум Amily, 1).",
+   "top": [
+    "product:4103",
+    "product:4785",
+    "product:4129",
+    "product:4087",
+    "product:4677"
+   ]
+  },
+  {
+   "i": 199,
+   "q": "Назовите артикул Кореопсис крупноцветковый.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir0241mno (фрагмент 1)",
+   "top": [
+    "product:2612",
+    "product:2979",
+    "product:2170",
+    "product:2194",
+    "product:2977"
+   ]
+  },
+  {
+   "i": 200,
+   "q": "Расскажи про Адениум Amily.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Адениум Amily — привитый сорт с махровыми цветками кремово-розового цвета с малиновыми штрихами (описание товара \"Адениум Amily, 1\").",
+   "top": [
+    "product:4785",
+    "product:4129",
+    "product:4103",
+    "product:4087",
+    "product:4817"
+   ]
+  },
+  {
+   "i": 201,
+   "q": "Сколько стоит Астильба Younique Salmon?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "150 RUB (Астильба Younique Salmon)",
+   "top": [
+    "product:3228",
+    "product:3704",
+    "product:2549",
+    "product:2902",
+    "product:3387"
+   ]
+  },
+  {
+   "i": 202,
+   "q": "Есть ли в наличии Адениум KO 24. 1?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Адениум KO 24. 1).",
+   "top": [
+    "product:4282",
+    "product:4624",
+    "product:4647",
+    "product:4179",
+    "product:4288"
+   ]
+  },
+  {
+   "i": 203,
+   "q": "Назовите артикул Бугенвиллия Mini Thai Yellow.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir6591bug (первый фрагмент)",
+   "top": [
+    "product:3124",
+    "product:3341",
+    "product:3922",
+    "product:3420",
+    "product:3168"
+   ]
+  },
+  {
+   "i": 204,
+   "q": "Расскажи про Фиалка Lemon Kisses.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка Lemon Kisses — сорт с махровыми белыми цветами и лимонно-желтым центром (источник: [Фиалка Lemon Kisses]).",
+   "top": [
+    "product:2581",
+    "product:4175",
+    "page:konkurs-nashe-cvetochnoe-schaste:1",
+    "product:4734",
+    "page:konkurs-nashe-cvetochnoe-schaste:0"
+   ]
+  },
+  {
+   "i": 205,
+   "q": "Сколько стоит Лилейник, Girl Scout?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "210 RUB (Лилейник, Girl Scout)",
+   "top": [
+    "product:3392",
+    "product:5103",
+    "product:3830",
+    "product:4486",
+    "product:4497"
+   ]
+  },
+  {
+   "i": 206,
+   "q": "Есть ли в наличии Астильба Look at Me?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Астильба Look at Me).",
+   "top": [
+    "product:3387",
+    "product:3702",
+    "product:3221",
+    "product:3226",
+    "product:3223"
+   ]
+  },
+  {
+   "i": 207,
+   "q": "Назовите артикул Хоста Tokudama Flavocircinalis.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "kir+ ir6005 (фрагмент 1)",
+   "top": [
+    "product:2915",
+    "product:3877",
+    "product:2905",
+    "product:4325",
+    "product:3062"
+   ]
+  },
+  {
+   "i": 208,
+   "q": "Расскажи про Фиалка Irish Maiden, стартер.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка Irish Maiden, стартер — взрослая детка с махровыми бело-зелёными цветами с розовым центром (ir5528star).",
+   "top": [
+    "product:2924",
+    "product:1937",
+    "product:2922",
+    "product:4058",
+    "product:3537"
+   ]
+  },
+  {
+   "i": 209,
+   "q": "Сколько стоит Набор фиалок Фэнтези 8 детки?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "1200 RUB (Набор фиалок Фэнтези 8 детки)",
+   "top": [
+    "product:2989",
+    "product:2987",
+    "product:2202",
+    "product:2971",
+    "product:2174"
+   ]
+  },
+  {
+   "i": 210,
+   "q": "Есть ли в наличии Бугенвиллия, Pixie Queen variegata | стартер?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (ir55581bug).",
+   "top": [
+    "product:3088",
+    "product:3344",
+    "product:4841",
+    "product:3350",
+    "product:3918"
+   ]
+  },
+  {
+   "i": 211,
+   "q": "Назовите артикул Набор фиалок Крупноцветковый 8 детки.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir502detki (первый фрагмент)",
+   "top": [
+    "product:2979",
+    "product:2977",
+    "product:2194",
+    "product:2947",
+    "product:2182"
+   ]
+  },
+  {
+   "i": 212,
+   "q": "Что за растение Фиалка АВ-Шелковые розы, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Укорененный лист фиалки сорта АВ-Шелковые розы (источник: описание товара).",
+   "top": [
+    "product:4900",
+    "product:4728",
+    "product:4700",
+    "product:4479",
+    "product:4475"
+   ]
+  },
+  {
+   "i": 213,
+   "q": "Сколько стоит Фиалка РС-Кабаре?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "70 RUB (Фиалка РС-Кабаре, описание товара)",
+   "top": [
+    "product:2576",
+    "page:voprosy-i-otvety:1",
+    "page:otzyvy-pokupatelej-beautyflora-2019-god:2",
+    "product:2462",
+    "product:2082"
+   ]
+  },
+  {
+   "i": 214,
+   "q": "Примула зибольда, Dansing Ladies есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (ir1DanLad).",
+   "top": [
+    "product:3744",
+    "product:3747",
+    "product:2273",
+    "product:2276",
+    "product:3754"
+   ]
+  },
+  {
+   "i": 215,
+   "q": "Какой артикул у товара Набор неприхотливых хост?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir192nabor (второй фрагмент)",
+   "top": [
+    "product:3778",
+    "product:3642",
+    "product:3648",
+    "product:3636",
+    "product:5005"
+   ]
+  },
+  {
+   "i": 216,
+   "q": "Что за растение Хоста зеленая?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Хоста зеленая — многолетнее растение с зелеными листьями, имеющими едва заметную белую кайму по краю (источник: описание товара).",
+   "top": [
+    "product:2910",
+    "product:3740",
+    "product:2335",
+    "page:gostevaya-kniga:8",
+    "page:gostevaya-kniga:7"
+   ]
+  },
+  {
+   "i": 217,
+   "q": "Почём Лилейник, Pumpkin Bandit?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "250 RUB (Лилейник, Pumpkin Bandit)",
+   "top": [
+    "product:3811",
+    "product:3392",
+    "product:4486",
+    "product:4497",
+    "product:3397"
+   ]
+  },
+  {
+   "i": 218,
+   "q": "Есть ли в наличии Лилейник, Darla Anita?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (фрагмент 1).",
+   "top": [
+    "product:3687",
+    "product:3392",
+    "product:4486",
+    "product:4497",
+    "product:3397"
+   ]
+  },
+  {
+   "i": 219,
+   "q": "Какой артикул у товара Фиалка РС-Принцесса Вишенка?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir553rep1 (первый фрагмент)",
+   "top": [
+    "product:2602",
+    "product:2753",
+    "product:2462",
+    "product:2082",
+    "product:2092"
+   ]
+  },
+  {
+   "i": 220,
+   "q": "Расскажи про Фиалка ЕК-Сахарная роза.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка ЕК-Сахарная роза — сорт с крупными махровыми белоснежными цветами, напоминающими сахар (ir427kor).",
+   "top": [
+    "product:2042",
+    "product:2825",
+    "product:3065",
+    "product:2283",
+    "product:3304"
+   ]
+  },
+  {
+   "i": 221,
+   "q": "Почём Фиалка ЛЕ-Айседора?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "90 RUB (Фиалка ЛЕ-Айседора, артикул ir02318д).",
+   "top": [
+    "product:3483",
+    "product:3381",
+    "product:3509",
+    "page:otzyvy-pokupatelej-beautyflora-2019-god:2",
+    "page:otzyvy-pokupatelej-beautyflora-2019-god:3"
+   ]
+  },
+  {
+   "i": 222,
+   "q": "Есть ли в наличии Хоста Patriot?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Хоста Patriot).",
+   "top": [
+    "product:4310",
+    "product:2910",
+    "product:3470",
+    "page:instrukcija-polzovatelja:4",
+    "product:3877"
+   ]
+  },
+  {
+   "i": 223,
+   "q": "Назовите артикул Фиалка ЛЕ-Сюрприз Зимы.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir517fil (Фиалка ЛЕ-Сюрприз Зимы)",
+   "top": [
+    "product:3451",
+    "page:otzyvy-pokupatelej-beautyflora-2018-god:0",
+    "product:3569",
+    "product:2070",
+    "product:2616"
+   ]
+  },
+  {
+   "i": 224,
+   "q": "Расскажи про Адениум Black Widow, 2.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Адениум Black Widow, 2 — привитый сорт с махровыми темно-фиолетово-бордовыми цветками, в 200гр контейнере (описание товара).",
+   "top": [
+    "product:4421",
+    "product:4232",
+    "product:4417",
+    "product:4227",
+    "product:4312"
+   ]
+  },
+  {
+   "i": 225,
+   "q": "Почём Гортензия Пинки винки, 3?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "700 RUB (Гортензия Пинки винки, 3)",
+   "top": [
+    "product:5070",
+    "product:2631",
+    "product:5067",
+    "product:4717",
+    "product:5074"
+   ]
+  },
+  {
+   "i": 226,
+   "q": "Лилейник Желтый есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Лилейник Желтый).",
+   "top": [
+    "product:2311",
+    "product:3526",
+    "product:2411",
+    "product:3389",
+    "product:3819"
+   ]
+  },
+  {
+   "i": 227,
+   "q": "Какой артикул у товара Лилейник, Н 11?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir1н11 (Лилейник, Н 11)",
+   "top": [
+    "product:3833",
+    "product:4490",
+    "product:4494",
+    "product:3292",
+    "product:3819"
+   ]
+  },
+  {
+   "i": 228,
+   "q": "Что за растение Набор укорененных листьев фиалок?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Набор укорененных листьев фиалок — это набор из 12 укорененных листовых черенков сортовых фиалок (стандарты и полумини) (источник: описание товара).",
+   "top": [
+    "product:4001",
+    "product:3948",
+    "product:2168",
+    "product:2192",
+    "product:2182"
+   ]
+  },
+  {
+   "i": 229,
+   "q": "Сколько стоит Набор фиалок, Миниатюрный 10 укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "1200 RUB (ir527raz2)",
+   "top": [
+    "product:2955",
+    "product:2959",
+    "product:2957",
+    "product:2186",
+    "product:2178"
+   ]
+  },
+  {
+   "i": 230,
+   "q": "Фиалка ЛЕ-Кристина сейчас можно заказать?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (Фиалка ЛЕ-Кристина, описание товара).",
+   "top": [
+    "product:4541",
+    "product:4614",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:chasto-zadavaemye-voprosy-2:4"
+   ]
+  },
+  {
+   "i": 231,
+   "q": "Какой артикул у товара Гортензия Канделайт?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir0343kus (Гортензия Канделайт)",
+   "top": [
+    "product:2635",
+    "product:4827",
+    "product:3258",
+    "product:2313",
+    "product:4472"
+   ]
+  },
+  {
+   "i": 232,
+   "q": "Что за растение Хоста Blue Mouse Ears?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Хоста Blue Mouse Ears — миниатюрная хоста с сизыми листьями и лавандовыми цветами (из описания товара).",
+   "top": [
+    "product:2905",
+    "product:5005",
+    "product:2332",
+    "page:gostevaya-kniga:8",
+    "page:gostevaya-kniga:7"
+   ]
+  },
+  {
+   "i": 233,
+   "q": "Какая цена у товара Бугенвиллия, Pixie Queen variegata?",
+   "hit": true,
+   "ok": false,
+   "why": "цена",
+   "answer": "400 RUB (стартер, артикул ir55581bug)",
+   "top": [
+    "product:3088",
+    "product:4841",
+    "product:3178",
+    "product:3344",
+    "product:3420"
+   ]
+  },
+  {
+   "i": 234,
+   "q": "Есть ли в наличии Хоста Форчуна?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Хоста Форчуна, [Хоста Форчуна]).",
+   "top": [
+    "product:3539",
+    "product:4310",
+    "product:3295",
+    "product:3950",
+    "product:2910"
+   ]
+  },
+  {
+   "i": 235,
+   "q": "Какой артикул у товара Фиалка Blue Silhouette?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir1002min (Фиалка Blue Silhouette)",
+   "top": [
+    "product:2139",
+    "product:2766",
+    "product:2919",
+    "product:2163",
+    "product:1921"
+   ]
+  },
+  {
+   "i": 236,
+   "q": "Что за растение Лилейник, Dan Mahony?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Лилейник Dan Mahony — это сорт лилейника высотой 65 см с цветками до 13 см, светло-красного цвета с тёмно-красным глазком и зелёным горлом, без аромата и повторного цветения (фрагмент 1).",
+   "top": [
+    "product:3822",
+    "product:3819",
+    "product:3830",
+    "product:3129",
+    "product:3687"
+   ]
+  },
+  {
+   "i": 237,
+   "q": "Почём Бугенвиллия Teatime Pixie?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "260 RUB (укорененный черенок, артикул ir5t571bug).",
+   "top": [
+    "product:3182",
+    "product:3068",
+    "product:3355",
+    "product:3359",
+    "product:3099"
+   ]
+  },
+  {
+   "i": 238,
+   "q": "Бугенвиллия, Magic Ice Cream (pink flower) есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (фрагмент 1, 2).",
+   "top": [
+    "product:3157",
+    "product:3909",
+    "product:3084",
+    "product:3918",
+    "product:3913"
+   ]
+  },
+  {
+   "i": 239,
+   "q": "Какой артикул у товара Морозник бордовый?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir8112mor (первый фрагмент)",
+   "top": [
+    "product:3136",
+    "product:5015",
+    "product:3132",
+    "product:5019",
+    "product:3057"
+   ]
+  },
+  {
+   "i": 240,
+   "q": "Расскажи про Гортензия Бонфаер.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Гортензия Бонфаер — метельчатая гортензия с соцветиями до 45 см, цветет с июля по сентябрь, зимостойкая до -30°C (зона 4), окраска цветов меняется от белой до малиново-красной (источник: [Гортензия Бо",
+   "top": [
+    "product:5039",
+    "product:3258",
+    "product:2313",
+    "product:4472",
+    "product:4519"
+   ]
+  },
+  {
+   "i": 241,
+   "q": "Какая цена у товара Фиалка Apache Warbonnet, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "160 RUB (ir005zar-ras)",
+   "top": [
+    "product:2700",
+    "product:1912",
+    "product:5002",
+    "product:2772",
+    "product:2734"
+   ]
+  },
+  {
+   "i": 242,
+   "q": "Фиалка Reigning Beauty, укорененный есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (ir11656ukor)",
+   "top": [
+    "product:3192",
+    "product:2420",
+    "product:5002",
+    "product:2772",
+    "product:2734"
+   ]
+  },
+  {
+   "i": 243,
+   "q": "Какой артикул у товара Хоста Valley&#8217;s Glacier?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir11238hos (Хоста Valley&#8217;s Glacier)",
+   "top": [
+    "product:3441",
+    "product:1980",
+    "product:2408",
+    "product:2891",
+    "product:4028"
+   ]
+  },
+  {
+   "i": 244,
+   "q": "Что за растение Фиалка Нд-Шалфей?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка НД-Шалфей — редкий сорт с огромными белыми махровыми цветами, украшенными розовыми и лавандовыми узорами (описание на сайте товара).",
+   "top": [
+    "product:5057",
+    "product:5099",
+    "page:glavnaya:1",
+    "product:4545",
+    "product:4019"
+   ]
+  },
+  {
+   "i": 245,
+   "q": "Какая цена у товара Бугенвиллия, Sunset Pixie variegated?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "300 RUB (артикул ir55583bug)",
+   "top": [
+    "product:3350",
+    "product:3094",
+    "product:3162",
+    "product:3088",
+    "product:4841"
+   ]
+  },
+  {
+   "i": 246,
+   "q": "Тунбергия сейчас можно заказать?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (фрагмент о товаре Тунбергия).",
+   "top": [
+    "product:3993",
+    "page:chasto-zadavaemye-voprosy-2:2",
+    "page:chasto-zadavaemye-voprosy-2:3",
+    "page:chasto-zadavaemye-voprosy-2:4",
+    "page:upakovka-rastenij:6"
+   ]
+  },
+  {
+   "i": 247,
+   "q": "Назовите артикул Фиалка Rivermist Calypso,укорененный.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Артикул: ir25ri23 (первый фрагмент)",
+   "top": [
+    "product:4599",
+    "product:4548",
+    "product:5002",
+    "product:2772",
+    "product:2734"
+   ]
+  },
+  {
+   "i": 248,
+   "q": "Расскажи про Примула перламутровая.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Примула перламутровая — растение высотой 15 см с перламутрово-белыми цветками, имеющими широкую желтую звездочку в центре. Повторное цветение происходит осенью (источник: [Примула перламутровая]).",
+   "top": [
+    "product:3598",
+    "product:3966",
+    "product:2261",
+    "product:3736",
+    "product:2671"
+   ]
+  },
+  {
+   "i": 249,
+   "q": "Почём Хоста Moerheim?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "200 RUB (Хоста Moerheim)",
+   "top": [
+    "product:2514",
+    "product:3877",
+    "product:2905",
+    "product:2915",
+    "product:4325"
+   ]
+  },
+  {
+   "i": 250,
+   "q": "Адениум Sugarism сейчас можно заказать?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (все варианты Adenium Sugarism отсутствуют в наличии).",
+   "top": [
+    "product:4316",
+    "product:4336",
+    "product:4339",
+    "product:4817",
+    "product:4092"
+   ]
+  },
+  {
+   "i": 251,
+   "q": "Назовите артикул Фиалка РС-Зимнее Солнце.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir440fial (Фиалка РС-Зимнее Солнце)",
+   "top": [
+    "product:2074",
+    "product:2057",
+    "product:2462",
+    "product:2082",
+    "product:2092"
+   ]
+  },
+  {
+   "i": 252,
+   "q": "Что за растение Фиалка АВ-Озерная фея?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка АВ-Озерная фея — это сорт фиалки с махровыми светло-сиреневыми гофрированными цветками, созданный селекционером Фиалковод в 2017 году (описание на сайте товара).",
+   "top": [
+    "product:4743",
+    "product:4877",
+    "page:gostevaya-kniga:8",
+    "page:gostevaya-kniga:7",
+    "page:gostevaya-kniga:6"
+   ]
+  },
+  {
+   "i": 253,
+   "q": "Сколько стоит Фиалка РС-Романтика, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "130 RUB (ir724fi-raz)",
+   "top": [
+    "product:2849",
+    "product:2104",
+    "product:2935",
+    "product:4914",
+    "product:4375"
+   ]
+  },
+  {
+   "i": 254,
+   "q": "Есть ли в наличии Фиалка АВ-Мона Лиза?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Да (Фиалка АВ-Мона Лиза, укорененный).",
+   "top": [
+    "product:3844",
+    "product:3885",
+    "product:3001",
+    "page:instrukcija-polzovatelja:4",
+    "product:3299"
+   ]
+  },
+  {
+   "i": 255,
+   "q": "Какой артикул у товара Фиалка АВ-Кринолин,укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir5uror (первый фрагмент)",
+   "top": [
+    "product:4976",
+    "product:4595",
+    "product:4972",
+    "product:3504",
+    "product:3885"
+   ]
+  },
+  {
+   "i": 256,
+   "q": "Что за растение Фиалка ЛЕ-Шелковые кружева, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка ЛЕ-Шелковые кружева, укорененный — это укорененный лист фиалки с крупными красными анютиными глазками, гофрированными краями и пестрыми листьями (ir22 KRkruc).",
+   "top": [
+    "product:4479",
+    "product:4475",
+    "product:4900",
+    "product:4728",
+    "product:4700"
+   ]
+  },
+  {
+   "i": 257,
+   "q": "Какая цена у товара Фиалка ЛЕ-Изящный Век, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "170 RUB (Фиалка ЛЕ-Изящный Век, укорененный)",
+   "top": [
+    "product:4611",
+    "product:4849",
+    "product:4537",
+    "product:4914",
+    "product:3578"
+   ]
+  },
+  {
+   "i": 258,
+   "q": "Фиалка ЕК-Сахарная роза, укорененный есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (ir427-raz)",
+   "top": [
+    "product:2825",
+    "product:2042",
+    "product:3514",
+    "product:3065",
+    "product:2878"
+   ]
+  },
+  {
+   "i": 259,
+   "q": "Назовите артикул Гортензия Пинк Леди.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "ir853gor+Len (Гортензия Пинк Леди)",
+   "top": [
+    "product:2640",
+    "product:3258",
+    "product:2313",
+    "product:4472",
+    "product:4519"
+   ]
+  },
+  {
+   "i": 260,
+   "q": "Расскажи про Фиалка АВ-Наполеон.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Фиалка АВ-Наполеон имеет крупные волнистые фиолетовые простые и полумахровые звезды с пурпурным глазком и белой каймой (описание товара).",
+   "top": [
+    "product:4922",
+    "product:3299",
+    "product:3844",
+    "product:4012",
+    "product:4728"
+   ]
+  },
+  {
+   "i": 261,
+   "q": "Какая цена у товара Адениум Beauty, 2?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "450 RUB (Адениум Beauty, 2)",
+   "top": [
+    "product:4783",
+    "product:4224",
+    "product:4383",
+    "product:4432",
+    "product:4673"
+   ]
+  },
+  {
+   "i": 297,
+   "q": "Сколько стоит Фиалка РС-Бог Солнца, укорененный?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "130 RUB (Фиалка РС-Бог Солнца, укорененный)",
+   "top": [
+    "product:2749",
+    "product:2606",
+    "product:4375",
+    "product:2760",
+    "product:2883"
+   ]
+  },
+  {
+   "i": 298,
+   "q": "Адениум, Мультипрививка 17 есть в наличии?",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "Нет (фрагмент [Адениум, Мультипрививка 17]).",
+   "top": [
+    "product:4639",
+    "product:4817",
+    "product:4783",
+    "product:4785",
+    "product:4815"
+   ]
+  },
+  {
+   "i": 299,
+   "q": "Назовите артикул Фиалка АВ-Шелковые розы, детка.",
+   "hit": true,
+   "ok": true,
+   "why": "ок",
+   "answer": "irRosa (первый фрагмент)",
+   "top": [
+    "product:4700",
+    "product:4728",
+    "product:4900",
+    "product:4475",
+    "product:4479"
+   ]
+  }
+ ]
+}

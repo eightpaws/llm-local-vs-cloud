@@ -1,0 +1,22 @@
+{
+ "card": "N8-4060",
+ "date": "2026-12-12 17:32",
+ "device": "4060 Ti 16 GB, ollama",
+ "first": "qwen3:14b",
+ "second": "qwen3.5:9b",
+ "first_before": "Раз.",
+ "second_answer": "два",
+ "first_after": "Три.",
+ "first_alive_after_second": true,
+ "second_alive": true,
+ "models_before": {
+  "qwen3:14b": 9209
+ },
+ "models_after": {
+  "qwen3.5:9b": 5346
+ },
+ "vram_mib_before": 9209,
+ "vram_mib_after": 5346,
+ "errors": [],
+ "contrast": "N8 на 3090 (llama-server): второй сервер поднялся, первый умер с connection refused"
+}

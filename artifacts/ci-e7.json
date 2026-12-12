@@ -1,0 +1,59 @@
+{
+ "boot": 10000,
+ "sets": [
+  {
+   "name": "e7-npa-20261212T083605.json · 30b · with_ctx",
+   "n": 40,
+   "right": 0,
+   "pct": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "half_width": 0.0
+  },
+  {
+   "name": "e7-npa-20261212T083605.json · 30b · no_ctx",
+   "n": 40,
+   "right": 0,
+   "pct": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "half_width": 0.0
+  },
+  {
+   "name": "e7-npa-20261212T083605.json · 8b · with_ctx",
+   "n": 40,
+   "right": 36,
+   "pct": 90.0,
+   "ci_low": 80.0,
+   "ci_high": 97.5,
+   "half_width": 8.7
+  },
+  {
+   "name": "e7-npa-20261212T083605.json · 8b · no_ctx",
+   "n": 40,
+   "right": 9,
+   "pct": 22.5,
+   "ci_low": 10.0,
+   "ci_high": 35.0,
+   "half_width": 12.5
+  },
+  {
+   "name": "e7-npa-20261212T083716.json · 30b · with_ctx",
+   "n": 40,
+   "right": 38,
+   "pct": 95.0,
+   "ci_low": 87.5,
+   "ci_high": 100.0,
+   "half_width": 6.2
+  },
+  {
+   "name": "e7-npa-20261212T083716.json · 30b · no_ctx",
+   "n": 40,
+   "right": 12,
+   "pct": 30.0,
+   "ci_low": 17.5,
+   "ci_high": 45.0,
+   "half_width": 13.8
+  }
+ ]
+}

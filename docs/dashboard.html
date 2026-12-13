@@ -1,0 +1,47 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Замеры: цена и качество</title>
+<style>
+ :root{--fg:#141416;--mut:#6b6b70;--bd:#e4e4e8;--acc:#1f6feb}
+ body{font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--fg);background:#fff;margin:0;padding:24px 28px 60px;max-width:1000px}
+ h1{font-size:22px;margin:0 0 4px} .sub{color:var(--mut);margin:0 0 22px}
+ h2{font-size:16px;margin:30px 0 10px} .note{color:var(--mut);font-size:13px;margin-top:10px}
+ .row{display:grid;grid-template-columns:190px 1fr 120px;gap:10px;align-items:center;margin:6px 0}
+ .lbl{font-size:13.5px} .track{background:#f2f2f4;border-radius:6px;height:18px;overflow:hidden}
+ .bar{background:var(--acc);height:100%;border-radius:6px}
+ .val{font-variant-numeric:tabular-nums;font-size:13.5px;text-align:right}
+ table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:8px}
+ th,td{border-bottom:1px solid var(--bd);padding:8px 6px;text-align:left}
+ th{color:var(--mut);font-weight:600}
+</style>
+<h1>Замеры: цена и качество</h1>
+<p class="sub">Все числа читаются из файлов прогонов в raw/runs. Страница собирается скриптом, руками ничего не вписано.</p>
+
+<h2>Облако против RTX 3090: одни и те же 40 фактов</h2>
+<table><tr><th>Режим</th><th>3090, точность</th><th>облако, точность</th>
+<th>3090, p50</th><th>облако, p50</th><th>3090, ₽ за верный</th><th>облако, ₽ за верный</th></tr>
+<tr><td>с поиском</td><td>95.0 %</td><td>97.5 %</td><td>0.08 с</td><td>1.24 с</td><td>0.0077 ₽</td><td>0.0058 ₽</td></tr><tr><td>без поиска</td><td>30.0 %</td><td>27.5 %</td><td>0.07 с</td><td>2.81 с</td><td>0.0156 ₽</td><td>0.0960 ₽</td></tr>
+</table>
+<p class="note">Локальная цена - расчёт по 18,5 ₽ за занятый час; облачная - строка из счёта провайдера. Задержка измерена, цена посчитана.</p>
+
+<h2>Цена верного ответа, 40 задач на 4060 Ti (₽, ниже лучше)</h2>
+<div class='row'><div class='lbl'>qwen3.5:4b</div><div class='track'><div class='bar' style='width:36.4%'></div></div><div class='val'>0.00618 ₽</div></div>
+<div class='row'><div class='lbl'>qwen3:8b</div><div class='track'><div class='bar' style='width:45.0%'></div></div><div class='val'>0.00764 ₽</div></div>
+<div class='row'><div class='lbl'>mannix/hermes-3-llama-3.1-8b:q6_k</div><div class='track'><div class='bar' style='width:83.9%'></div></div><div class='val'>0.01426 ₽</div></div>
+<div class='row'><div class='lbl'>qwen3.5:9b</div><div class='track'><div class='bar' style='width:86.3%'></div></div><div class='val'>0.01466 ₽</div></div>
+<div class='row'><div class='lbl'>qwen3:14b</div><div class='track'><div class='bar' style='width:100.0%'></div></div><div class='val'>0.01699 ₽</div></div>
+
+<h2>hit@5 на 243 вопросах, один корпус (%, выше лучше)</h2>
+<div class='row'><div class='lbl'>BM25</div><div class='track'><div class='bar' style='width:100.0%'></div></div><div class='val'>87.2 %</div></div>
+<div class='row'><div class='lbl'>dense bge-m3</div><div class='track'><div class='bar' style='width:88.3%'></div></div><div class='val'>77.0 %</div></div>
+<div class='row'><div class='lbl'>hybrid RRF</div><div class='track'><div class='bar' style='width:93.5%'></div></div><div class='val'>81.5 %</div></div>
+<div class='row'><div class='lbl'>BM25 + rerank</div><div class='track'><div class='bar' style='width:85.1%'></div></div><div class='val'>74.2 %</div></div>
+
+<h2>Реранкер на двух устройствах, 60 вопросов</h2>
+<table><tr><th>Устройство</th><th>hit@1 было</th><th>hit@1 стало</th><th>Время на запрос</th></tr>
+<tr><td>процессор, 30 потоков</td><td>73,3 %</td><td>80,0 %</td><td>3,70 с</td></tr>
+<tr><td>4060 Ti, CUDA</td><td>73,3 %</td><td>80,0 %</td><td>0,026 с</td></tr>
+</table>
+
+<p class="note">Наборы на 20-40 вопросов дают интервал 10-20 пунктов; числа сравнимы только внутри одной схемы поиска.</p>
+</html>

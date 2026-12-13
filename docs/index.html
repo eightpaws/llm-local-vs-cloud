@@ -1,46 +1,138 @@
-<!doctype html><html lang="en"><meta charset="utf-8">
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Local LLM measurements: price and quality</title>
+<title>Замеры локального ИИ: RTX 3090 против облака</title>
 <style>
- :root{--fg:#141416;--mut:#6b6b70;--bd:#e4e4e8;--acc:#1f6feb}
- body{font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--fg);background:#fff;margin:0;padding:22px 26px 60px;max-width:1000px}
- h1{font-size:22px;margin:0 0 4px} .sub{color:var(--mut);margin:0 0 22px}
- h2{font-size:16px;margin:26px 0 10px} .mut{color:var(--mut)}
- .row{display:grid;grid-template-columns:190px 1fr 150px;gap:10px;align-items:center;margin:6px 0}
- .lbl{font-size:13.5px} .track{background:#f2f2f4;border-radius:6px;height:18px;overflow:hidden}
- .bar{background:var(--acc);height:100%;border-radius:6px}
- .val{font-variant-numeric:tabular-nums;font-size:13.5px;text-align:right}
- table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:8px}
- th,td{border-bottom:1px solid var(--bd);padding:7px 6px;text-align:left}
- th{color:var(--mut);font-weight:600}
- .note{color:var(--mut);font-size:13px;margin-top:18px;border-top:1px solid var(--bd);padding-top:12px}
+  :root{
+    --fg:#111114; --mut:#63636b; --bd:#e6e6ea; --bg:#fff; --acc:#1f6feb; --soft:#f6f7f9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding:56px 28px 80px}
+  header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+  h1{font-size:38px;line-height:1.15;margin:10px 0 14px;letter-spacing:-.02em}
+  .lead{font-size:18px;color:#2c2c33;max-width:760px;margin:0 0 8px}
+  .lang{font-size:13px;color:var(--mut)}
+  .lang a{color:var(--acc);text-decoration:none}
+
+  .duel{margin:36px 0 8px;border:1px solid var(--bd);border-radius:16px;overflow:hidden}
+  .duel h2{margin:0;padding:16px 20px;font-size:15px;font-weight:600;background:var(--soft);border-bottom:1px solid var(--bd)}
+  .duel .hint{padding:0 20px 12px;font-size:13px;color:var(--mut);background:var(--soft)}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th,td{padding:13px 20px;text-align:left;border-bottom:1px solid var(--bd);font-size:15px}
+  tr:last-child td{border-bottom:0}
+  th{font-size:13px;color:var(--mut);font-weight:600;text-transform:none}
+  td.win{font-weight:650}
+  td.cloud{color:#0f7b4f}
+  .num{font-variant-numeric:tabular-nums}
+
+  .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:34px 0 8px}
+  .big div{border:1px solid var(--bd);border-radius:14px;padding:16px 18px}
+  .big b{display:block;font-size:27px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .big span{display:block;font-size:13.5px;color:var(--mut);margin-top:6px}
+
+  h2.sec{font-size:22px;margin:52px 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--mut);margin:0 0 20px;font-size:15px}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  a.card{display:block;border:1px solid var(--bd);border-radius:14px;padding:18px 20px;
+    text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+  a.card:hover{border-color:#c9c9d2;transform:translateY(-1px)}
+  .card .id{font-size:12.5px;color:var(--mut);letter-spacing:.06em}
+  .card .claim{font-size:16.5px;font-weight:600;margin:6px 0 8px;line-height:1.35}
+  .card .figure{font-size:14px;color:#2c2c33}
+  .tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;margin-top:12px}
+  .pos{background:#e8f5ec;color:#12653c} .neg{background:#fdeceb;color:#8c2118} .mix{background:#eef1f7;color:#33456b}
+
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--bd);color:var(--mut);font-size:14px}
+  footer a{color:var(--acc);text-decoration:none}
 </style>
-<h1>Local LLM measurements: price and quality</h1>
-<p class="sub">Every number comes from the JSON artifacts of these runs. The page is rebuilt by a script; nothing is typed in by hand.</p>
 
-<h2>Cost of one correct answer, 40 tasks on the 4060 Ti (RUB, lower is better)</h2>
-<div class='row'><div class='lbl'>qwen3.5:4b</div><div class='track'><div class='bar' style='width:36.4%'></div></div><div class='val'>0.00618 RUB</div></div>
-<div class='row'><div class='lbl'>qwen3:8b</div><div class='track'><div class='bar' style='width:45.0%'></div></div><div class='val'>0.00764 RUB</div></div>
-<div class='row'><div class='lbl'>mannix/hermes-3-llama-3.1-8b:q6_k</div><div class='track'><div class='bar' style='width:83.9%'></div></div><div class='val'>0.01426 RUB</div></div>
-<div class='row'><div class='lbl'>qwen3.5:9b</div><div class='track'><div class='bar' style='width:86.3%'></div></div><div class='val'>0.01466 RUB</div></div>
-<div class='row'><div class='lbl'>qwen3:14b</div><div class='track'><div class='bar' style='width:100.0%'></div></div><div class='val'>0.01699 RUB</div></div>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="kicker">Инженерные замеры · 8 экспериментов · 34 файла данных</div>
+      <h1>Локальный ИИ на домашней карте против облака</h1>
+      <p class="lead">Магазин на 936 товаров, ассистент по документам, две карты в квартире.
+      Здесь только то, что измерено прогоном: сырые JSON рядом с выводом, отрицательные результаты рядом с положительными.</p>
+    </div>
+    <div class="lang"><a href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/README.ru.md">по-русски</a> ·
+      <a href="https://github.com/eightpaws/llm-local-vs-cloud">репозиторий</a></div>
+  </header>
 
-<h2>hit@5 on 243 questions, one corpus (%, higher is better)</h2>
-<div class='row'><div class='lbl'>BM25</div><div class='track'><div class='bar' style='width:100.0%'></div></div><div class='val'>87.2 % <span class='mut'>- 83.1</span></div></div>
-<div class='row'><div class='lbl'>dense bge-m3</div><div class='track'><div class='bar' style='width:88.3%'></div></div><div class='val'>77.0 % <span class='mut'>- 71.6</span></div></div>
-<div class='row'><div class='lbl'>hybrid RRF</div><div class='track'><div class='bar' style='width:93.5%'></div></div><div class='val'>81.5 % <span class='mut'>- 76.5</span></div></div>
-<div class='row'><div class='lbl'>BM25 + rerank pipeline</div><div class='track'><div class='bar' style='width:85.1%'></div></div><div class='val'>74.2 % <span class='mut'>- 65.8</span></div></div>
+  <div class="duel">
+    <h2>Облако против RTX 3090: одни и те же 40 фактов законодательства, один судья</h2>
+    <p class="hint">Слева своя карта: Qwen3-30B-A3B Q4 на 3090. Справа deepseek-v4.1-flash через routerai.</p>
+    <table>
+      <tr><th>Что</th><th>3090, своя карта</th><th>облако</th></tr>
+      <tr><td>Точность с поиском</td><td>95,0 % (38 из 40)</td><td class="cloud win">97,5 % (39 из 40)</td></tr>
+      <tr><td>Медиана ответа</td><td class="win">0,08 с</td><td>1,24 с</td></tr>
+      <tr><td>₽ за верный ответ</td><td>0,0077</td><td class="cloud win">0,0058</td></tr>
+      <tr><td>Точность без поиска</td><td class="win">30,0 %</td><td>27,5 %</td></tr>
+    </table>
+  </div>
+  <p class="lead" style="font-size:15px;color:#3a3a42;margin-top:14px">
+    Вывод, который можно защищать: качество одинаковое с разницей в один ответ, карта отвечает в 15 раз быстрее,
+    облако на 25 % дешевле за верный ответ. Без поиска обе падают до 30 % - работу делает поиск, а не модель.</p>
 
-<h2>Model: accuracy against latency (243 questions; 30B on 60)</h2>
-<table><tr><th>Model</th><th>Correct answers</th><th>Median answer</th><th>Questions</th></tr>
-<tr><td>qwen3.5:4b</td><td>94.7 %</td><td>0.62 s</td><td>243</td></tr><tr><td>qwen3:8b</td><td>95.9 %</td><td>1.03 s</td><td>243</td></tr><tr><td>qwen3:14b</td><td>97.1 %</td><td>1.60 s</td><td>243</td></tr><tr><td>Qwen3-30B-A3B</td><td>95.0 %</td><td>0.37 s</td><td>60</td></tr>
-</table>
+  <div class="big">
+    <div><b>0,0062 ₽</b><span>верный ответ на 4B против 0,0169 ₽ на 14B при равной точности</span></div>
+    <div><b>87,2 %</b><span>hit@5 у BM25 против 77,0 % у плотных векторов, 243 вопроса</span></div>
+    <div><b>−13 п.п.</b><span>столько отнимает реранкер, поставленный поверх BM25</span></div>
+    <div><b>142×</b><span>реранкер на карте быстрее, чем на процессоре, при том же приросте</span></div>
+  </div>
 
-<h2>Reranker on two devices, 60 questions</h2>
-<table><tr><th>Device</th><th>hit@1 before</th><th>hit@1 after</th><th>Time per query</th></tr>
-<tr><td>CPU, 30 threads</td><td>73.3 %</td><td>80.0 %</td><td>3.70 s</td></tr>
-<tr><td>4060 Ti, CUDA</td><td>73.3 %</td><td>80.0 %</td><td>0.026 s</td></tr>
-</table>
+  <h2 class="sec">Восемь карточек</h2>
+  <p class="secsub">Каждая - один вопрос, один прогон и вердикт. Щёлкните, чтобы открыть карточку с таблицами и сырыми данными.</p>
 
-<p class="note">Limits: sets of 20-40 questions give intervals 10-20 points wide; numbers are comparable only inside one retrieval setup; the cloud price is the provider's charge on the day of the run.</p>
+  <div class="cards">
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-01.md">
+      <div class="id">LL-01</div><div class="claim">Цена верного ответа</div>
+      <div class="figure">4B - 0,0062 ₽, 14B - 0,0169 ₽ при 40 из 40 верных</div>
+      <span class="tag pos">положительный</span></a>
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-02.md">
+      <div class="id">LL-02</div><div class="claim">BM25 против плотных векторов</div>
+      <div class="figure">87,2 % против 77,0 %, гибрид 81,5 % - хуже словарного</div>
+      <span class="tag mix">смешанный</span></a>
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-03.md">
+      <div class="id">LL-03</div><div class="claim">Реранкер поверх BM25</div>
+      <div class="figure">hit@5 падает с 87,2 до 74,2 %: вытесняет точные совпадения</div>
+      <span class="tag neg">отрицательный</span></a>
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-04.md">
+      <div class="id">LL-04</div><div class="claim">Реранкер: карта или процессор</div>
+      <div class="figure">прирост тот же, 0,026 с против 3,70 с на запрос</div>
+      <span class="tag pos">положительный</span></a>
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-05.md">
+      <div class="id">LL-05</div><div class="claim">Переполнение видеопамяти</div>
+      <div class="figure">llama-server умирает с connection refused, ollama выгружает модель</div>
+      <span class="tag neg">отрицательный</span></a>
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-06.md">
+      <div class="id">LL-06</div><div class="claim">Защитный промпт против инъекций</div>
+      <div class="figure">4B: 70 % → 30 %, 8B и 14B - наоборот, хуже</div>
+      <span class="tag neg">отрицательный</span></a>
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-07.md">
+      <div class="id">LL-07</div><div class="claim">QLoRA-адаптер</div>
+      <div class="figure">формат выучен, точность не выше базы на 100 вопросах</div>
+      <span class="tag neg">отрицательный</span></a>
+    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-08.md">
+      <div class="id">LL-08</div><div class="claim">Облако против 3090</div>
+      <div class="figure">97,5 % против 95,0 %; карта в 15 раз быстрее, облако на 25 % дешевле</div>
+      <span class="tag mix">смешанный</span></a>
+  </div>
+
+  <h2 class="sec">Что стоит за числами</h2>
+  <p class="secsub">Восемь раз за проект число было неверным из-за проверки, а не из-за модели. Все восемь записаны с числом до и после.</p>
+  <p><a class="card" style="display:inline-block" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/CHECKLIST.md">Чек-лист: как не соврать в замере →</a></p>
+
+  <footer>
+    <a href="https://github.com/eightpaws/llm-local-vs-cloud">github.com/eightpaws/llm-local-vs-cloud</a> ·
+    <a href="dashboard.html">графики</a> ·
+    <a href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/CASE.ru.md">кейс на один экран</a> ·
+    тексты и данные CC BY 4.0, код MIT
+  </footer>
+</div>
 </html>

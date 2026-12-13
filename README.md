@@ -75,8 +75,11 @@ python tools/dashboard.py
 
 The measurement scripts live in the working directories next to their artifacts; each card in the wiki carries its command, question set and threshold. What is published here is the raw output, so the numbers can be recomputed without trusting this text.
 
-## What this does not show
+## License
 
+Text and data are CC BY 4.0: reuse with attribution to this repository. Code in `tools/` is MIT. Raw artifacts carry client data replaced by `example.ru`, so they can be redistributed.
+
+## What this does not show
 - No A/B on live users: there is no traffic, so any "benefit" here is a calculation, not a fact.
 - No production Kubernetes: the cluster configs exist in the platform repository, but no real load ran on them.
 - Load figures (8.6 rps, p95 0.235 s, 93 % prompt cache) and the adapter accuracy percentages come from service logs, not from a run file in this repository. The adapter raw answers are here; the judge that scored them is not.

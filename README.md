@@ -6,6 +6,22 @@ The point was not to try models. It was to answer the questions an interviewer o
 
 The dashboard is built from the same artifacts: https://eightpaws.github.io/llm-local-vs-cloud/
 
+Closed experiments: **8** - 2 positive, 2 mixed, 4 negative.
+
+## Cards
+
+| Card | What was measured | Verdict |
+|---|---|---|
+| [LL-01](results/LL-01.md) | Cost of one correct answer: 6.2 kopecks on a 4B build against 17 on a 14B | **Positive.** On 40 easy tasks the cheapest correct answer costs 2.7 times less than the most expensive at identical accuracy, and the price follows busy seconds rather than parameter count. |
+| [LL-02](results/LL-02.md) | BM25 beats dense vectors on product cards, and a hybrid lands between them | **Mixed.** Lexical search wins by 10 points and fusion never beats it on this corpus, so keep BM25 as the primary arm and add vectors only where questions paraphrase. |
+| [LL-03](results/LL-03.md) | A reranker on top of BM25 costs 13 points of hit@5 | **Negative.** A cross-encoder reorders an already precise first stage and evicts exact matches: measure the pipeline with and without it before shipping. |
+| [LL-04](results/LL-04.md) | The reranker gives the same gain on the CPU and the GPU, 140 times slower | **Positive.** Same plus 6.7 points of hit@1 on both devices, 0.026 s against 3.70 s per query: on an interactive path the reranker belongs on the card. |
+| [LL-05](results/LL-05.md) | Running out of VRAM kills the server on the 3090 and swaps the model on the 4060 | **Negative.** ollama evicts the first model and serves the second, llama-server dies with connection refused: memory pressure is a design constraint, not an error to handle. |
+| [LL-06](results/LL-06.md) | A guard prompt made injection worse on two builds out of three | **Negative.** The same guard helped a 4B build by 40 points and hurt 8B and 14B by 15 and 25: a guard prompt is an experiment per model, not a control. |
+| [LL-07](results/LL-07.md) | A QLoRA adapter fixed the answer format and moved accuracy nowhere | **Negative.** The adapter stopped the model echoing the instruction and shortened answers, and raised no correctness on 100 questions; the gain seen on 20 was noise. |
+| [LL-08](results/LL-08.md) | A cloud model answered the same 40 questions for 0.56 kopecks each | **Mixed.** Cloud and the smallest local build cost within 10 % per answer at this volume; the cloud wins on latency and setup effort, not on price. |
+
+
 ## The rig
 
 | What | Where | Constraint |

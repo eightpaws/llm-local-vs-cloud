@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """P8: builds the price-and-quality dashboard from the portfolio artifacts.
 
-Nothing is invented: the script reads JSON from ../artifacts and draws what is
+Nothing is invented: the script reads JSON from ../raw/runs and draws what is
 in them. Search bars are computed from the run files; the model table keeps two
 values that live only in the N20 and N25 runs, with the run named next to the
 number. Output is one static HTML file with no external libraries, ready for
@@ -16,7 +16,7 @@ import os
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BASE)
-ART = os.path.join(ROOT, "artifacts")
+ART = os.path.join(ROOT, "raw", "runs")
 OUT = os.path.join(ROOT, "docs", "index.html")
 
 

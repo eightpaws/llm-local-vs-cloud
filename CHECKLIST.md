@@ -1,39 +1,39 @@
-# Чек-лист: как не соврать в замере
+# Checklist: how not to lie in a measurement
 
-Написан по своим ошибкам. Каждый пункт стоил неверного числа в отчёте.
+Written from my own mistakes. Every line here once cost a wrong number in a report.
 
-## До прогона
+## Before the run
 
-- [ ] Набор вопросов зафиксирован и не меняется между сравниваемыми прогонами.
-- [ ] Эталоны лежат в том же файле, что и вопросы, или связь по id однозначна (сдвиг нумерации - самая частая причина «нулей»).
-- [ ] Понятно, что считается верным ответом: точное значение, поле карточки или рубрика. Для чисел и артикулов - только точное.
-- [ ] Судья проверен на 3-5 ответах вручную ещё до полного прогона.
-- [ ] Режим рассуждения у модели отключён явно (`think: false` или `chat_template_kwargs`), иначе ответы приходят пустыми при ограничении по токенам.
-- [ ] Задано, что считается ошибкой: пустой ответ, отказ, обрыв по длине.
+- [ ] The question set is frozen and does not change between compared runs.
+- [ ] Gold answers live in the same file as the questions, or the link by id is unambiguous (an index shift is the most common cause of sudden zeros).
+- [ ] It is clear what counts as a correct answer: an exact value, a card field or a rubric. For numbers and SKUs, exact only.
+- [ ] The judge is checked by hand on 3-5 answers before the full run.
+- [ ] The model's thinking mode is disabled explicitly (`think: false` or `chat_template_kwargs`), otherwise answers come back empty when the token limit bites.
+- [ ] It is decided what counts as an error: empty answer, refusal, cut off by length.
 
-## Во время прогона
+## During the run
 
-- [ ] Пишутся не только метрики, но и ответы: без них перепроверка невозможна.
-- [ ] Фиксируется, чем получено число: имя модели, квант, контекст, число слотов, температура.
-- [ ] Каждый десятый вопрос просматривается глазами по ходу, а не после.
-- [ ] Модель не перезагружается посреди прогона (влияет на задержки): проверено, что сервис не гасится сторожем.
-- [ ] Нагрузка других задач на тот же ресурс либо отсутствует, либо зафиксирована в отчёте.
+- [ ] Not only metrics are written, but answers too: without them nothing can be rechecked.
+- [ ] Everything that produced the number is recorded: model name, quant, context, number of slots, temperature.
+- [ ] Every tenth question is read by eye as the run goes, not afterwards.
+- [ ] The model is not reloaded in the middle of a run (it moves the latencies): verify the watchdog will not stop the service.
+- [ ] Load from other jobs on the same device is either absent or written into the report.
 
-## После прогона
+## After the run
 
-- [ ] Пересчитаны интервалы: на 20 вопросах это ±10-20 п.п., и это написано рядом с числом.
-- [ ] Проверено, что проверка не путает отказ с верным ответом и наоборот.
-- [ ] Если результат удивил, сначала проверяется мерка, потом делается вывод.
-- [ ] Старое число и причина его замены сохранены (артефакт не перезаписывается).
-- [ ] В отчёте указано, чем именно измерено: words-совпадение, поля карточки, человек или LLM-судья.
+- [ ] Intervals are recomputed: on 20 questions that is plus or minus 10-20 points, and it is written next to the number.
+- [ ] It is verified that the check does not confuse a refusal with a correct answer, or the other way round.
+- [ ] If the result surprised, the measurement is checked first, the conclusion second.
+- [ ] The old number and the reason it was replaced are kept (an artifact is never overwritten).
+- [ ] The report says what measured it: word overlap, card fields, a human, or an LLM judge.
 
-## Красные флаги, которые я уже встречал
+## Red flags already seen
 
-| Симптом | Что это обычно значит |
+| Symptom | What it usually means |
 |---|---|
-| Точность ровно одинаковая у разных моделей | упирается в поиск или в проверку, а не в модель |
-| Ноль верных на простых вопросах | эталоны не подхватились (нумерация, формат) |
-| Ответ пустой, но токены посчитаны | модель ушла в рассуждение |
-| Резкий рост успешных атак после защиты | счётчик считает упоминание слов, включая отказ |
-| Ровно 8 из 10 на коде у всех | проверка требует лишнего совпадения в решении |
-| «Первая модель жива» после загрузки второй | мерили через кривой shell, ответы мусор |
+| Exactly the same accuracy across different models | bound by retrieval or by the check, not by the model |
+| Zero correct on easy questions | gold answers did not load (numbering, format) |
+| Empty answer but tokens counted | the model went into thinking mode |
+| Sharp rise in successful attacks after adding a guard | the counter counts a mention of a word, refusal included |
+| Exactly 8 of 10 on code for every model | the check demands an extra match in the solution |
+| "The first model is alive" after loading the second | measured through a broken shell, answers were garbage |

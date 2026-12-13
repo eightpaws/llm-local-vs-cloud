@@ -527,7 +527,7 @@
    "before1": "page:fotootchet-o-zakaze-1156:0",
    "after1": "page:fotootchet-o-zakaze-1156:0",
    "gold": [
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:10"
+    "page:otzyvy-pokupatelej-example-2017-god:10"
    ],
    "hit1_before": false,
    "hit1_after": false
@@ -545,11 +545,11 @@
   },
   {
    "i": 50,
-   "q": "Как подписаться на новости сайта Beautyflora.ru?",
-   "before1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
-   "after1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+   "q": "Как подписаться на новости сайта example.ru?",
+   "before1": "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
+   "after1": "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
    "gold": [
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0"
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0"
    ],
    "hit1_before": true,
    "hit1_after": true
@@ -579,7 +579,7 @@
   {
    "i": 53,
    "q": "Как войти в личный кабинет?",
-   "before1": "page:login-i-parol-dlya-sajta-beautyflora:0",
+   "before1": "page:login-i-parol-dlya-sajta-example:0",
    "after1": "page:kak-posmotret-svoi-zakazy:1",
    "gold": [
     "page:kak-posmotret-svoi-zakazy:1"
@@ -615,18 +615,18 @@
    "before1": "page:kak-sdelat-zakaz:5",
    "after1": "page:gostevaya-kniga:0",
    "gold": [
-    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:6"
+    "page:otzyvy-pokupatelej-example-2015-god-2:6"
    ],
    "hit1_before": false,
    "hit1_after": false
   },
   {
    "i": 57,
-   "q": "Сколько писем в неделю присылает Beautyflora?",
-   "before1": "page:podpishi-na-novosti-sajta-beautyfloraru:0",
-   "after1": "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+   "q": "Сколько писем в неделю присылает example?",
+   "before1": "page:podpishi-na-novosti-sajta-exampleru:0",
+   "after1": "page:podpishi-na-novosti-sajta-exampleru:0",
    "gold": [
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0"
+    "page:podpishi-na-novosti-sajta-exampleru:0"
    ],
    "hit1_before": true,
    "hit1_after": true
@@ -634,8 +634,8 @@
   {
    "i": 58,
    "q": "Как подписаться на новости магазина?",
-   "before1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
-   "after1": "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+   "before1": "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
+   "after1": "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
    "gold": [
     "page:dostavka-i-oplata:4"
    ],
@@ -648,14 +648,14 @@
    "before1": "page:otzyvy-pokupatelej:0",
    "after1": "page:otzyvy-pokupatelej:0",
    "gold": [
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:6"
+    "page:otzyvy-pokupatelej-example-2018-god:6"
    ],
    "hit1_before": false,
    "hit1_after": false
   },
   {
    "i": 60,
-   "q": "Какой сайт магазина BeautyFlora?",
+   "q": "Какой сайт магазина example?",
    "before1": "page:instrukcija-polzovatelja:0",
    "after1": "page:inphormacija-o-magazine:0",
    "gold": [

@@ -122,8 +122,8 @@
     "product:2280",
     "product:2188",
     "product:4713",
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:5"
+    "page:login-i-parol-dlya-sajta-example:4",
+    "page:otzyvy-pokupatelej-example-2019-god:5"
    ]
   },
   {
@@ -627,7 +627,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Факт: Индекс указан в Смоленской области (источник: [Вопросы и ответы, Цветы почтой | BeautyFlora]).",
+   "answer": "Факт: Индекс указан в Смоленской области (источник: [Вопросы и ответы, Цветы почтой | example]).",
    "top": [
     "page:oplata:2",
     "page:kak-posmotret-svoi-zakazy:1",
@@ -642,7 +642,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "irina@beautyflora.ru (фрагмент 1)",
+   "answer": "owner@example.ru (фрагмент 1)",
    "top": [
     "page:pretenzii-po-kachestvu:2",
     "page:pretenzii-po-kachestvu:1",
@@ -657,7 +657,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Чтобы посмотреть свои заказы, войдите в личный кабинет на сайте beautyflora.ru (источник: фрагменты текста).",
+   "answer": "Чтобы посмотреть свои заказы, войдите в личный кабинет на сайте example.ru (источник: фрагменты текста).",
    "top": [
     "page:kak-posmotret-svoi-zakazy:7",
     "page:kak-posmotret-svoi-zakazy:1",
@@ -672,7 +672,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Доставка осуществляется круглый год. (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora)",
+   "answer": "Доставка осуществляется круглый год. (Информация о магазине коллекционеров растений Цветы почтой example)",
    "top": [
     "page:instrukcija-polzovatelja:3",
     "page:oplata:1",
@@ -717,13 +717,13 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Валентина Кашина получила подарки (отзывы покупателей BeautyFlora 2017 год).",
+   "answer": "Валентина Кашина получила подарки (отзывы покупателей example 2017 год).",
    "top": [
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:2",
+    "page:otzyvy-pokupatelej-example-2018-god:2",
     "page:fotootchet-o-zakaze-1080:0",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:10",
+    "page:otzyvy-pokupatelej-example-2017-god:10",
     "page:fotootchet-o-zakaze-1156:0",
-    "page:otzyvy-pokupatelej-beautyflora-2020-god:1"
+    "page:otzyvy-pokupatelej-example-2020-god:1"
    ]
   },
   {
@@ -743,15 +743,15 @@
   },
   {
    "i": 50,
-   "q": "Как подписаться на новости сайта Beautyflora.ru?",
+   "q": "Как подписаться на новости сайта example.ru?",
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Чтобы подписаться на новости сайта Beautyflora.ru, нужно зарегистрироваться на сайте, зайти в Личный кабинет (зеленый значок с белым человечком в правом верхнем углу), найти раздел «Подписка на рассыл",
+   "answer": "Чтобы подписаться на новости сайта example.ru, нужно зарегистрироваться на сайте, зайти в Личный кабинет (зеленый значок с белым человечком в правом верхнем углу), найти раздел «Подписка на рассыл",
    "top": [
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:1",
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:1",
     "page:karta-sajta:0",
     "page:karta-sajta:1"
    ]
@@ -777,7 +777,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "15 лет (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora)",
+   "answer": "15 лет (Информация о магазине коллекционеров растений Цветы почтой example)",
    "top": [
     "page:inphormacija-o-magazine:0",
     "page:inphormacija-o-magazine:4",
@@ -792,13 +792,13 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Чтобы войти в личный кабинет, перейдите на страницу авторизации, введите логин (e-mail) и пароль, затем нажмите «Войти» (источник: [Логин и пароль для сайта BeautyFlora]).",
+   "answer": "Чтобы войти в личный кабинет, перейдите на страницу авторизации, введите логин (e-mail) и пароль, затем нажмите «Войти» (источник: [Логин и пароль для сайта example]).",
    "top": [
-    "page:login-i-parol-dlya-sajta-beautyflora:0",
+    "page:login-i-parol-dlya-sajta-example:0",
     "page:kak-posmotret-svoi-zakazy:1",
     "page:kak-posmotret-svoi-zakazy:0",
     "page:kak-posmotret-svoi-zakazy:4",
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0"
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0"
    ]
   },
   {
@@ -813,7 +813,7 @@
     "page:sluzhba-zaboty:0",
     "page:otzyvy-pokupatelej:0",
     "page:kak-posmotret-svoi-zakazy:6",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:5"
+    "page:otzyvy-pokupatelej-example-2015-god:5"
    ]
   },
   {
@@ -848,17 +848,17 @@
   },
   {
    "i": 57,
-   "q": "Сколько писем в неделю присылает Beautyflora?",
+   "q": "Сколько писем в неделю присылает example?",
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "1-2 письма в неделю (новости сайта Beautyflora.ru).",
+   "answer": "1-2 письма в неделю (новости сайта example.ru).",
    "top": [
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:0",
     "page:inphormacija-o-magazine:4",
     "page:voprosy-i-otvety:1",
     "page:voprosy-i-otvety:7",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:2"
+    "page:otzyvy-pokupatelej-example-2018-god:2"
    ]
   },
   {
@@ -867,10 +867,10 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Чтобы подписаться на новости магазина, зарегистрируйтесь на сайте или войдите в Личный кабинет, затем активируйте подписку на рассылку (beautyflora.ru).",
+   "answer": "Чтобы подписаться на новости магазина, зарегистрируйтесь на сайте или войдите в Личный кабинет, затем активируйте подписку на рассылку (example.ru).",
    "top": [
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:0",
     "page:karta-sajta:0",
     "page:kak-posmotret-svoi-zakazy:7",
     "page:voprosy-i-otvety:6"
@@ -885,19 +885,19 @@
    "answer": "2026 (в разделе \"Отзывы 2026 года\")",
    "top": [
     "page:sluzhba-zaboty:2",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:0",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:3",
+    "page:otzyvy-pokupatelej-example-2015-god:0",
+    "page:otzyvy-pokupatelej-example-2015-god:3",
     "page:kak-napisat-otzyv:1",
     "page:sluzhba-zaboty:3"
    ]
   },
   {
    "i": 60,
-   "q": "Какой сайт магазина BeautyFlora?",
+   "q": "Какой сайт магазина example?",
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "BeautyFlora.ru (фрагмент [Акции]).",
+   "answer": "example.ru (фрагмент [Акции]).",
    "top": [
     "page:akcii-i-konkursy:0",
     "page:voprosy-i-otvety:6",
@@ -927,13 +927,13 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Более 98% (информация с сайта BeautyFlora в разделе \"Вопросы-ответы\").",
+   "answer": "Более 98% (информация с сайта example в разделе \"Вопросы-ответы\").",
    "top": [
     "page:inphormacija-o-magazine:3",
     "page:chasto-zadavaemye-voprosy-2:3",
     "page:voprosy-i-otvety:4",
-    "page:otzyvy-pokupatelej-beautyflora-2020-god:3",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:2"
+    "page:otzyvy-pokupatelej-example-2020-god:3",
+    "page:otzyvy-pokupatelej-example-2018-god:2"
    ]
   },
   {
@@ -991,7 +991,7 @@
    "top": [
     "page:instrukcija-polzovatelja:4",
     "page:upakovka-rastenij:6",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:5",
+    "page:otzyvy-pokupatelej-example-2015-god-2:5",
     "page:chasto-zadavaemye-voprosy-2:3",
     "page:kak-my-rabotaem:0"
    ]
@@ -1002,13 +1002,13 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Проверьте папку «Спам» (shop@test.beautyflora.ru).",
+   "answer": "Проверьте папку «Спам» (owner@example.ru).",
    "top": [
     "page:sluzhba-zaboty:2",
     "page:kak-posmotret-svoi-zakazy:4",
     "page:sluzhba-zaboty:1",
     "page:kak-posmotret-svoi-zakazy:5",
-    "page:login-i-parol-dlya-sajta-beautyflora:2"
+    "page:login-i-parol-dlya-sajta-example:2"
    ]
   },
   {
@@ -1032,12 +1032,12 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Наталья Александровна Жаркова получила подарки от BeautyFlora (фрагмент из отзывов 2019 года).",
+   "answer": "Наталья Александровна Жаркова получила подарки от example (фрагмент из отзывов 2019 года).",
    "top": [
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:2",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:5",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:9",
-    "page:otzyvy-pokupatelej-beautyflora-2020-god:0",
+    "page:otzyvy-pokupatelej-example-2019-god:2",
+    "page:otzyvy-pokupatelej-example-2017-god:5",
+    "page:otzyvy-pokupatelej-example-2017-god:9",
+    "page:otzyvy-pokupatelej-example-2020-god:0",
     "product:3481"
    ]
   },
@@ -1047,12 +1047,12 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Процесс пересылки включает многослойную упаковку с фиксацией корней и защитой от перепадов температур (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora).",
+   "answer": "Процесс пересылки включает многослойную упаковку с фиксацией корней и защитой от перепадов температур (Информация о магазине коллекционеров растений Цветы почтой example).",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:6",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:5",
+    "page:otzyvy-pokupatelej-example-2015-god:5",
     "page:inphormacija-o-magazine:3",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:4",
+    "page:otzyvy-pokupatelej-example-2015-god:4",
     "page:kak-napisat-otzyv:3"
    ]
   },
@@ -1062,10 +1062,10 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Факт: 3–14 дней (Инструкция пользователя сайта beautyflora).",
+   "answer": "Факт: 3–14 дней (Инструкция пользователя сайта example).",
    "top": [
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:1",
-    "page:otzyvy-pokupatelej-beautyflora-2020-god:0",
+    "page:otzyvy-pokupatelej-example-2015-god:1",
+    "page:otzyvy-pokupatelej-example-2020-god:0",
     "page:chasto-zadavaemye-voprosy-2:3",
     "page:kak-my-rabotaem:5",
     "page:instrukcija-polzovatelja:3"
@@ -1073,11 +1073,11 @@
   },
   {
    "i": 72,
-   "q": "Как сделать заказ на BeautyFlora?",
+   "q": "Как сделать заказ на example?",
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Чтобы сделать заказ, перейдите в каталог, выберите растение и оформите его в корзине (источник: [Как сделать заказ](https://beautyflora.ru/как-сделать-заказ)).",
+   "answer": "Чтобы сделать заказ, перейдите в каталог, выберите растение и оформите его в корзине (источник: [Как сделать заказ](https://example.ru/как-сделать-заказ)).",
    "top": [
     "page:karta-sajta:1",
     "page:kak-sdelat-zakaz:6",
@@ -1094,11 +1094,11 @@
    "why": "ок",
    "answer": "Светлана Климова оставила положительный отзыв о полученных садовых растениях, отметив их хорошее качество и своевременную доставку (отзыв от 8.10.2017, заказ 8885).",
    "top": [
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:1",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:0",
+    "page:otzyvy-pokupatelej-example-2017-god:1",
+    "page:otzyvy-pokupatelej-example-2017-god:0",
     "page:fotootchet-o-zakaze-1117:0",
     "page:kak-napisat-otzyv:0",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:6"
+    "page:otzyvy-pokupatelej-example-2017-god:6"
    ]
   },
   {
@@ -1124,11 +1124,11 @@
    "why": "ок",
    "answer": "В посылке было 2 растения (фуксии) (отзыв от 6.08.2015).",
    "top": [
-    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:1",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:0",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:4",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:5",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:2"
+    "page:otzyvy-pokupatelej-example-2015-god-2:1",
+    "page:otzyvy-pokupatelej-example-2018-god:0",
+    "page:otzyvy-pokupatelej-example-2017-god:4",
+    "page:otzyvy-pokupatelej-example-2017-god:5",
+    "page:otzyvy-pokupatelej-example-2015-god-2:2"
    ]
   },
   {
@@ -1188,7 +1188,7 @@
     "page:pretenzii-po-kachestvu:2",
     "page:pretenzii-po-kachestvu:3",
     "page:pretenzii-po-kachestvu:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:1"
+    "page:podpishi-na-novosti-sajta-exampleru:1"
    ]
   },
   {
@@ -1197,7 +1197,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Доставка по Тверской области занимает 3–14 дней (информация с сайта BeautyFlora).",
+   "answer": "Доставка по Тверской области занимает 3–14 дней (информация с сайта example).",
    "top": [
     "page:inphormacija-o-magazine:4",
     "page:voprosy-i-otvety:4",
@@ -1214,8 +1214,8 @@
    "why": "ок",
    "answer": "Скидка 5% на следующий заказ (Акция Фотоотчет в соцсетях).",
    "top": [
-    "page:login-i-parol-dlya-sajta-beautyflora:2",
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:login-i-parol-dlya-sajta-example:2",
+    "page:login-i-parol-dlya-sajta-example:4",
     "page:voprosy-i-otvety:0",
     "page:akciya-fotootchet-v-socsetyax:1",
     "page:voprosy-i-otvety:1"
@@ -1242,12 +1242,12 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "1–2 дня (Упаковка растений | интернет-магазин растений BeautyFlora)",
+   "answer": "1–2 дня (Упаковка растений | интернет-магазин растений example)",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:2",
     "page:upakovka-rastenij:5",
     "page:karta-sajta:2",
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:0",
+    "page:otzyvy-pokupatelej-example-2019-god:0",
     "page:chasto-zadavaemye-voprosy-2:3"
    ]
   },
@@ -1260,9 +1260,9 @@
    "answer": "Скидка 5% (фрагмент [Как написать отзыв]).",
    "top": [
     "page:kak-napisat-otzyv:2",
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:login-i-parol-dlya-sajta-example:4",
     "page:akciya-fotootchet-v-socsetyax:1",
-    "page:login-i-parol-dlya-sajta-beautyflora:2",
+    "page:login-i-parol-dlya-sajta-example:2",
     "page:chasto-zadavaemye-voprosy-2:1"
    ]
   },
@@ -1276,7 +1276,7 @@
    "top": [
     "page:politika-konfidencialnosti:1",
     "page:politika-konfidencialnosti:2",
-    "page:login-i-parol-dlya-sajta-beautyflora:3",
+    "page:login-i-parol-dlya-sajta-example:3",
     "page:chasto-zadavaemye-voprosy-2:5",
     "page:inphormacija-o-magazine:3"
    ]
@@ -1289,11 +1289,11 @@
    "why": "числа вне документа",
    "answer": "2015, 2017, 2018, 2019, 2020, 2021, 2026 (фрагменты текста)",
    "top": [
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:0",
+    "page:otzyvy-pokupatelej-example-2015-god:0",
     "page:otzyvy-pokupatelej:0",
     "page:inphormacija-o-magazine:1",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:6",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:2"
+    "page:otzyvy-pokupatelej-example-2018-god:6",
+    "page:otzyvy-pokupatelej-example-2015-god-2:2"
    ]
   },
   {
@@ -1308,7 +1308,7 @@
     "page:kak-sdelat-zakaz:3",
     "page:upakovka-rastenij:6",
     "page:inphormacija-o-magazine:4",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:3"
+    "page:otzyvy-pokupatelej-example-2018-god:3"
    ]
   },
   {
@@ -1317,10 +1317,10 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Временный пароль действует до момента его смены на удобный для пользователя (Инструкция пользователя сайта beautyflora).",
+   "answer": "Временный пароль действует до момента его смены на удобный для пользователя (Инструкция пользователя сайта example).",
    "top": [
     "page:voprosy-i-otvety:6",
-    "page:login-i-parol-dlya-sajta-beautyflora:1",
+    "page:login-i-parol-dlya-sajta-example:1",
     "page:instrukcija-polzovatelja:0",
     "page:chasto-zadavaemye-voprosy-2:1",
     "page:oferta:1"
@@ -1337,7 +1337,7 @@
     "page:oplata:0",
     "page:voprosy-i-otvety:3",
     "page:oplata:2",
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:login-i-parol-dlya-sajta-example:4",
     "page:oplata:1"
    ]
   },
@@ -1347,7 +1347,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Оплата производится напрямую коллекционеру — обычно переводом на карту Сбербанка или другого банка (источник: [Вопросы-ответы, Цветы почтой BeautyFlora]).",
+   "answer": "Оплата производится напрямую коллекционеру — обычно переводом на карту Сбербанка или другого банка (источник: [Вопросы-ответы, Цветы почтой example]).",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:2",
     "page:inphormacija-o-magazine:4",
@@ -1377,7 +1377,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "3-14 дней (Инструкция пользователя сайта beautyflora)",
+   "answer": "3-14 дней (Инструкция пользователя сайта example)",
    "top": [
     "page:instrukcija-polzovatelja:3",
     "page:oplata:1",
@@ -1392,7 +1392,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Нажмите кнопку \"Купить\" — растение добавится в корзину (Инструкция пользователя сайта beautyflora).",
+   "answer": "Нажмите кнопку \"Купить\" — растение добавится в корзину (Инструкция пользователя сайта example).",
    "top": [
     "page:glavnaya:1",
     "page:voprosy-i-otvety:1",
@@ -1407,11 +1407,11 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Откройте страницу BeautyFlora на Яндекс Картах, нажмите «Написать отзыв», оцените работу, напишите текст и прикрепите фото (по желанию), затем нажмите «Отправить» (источник: [Как написать отзыв]).",
+   "answer": "Откройте страницу example на Яндекс Картах, нажмите «Написать отзыв», оцените работу, напишите текст и прикрепите фото (по желанию), затем нажмите «Отправить» (источник: [Как написать отзыв]).",
    "top": [
     "page:kak-napisat-otzyv:0",
     "page:kak-napisat-otzyv:1",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:4",
+    "page:otzyvy-pokupatelej-example-2015-god:4",
     "page:chasto-zadavaemye-voprosy-2:5",
     "page:kak-napisat-otzyv:2"
    ]
@@ -1452,13 +1452,13 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Ответ: Обычно в течение нескольких часов (источник: [Мы на связи, Цветы почтой BeautyFlora]).",
+   "answer": "Ответ: Обычно в течение нескольких часов (источник: [Мы на связи, Цветы почтой example]).",
    "top": [
     "page:inphormacija-o-magazine:4",
     "page:my-na-svjazi:0",
     "page:kak-my-rabotaem:4",
     "page:politika-konfidencialnosti:3",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:3"
+    "page:otzyvy-pokupatelej-example-2018-god:3"
    ]
   },
   {
@@ -1482,12 +1482,12 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "irina@beautyflora.ru (источник: [Логин и пароль для сайта BeautyFlora])",
+   "answer": "owner@example.ru (источник: [Логин и пароль для сайта example])",
    "top": [
-    "page:login-i-parol-dlya-sajta-beautyflora:3",
-    "page:login-i-parol-dlya-sajta-beautyflora:0",
+    "page:login-i-parol-dlya-sajta-example:3",
+    "page:login-i-parol-dlya-sajta-example:0",
     "page:kak-posmotret-svoi-zakazy:4",
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:login-i-parol-dlya-sajta-example:4",
     "page:instrukcija-polzovatelja:3"
    ]
   },
@@ -1497,13 +1497,13 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Восстановите пароль через функцию сброса пароля на сайте (источник: [Логин и пароль для сайта BeautyFlora]).",
+   "answer": "Восстановите пароль через функцию сброса пароля на сайте (источник: [Логин и пароль для сайта example]).",
    "top": [
-    "page:login-i-parol-dlya-sajta-beautyflora:0",
-    "page:login-i-parol-dlya-sajta-beautyflora:1",
+    "page:login-i-parol-dlya-sajta-example:0",
+    "page:login-i-parol-dlya-sajta-example:1",
     "page:kak-posmotret-svoi-zakazy:1",
-    "page:login-i-parol-dlya-sajta-beautyflora:5",
-    "page:login-i-parol-dlya-sajta-beautyflora:2"
+    "page:login-i-parol-dlya-sajta-example:5",
+    "page:login-i-parol-dlya-sajta-example:2"
    ]
   },
   {
@@ -1533,7 +1533,7 @@
     "page:pretenzii-po-kachestvu:1",
     "page:pretenzii-po-kachestvu:2",
     "page:pretenzii-po-kachestvu:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:1"
+    "page:podpishi-na-novosti-sajta-exampleru:1"
    ]
   },
   {
@@ -1542,7 +1542,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Да (Вопросы-ответы, Цветы почтой BeautyFlora).",
+   "answer": "Да (Вопросы-ответы, Цветы почтой example).",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:3",
     "page:upakovka-rastenij:6",
@@ -1557,7 +1557,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Нет (Вопросы-ответы, Цветы почтой BeautyFlora).",
+   "answer": "Нет (Вопросы-ответы, Цветы почтой example).",
    "top": [
     "page:sluzhba-zaboty:2",
     "page:chasto-zadavaemye-voprosy-2:2",
@@ -1617,10 +1617,10 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Нужно пройти по ссылке в письме (из фрагмента [Как подписаться на новости сайта Beautyflora.ru?]).",
+   "answer": "Нужно пройти по ссылке в письме (из фрагмента [Как подписаться на новости сайта example.ru?]).",
    "top": [
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:0",
     "page:kak-my-rabotaem:2",
     "page:kak-my-rabotaem:5",
     "page:politika-konfidencialnosti:3"
@@ -1632,7 +1632,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "С апреля по октябрь (источник: [Вопросы и ответы, Цветы почтой | BeautyFlora]).",
+   "answer": "С апреля по октябрь (источник: [Вопросы и ответы, Цветы почтой | example]).",
    "top": [
     "page:voprosy-i-otvety:4",
     "page:kak-sdelat-zakaz:5",
@@ -1658,17 +1658,17 @@
   },
   {
    "i": 131,
-   "q": "Сколько лет команда BeautyFlora занимается выращиванием растений?",
+   "q": "Сколько лет команда example занимается выращиванием растений?",
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "15 лет (информация о магазине коллекционеров растений Цветы почтой BeautyFlora).",
+   "answer": "15 лет (информация о магазине коллекционеров растений Цветы почтой example).",
    "top": [
     "page:inphormacija-o-magazine:0",
     "page:inphormacija-o-magazine:4",
     "page:pochemu-vybirajut-nas:0",
     "page:voprosy-i-otvety:1",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god-2:2"
+    "page:otzyvy-pokupatelej-example-2015-god-2:2"
    ]
   },
   {
@@ -1707,7 +1707,7 @@
    "hit": true,
    "ok": false,
    "why": "числа вне документа",
-   "answer": "Чтобы узнать стоимость почтовой пересылки, используйте калькулятор Почты России, введя индексы отправителя (216400) и получателя, вес и размеры посылки (BeautyFlora).",
+   "answer": "Чтобы узнать стоимость почтовой пересылки, используйте калькулятор Почты России, введя индексы отправителя (216400) и получателя, вес и размеры посылки (example).",
    "top": [
     "page:dostavka-i-oplata:1",
     "page:voprosy-i-otvety:2",
@@ -1752,7 +1752,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка (Вопросы-ответы, Цветы почтой BeautyFlora).",
+   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка (Вопросы-ответы, Цветы почтой example).",
    "top": [
     "page:kak-my-rabotaem:0",
     "page:voprosy-i-otvety:6",
@@ -1767,11 +1767,11 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Для регистрации нажмите «Войти» в правом верхнем углу, затем выберите «Регистрация» (источник: [Вопросы-ответы, Цветы почтой BeautyFlora]).",
+   "answer": "Для регистрации нажмите «Войти» в правом верхнем углу, затем выберите «Регистрация» (источник: [Вопросы-ответы, Цветы почтой example]).",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:0",
     "page:voprosy-i-otvety:6",
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
     "page:kak-posmotret-svoi-zakazy:1",
     "page:instrukcija-polzovatelja:0"
    ]
@@ -1827,7 +1827,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "С апреля по ноябрь, с учётом погоды (Источник: \"Часто задаваемые вопросы | BeautyFlora — ответы на все вопросы\").",
+   "answer": "С апреля по ноябрь, с учётом погоды (Источник: \"Часто задаваемые вопросы | example — ответы на все вопросы\").",
    "top": [
     "page:instrukcija-polzovatelja:4",
     "page:dostavka-i-oplata:1",
@@ -1848,7 +1848,7 @@
     "page:politika-konfidencialnosti:3",
     "page:politika-konfidencialnosti:0",
     "page:politika-konfidencialnosti:4",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0"
+    "page:podpishi-na-novosti-sajta-exampleru:0"
    ]
   },
   {
@@ -1875,7 +1875,7 @@
    "answer": "Информация о времени согласования заказа не указана (в предоставленных фрагментах).",
    "top": [
     "page:inphormacija-o-magazine:4",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:3",
+    "page:otzyvy-pokupatelej-example-2018-god:3",
     "page:kak-my-rabotaem:4",
     "page:politika-konfidencialnosti:3",
     "page:politika-konfidencialnosti:4"
@@ -1887,7 +1887,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "ФИО, адрес с индексом, телефон, email (Вопросы-ответы, Цветы почтой BeautyFlora)",
+   "answer": "ФИО, адрес с индексом, телефон, email (Вопросы-ответы, Цветы почтой example)",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:4",
     "page:politika-konfidencialnosti:2",
@@ -1917,7 +1917,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Оплата производится переводом на карту коллекционера (Инструкция пользователя сайта beautyflora).",
+   "answer": "Оплата производится переводом на карту коллекционера (Инструкция пользователя сайта example).",
    "top": [
     "page:kak-my-rabotaem:1",
     "page:chasto-zadavaemye-voprosy:0",
@@ -1932,7 +1932,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "До 14 дней (Упаковка растений | интернет-магазин растений BeautyFlora).",
+   "answer": "До 14 дней (Упаковка растений | интернет-магазин растений example).",
    "top": [
     "page:upakovka-rastenij:5",
     "page:upakovka-rastenij:6",
@@ -1947,10 +1947,10 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Восстановите пароль через страницу сброса пароля, указав email. (Источник: [Логин и пароль для сайта BeautyFlora])",
+   "answer": "Восстановите пароль через страницу сброса пароля, указав email. (Источник: [Логин и пароль для сайта example])",
    "top": [
-    "page:login-i-parol-dlya-sajta-beautyflora:2",
-    "page:login-i-parol-dlya-sajta-beautyflora:1",
+    "page:login-i-parol-dlya-sajta-example:2",
+    "page:login-i-parol-dlya-sajta-example:1",
     "page:kak-posmotret-svoi-zakazy:1",
     "page:sluzhba-zaboty:3",
     "page:kak-posmotret-svoi-zakazy:5"
@@ -1962,12 +1962,12 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "В среднем от 3 до 14 дней (информация о магазине Цветы почтой BeautyFlora).",
+   "answer": "В среднем от 3 до 14 дней (информация о магазине Цветы почтой example).",
    "top": [
     "page:inphormacija-o-magazine:4",
     "page:dostavka-i-oplata:4",
     "page:dostavka-i-oplata:0",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:3",
+    "page:otzyvy-pokupatelej-example-2018-god:3",
     "page:voprosy-i-otvety:1"
    ]
   },
@@ -1981,7 +1981,7 @@
    "top": [
     "page:inphormacija-o-magazine:4",
     "page:voprosy-i-otvety:1",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:3",
+    "page:otzyvy-pokupatelej-example-2018-god:3",
     "page:dostavka-i-oplata:0",
     "page:kak-my-rabotaem:4"
    ]
@@ -1992,7 +1992,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка. Сообщать об оплате обязательно (источник: [Вопросы-ответы, Цветы почтой | BeautyFlora]).",
+   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка. Сообщать об оплате обязательно (источник: [Вопросы-ответы, Цветы почтой | example]).",
    "top": [
     "page:voprosy-i-otvety:2",
     "page:chasto-zadavaemye-voprosy-2:2",
@@ -2011,9 +2011,9 @@
    "top": [
     "page:kak-sdelat-zakaz:1",
     "page:inphormacija-o-magazine:2",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:0",
+    "page:otzyvy-pokupatelej-example-2015-god:0",
     "page:chasto-zadavaemye-voprosy-2:2",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:3"
+    "page:otzyvy-pokupatelej-example-2015-god:3"
    ]
   },
   {
@@ -2022,7 +2022,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка (Вопросы-ответы, Цветы почтой | BeautyFlora).",
+   "answer": "Оплата производится напрямую коллекционеру, обычно переводом на карту Сбербанка или другого банка (Вопросы-ответы, Цветы почтой | example).",
    "top": [
     "page:chasto-zadavaemye-voprosy:0",
     "page:kak-my-rabotaem:5",
@@ -2037,11 +2037,11 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Комнатные растения, садовые растения, фиалки, хосты, хойю, пролески, гортензии, ахименесы (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora; Отзывы покупателей).",
+   "answer": "Комнатные растения, садовые растения, фиалки, хосты, хойю, пролески, гортензии, ахименесы (Информация о магазине коллекционеров растений Цветы почтой example; Отзывы покупателей).",
    "top": [
     "page:kak-sdelat-zakaz-ch-1:0",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:2",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:1",
+    "page:otzyvy-pokupatelej-example-2018-god:2",
+    "page:otzyvy-pokupatelej-example-2015-god:1",
     "page:inphormacija-o-magazine:3",
     "page:akciya-fotootchet-v-socsetyax:1"
    ]
@@ -2052,7 +2052,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "Оплата производится напрямую коллекционеру — обычно переводом на карту Сбербанка или другого банка (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora).",
+   "answer": "Оплата производится напрямую коллекционеру — обычно переводом на карту Сбербанка или другого банка (Информация о магазине коллекционеров растений Цветы почтой example).",
    "top": [
     "page:kak-my-rabotaem:1",
     "page:kak-sdelat-zakaz:2",
@@ -2067,12 +2067,12 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "ФИО получателя, точный адрес с индексом, контактный телефон, email (источник: [Вопросы-ответы, Цветы почтой BeautyFlora]).",
+   "answer": "ФИО получателя, точный адрес с индексом, контактный телефон, email (источник: [Вопросы-ответы, Цветы почтой example]).",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:4",
     "page:oplata:2",
     "page:instrukcija-polzovatelja:2",
-    "page:login-i-parol-dlya-sajta-beautyflora:3",
+    "page:login-i-parol-dlya-sajta-example:3",
     "page:voprosy-i-otvety:2"
    ]
   },
@@ -2082,10 +2082,10 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Используйте функцию сброса пароля на сайте — введите email, получите ссылку для сброса (источник: [Логин и пароль для сайта BeautyFlora]).",
+   "answer": "Используйте функцию сброса пароля на сайте — введите email, получите ссылку для сброса (источник: [Логин и пароль для сайта example]).",
    "top": [
-    "page:login-i-parol-dlya-sajta-beautyflora:1",
-    "page:login-i-parol-dlya-sajta-beautyflora:2",
+    "page:login-i-parol-dlya-sajta-example:1",
+    "page:login-i-parol-dlya-sajta-example:2",
     "page:sluzhba-zaboty:3",
     "page:kak-posmotret-svoi-zakazy:1",
     "page:chasto-zadavaemye-voprosy-2:5"
@@ -2097,7 +2097,7 @@
    "hit": false,
    "ok": true,
    "why": "ок",
-   "answer": "Факт: Используются прочные двухслойные картонные коробки, пищевая плёнка, мох, бумажные салфетки и наполнители (источник: [Упаковка растений | интернет-магазин растений BeautyFlora]).",
+   "answer": "Факт: Используются прочные двухслойные картонные коробки, пищевая плёнка, мох, бумажные салфетки и наполнители (источник: [Упаковка растений | интернет-магазин растений example]).",
    "top": [
     "page:upakovka-rastenij:0",
     "page:dostavka-i-oplata:0",
@@ -2115,7 +2115,7 @@
    "answer": "22 ноября 2026 года (Политика конфиденциальности).",
    "top": [
     "page:politika-konfidencialnosti:5",
-    "page:login-i-parol-dlya-sajta-beautyflora:6",
+    "page:login-i-parol-dlya-sajta-example:6",
     "page:kak-posmotret-svoi-zakazy:6",
     "page:chasto-zadavaemye-voprosy-2:0",
     "page:pravila-kommentariev:2"
@@ -2127,13 +2127,13 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "3–14 дней (Инструкция пользователя сайта beautyflora).",
+   "answer": "3–14 дней (Инструкция пользователя сайта example).",
    "top": [
     "page:chasto-zadavaemye-voprosy-2:3",
     "page:kak-my-rabotaem:5",
     "page:instrukcija-polzovatelja:3",
     "page:kak-my-rabotaem:3",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:1"
+    "page:otzyvy-pokupatelej-example-2015-god:1"
    ]
   },
   {
@@ -2142,7 +2142,7 @@
    "hit": true,
    "ok": true,
    "why": "ок",
-   "answer": "В течение одного рабочего дня (shop@test.beautyflora.ru).",
+   "answer": "В течение одного рабочего дня (owner@example.ru).",
    "top": [
     "page:pravila-kommentariev:1",
     "page:pravila-kommentariev:2",
@@ -2193,7 +2193,7 @@
     "page:oplata:0",
     "page:oplata:1",
     "page:kak-sdelat-zakaz:2",
-    "page:login-i-parol-dlya-sajta-beautyflora:4"
+    "page:login-i-parol-dlya-sajta-example:4"
    ]
   },
   {
@@ -2219,11 +2219,11 @@
    "why": "ок",
    "answer": "18 000 руб (фрагмент 1)",
    "top": [
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
-    "page:login-i-parol-dlya-sajta-beautyflora:3",
+    "page:login-i-parol-dlya-sajta-example:4",
+    "page:login-i-parol-dlya-sajta-example:3",
     "page:fotootchet-o-zakaze-404:0",
     "page:oplata:0",
-    "page:login-i-parol-dlya-sajta-beautyflora:1"
+    "page:login-i-parol-dlya-sajta-example:1"
    ]
   },
   {
@@ -2622,8 +2622,8 @@
    "top": [
     "product:4008",
     "product:4465",
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:5",
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
+    "page:otzyvy-pokupatelej-example-2019-god:5",
+    "page:login-i-parol-dlya-sajta-example:4",
     "product:4545"
    ]
   },
@@ -2892,7 +2892,7 @@
    "top": [
     "product:2576",
     "page:voprosy-i-otvety:1",
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:2",
+    "page:otzyvy-pokupatelej-example-2019-god:2",
     "product:2462",
     "product:2082"
    ]
@@ -3013,8 +3013,8 @@
     "product:3483",
     "product:3381",
     "product:3509",
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:2",
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:3"
+    "page:otzyvy-pokupatelej-example-2019-god:2",
+    "page:otzyvy-pokupatelej-example-2019-god:3"
    ]
   },
   {
@@ -3041,7 +3041,7 @@
    "answer": "ir517fil (Фиалка ЛЕ-Сюрприз Зимы)",
    "top": [
     "product:3451",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:0",
+    "page:otzyvy-pokupatelej-example-2018-god:0",
     "product:3569",
     "product:2070",
     "product:2616"

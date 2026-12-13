@@ -102,8 +102,8 @@
     "product:2280",
     "product:2188",
     "product:4713",
-    "page:login-i-parol-dlya-sajta-beautyflora:4",
-    "page:otzyvy-pokupatelej-beautyflora-2019-god:5"
+    "page:login-i-parol-dlya-sajta-example:4",
+    "page:otzyvy-pokupatelej-example-2019-god:5"
    ],
    "sec": 0.39
   },
@@ -573,7 +573,7 @@
    "i": 40,
    "q": "В каком регионе находится указанный индекс?",
    "hit": false,
-   "answer": "Факт: Индекс находится в Смоленской области (источник: [Вопросы и ответы, Цветы почтой | BeautyFlora]).",
+   "answer": "Факт: Индекс находится в Смоленской области (источник: [Вопросы и ответы, Цветы почтой | example]).",
    "ctx_ids": [
     "page:oplata:2",
     "page:kak-posmotret-svoi-zakazy:1",
@@ -587,7 +587,7 @@
    "i": 41,
    "q": "На какой e-mail нужно отправить претензию по качеству?",
    "hit": true,
-   "answer": "Факт: Претензию по качеству нужно отправить на e-mail irina@beautyflora.ru. (Претензии по качеству)",
+   "answer": "Факт: Претензию по качеству нужно отправить на e-mail owner@example.ru. (Претензии по качеству)",
    "ctx_ids": [
     "page:pretenzii-po-kachestvu:2",
     "page:pretenzii-po-kachestvu:1",
@@ -601,7 +601,7 @@
    "i": 42,
    "q": "Как посмотреть свои заказы?",
    "hit": true,
-   "answer": "Чтобы посмотреть свои заказы в интернет-магазине BeautyFlora, необходимо войти в личный кабинет, используя свой логин и пароль, а затем перейти в раздел \"Мои заказы\" (источник: [Как посмотреть свои заказы в интернет-магазине BeautyFlora]).",
+   "answer": "Чтобы посмотреть свои заказы в интернет-магазине example, необходимо войти в личный кабинет, используя свой логин и пароль, а затем перейти в раздел \"Мои заказы\" (источник: [Как посмотреть свои заказы в интернет-магазине example]).",
    "ctx_ids": [
     "page:kak-posmotret-svoi-zakazy:7",
     "page:kak-posmotret-svoi-zakazy:1",
@@ -643,7 +643,7 @@
    "i": 46,
    "q": "Как отследить заказ?",
    "hit": true,
-   "answer": "Короткий ответ: Номер посылки присылают письмом после отправки, и его можно отследить на сайте Почты России (источник: [Часто задаваемые вопросы | BeautyFlora — ответы на все вопросы]).",
+   "answer": "Короткий ответ: Номер посылки присылают письмом после отправки, и его можно отследить на сайте Почты России (источник: [Часто задаваемые вопросы | example — ответы на все вопросы]).",
    "ctx_ids": [
     "page:chasto-zadavaemye-voprosy:0",
     "page:sluzhba-zaboty:0",
@@ -657,13 +657,13 @@
    "i": 47,
    "q": "Какой подарок получила Валентина Кашина?",
    "hit": true,
-   "answer": "Валентина Кашина получила подарок (отзывы покупателей BeautyFlora 2017 год).",
+   "answer": "Валентина Кашина получила подарок (отзывы покупателей example 2017 год).",
    "ctx_ids": [
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:2",
+    "page:otzyvy-pokupatelej-example-2018-god:2",
     "page:fotootchet-o-zakaze-1080:0",
-    "page:otzyvy-pokupatelej-beautyflora-2017-god:10",
+    "page:otzyvy-pokupatelej-example-2017-god:10",
     "page:fotootchet-o-zakaze-1156:0",
-    "page:otzyvy-pokupatelej-beautyflora-2020-god:1"
+    "page:otzyvy-pokupatelej-example-2020-god:1"
    ],
    "sec": 0.36
   },
@@ -683,13 +683,13 @@
   },
   {
    "i": 50,
-   "q": "Как подписаться на новости сайта Beautyflora.ru?",
+   "q": "Как подписаться на новости сайта example.ru?",
    "hit": true,
-   "answer": "Чтобы подписаться на новости сайта Beautyflora.ru, нужно зарегистрироваться или войти в Личный кабинет, затем найти раздел \"Подписка на рассылку\" и подтвердить подписку по ссылке, отправленной на почту (источник: фрагмент 1).",
+   "answer": "Чтобы подписаться на новости сайта example.ru, нужно зарегистрироваться или войти в Личный кабинет, затем найти раздел \"Подписка на рассылку\" и подтвердить подписку по ссылке, отправленной на почту (источник: фрагмент 1).",
    "ctx_ids": [
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:1",
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:1",
     "page:karta-sajta:0",
     "page:karta-sajta:1"
    ],
@@ -713,7 +713,7 @@
    "i": 52,
    "q": "Сколько лет команда коллекционеров занимается выращиванием растений?",
    "hit": true,
-   "answer": "Команда коллекционеров занимается выращиванием растений более 15 лет (источник: [Информация о магазине коллекционеров растений Цветы почтой BeautyFlora]).",
+   "answer": "Команда коллекционеров занимается выращиванием растений более 15 лет (источник: [Информация о магазине коллекционеров растений Цветы почтой example]).",
    "ctx_ids": [
     "page:inphormacija-o-magazine:0",
     "page:inphormacija-o-magazine:4",
@@ -727,13 +727,13 @@
    "i": 53,
    "q": "Как войти в личный кабинет?",
    "hit": true,
-   "answer": "Чтобы войти в личный кабинет, перейдите на страницу авторизации, введите логин (адрес электронной почты) и пароль, затем нажмите кнопку «Войти» (источник: [Логин и пароль для сайта BeautyFlora]).",
+   "answer": "Чтобы войти в личный кабинет, перейдите на страницу авторизации, введите логин (адрес электронной почты) и пароль, затем нажмите кнопку «Войти» (источник: [Логин и пароль для сайта example]).",
    "ctx_ids": [
-    "page:login-i-parol-dlya-sajta-beautyflora:0",
+    "page:login-i-parol-dlya-sajta-example:0",
     "page:kak-posmotret-svoi-zakazy:1",
     "page:kak-posmotret-svoi-zakazy:0",
     "page:kak-posmotret-svoi-zakazy:4",
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0"
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0"
    ],
    "sec": 0.58
   },
@@ -747,7 +747,7 @@
     "page:sluzhba-zaboty:0",
     "page:otzyvy-pokupatelej:0",
     "page:kak-posmotret-svoi-zakazy:6",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:5"
+    "page:otzyvy-pokupatelej-example-2015-god:5"
    ],
    "sec": 0.33
   },
@@ -781,15 +781,15 @@
   },
   {
    "i": 57,
-   "q": "Сколько писем в неделю присылает Beautyflora?",
+   "q": "Сколько писем в неделю присылает example?",
    "hit": true,
-   "answer": "Beautyflora присылает 1-2 письма в неделю (источник: фрагмент с новостями сайта).",
+   "answer": "example присылает 1-2 письма в неделю (источник: фрагмент с новостями сайта).",
    "ctx_ids": [
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:0",
     "page:inphormacija-o-magazine:4",
     "page:voprosy-i-otvety:1",
     "page:voprosy-i-otvety:7",
-    "page:otzyvy-pokupatelej-beautyflora-2018-god:2"
+    "page:otzyvy-pokupatelej-example-2018-god:2"
    ],
    "sec": 0.39
   },
@@ -797,10 +797,10 @@
    "i": 58,
    "q": "Как подписаться на новости магазина?",
    "hit": false,
-   "answer": "Подпишитесь на рассылку через Личный кабинет на сайте Beautyflora.ru, где вам придет подтверждающее письмо на почту (источник: [Как подписаться на новости сайта Beautyflora.ru?]).",
+   "answer": "Подпишитесь на рассылку через Личный кабинет на сайте example.ru, где вам придет подтверждающее письмо на почту (источник: [Как подписаться на новости сайта example.ru?]).",
    "ctx_ids": [
-    "page:kak-podpisatsya-na-novosti-sajta-beautyflora-ru:0",
-    "page:podpishi-na-novosti-sajta-beautyfloraru:0",
+    "page:kak-podpisatsya-na-novosti-sajta-example-ru:0",
+    "page:podpishi-na-novosti-sajta-exampleru:0",
     "page:karta-sajta:0",
     "page:kak-posmotret-svoi-zakazy:7",
     "page:voprosy-i-otvety:6"
@@ -814,8 +814,8 @@
    "answer": "2026 год (фрагмент: [Отзывы покупателей] Отзывы покупателей)",
    "ctx_ids": [
     "page:sluzhba-zaboty:2",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:0",
-    "page:otzyvy-pokupatelej-beautyflora-2015-god:3",
+    "page:otzyvy-pokupatelej-example-2015-god:0",
+    "page:otzyvy-pokupatelej-example-2015-god:3",
     "page:kak-napisat-otzyv:1",
     "page:sluzhba-zaboty:3"
    ],
@@ -823,9 +823,9 @@
   },
   {
    "i": 60,
-   "q": "Какой сайт магазина BeautyFlora?",
+   "q": "Какой сайт магазина example?",
    "hit": false,
-   "answer": "Сайт магазина — BeautyFlora.ru (Информация о магазине коллекционеров растений Цветы почтой BeautyFlora).",
+   "answer": "Сайт магазина — example.ru (Информация о магазине коллекционеров растений Цветы почтой example).",
    "ctx_ids": [
     "page:akcii-i-konkursy:0",
     "page:voprosy-i-otvety:6",

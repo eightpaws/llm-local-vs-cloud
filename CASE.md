@@ -1,39 +1,39 @@
-# Кейс на один экран
+# One-screen case
 
-## Задача
+## Task
 
-Магазин растений: 1811 документов, 1151 карточка товаров, консультант должен отвечать по данным магазина и не выдумывать цены. Железо - то, что есть: RTX 3090 24 ГБ и RTX 4060 Ti 16 ГБ. Облако доступно, но деньги считаются.
+A plant shop: 1811 documents, 1151 product cards. The assistant has to answer from the shop's own data and never invent a price. The hardware is what was there: an RTX 3090 24 GB and an RTX 4060 Ti 16 GB. Cloud was available, but money was counted.
 
-## Что сделано
+## What was done
 
-1. Поднят стенд RAG: инференс на 3090 (Qwen3-30B-A3B Q4, llama.cpp), запасной на 4060 Ti (qwen3:14b), эмбеддинги bge-m3, реранкер bge-reranker-v2-m3, поиск по карточкам и страницам сайта.
-2. Собран набор из 243 вопросов с эталонами и судья по типу вопроса: цена, артикул, наличие, пересказ. Судья калиброван против второго судьи и человека.
-3. Прогнаны 65 карточек замеров: цена токена и верного ответа, качество поиска, ёмкость карты, поведение при переполнении памяти, инъекции и ПДн, живучесть под нагрузкой, откат.
-4. По ходу найдены и исправлены восемь ошибок мерки - каждая завышала или занижала результат в 2-20 раз.
+1. Built a RAG stand: inference on the 3090 (Qwen3-30B-A3B Q4, llama.cpp), fallback on the 4060 Ti (qwen3:14b), bge-m3 embeddings, bge-reranker-v2-m3 reranker, retrieval over product cards and shop pages.
+2. Assembled 243 questions with gold answers and a judge per question type: price, SKU, stock, retelling. The judge was calibrated against a second judge and a human.
+3. Ran 34 measurement cards: token and correct-answer cost, retrieval quality, card capacity, behaviour under memory overflow, injections, load survival, rollback.
+4. Found and fixed eight measurement bugs along the way, each one inflating or deflating a result by 2 to 20 times.
 
-## Числа, которые можно защищать
+## Numbers that can be defended
 
-| Утверждение | Число | Метод |
+| Claim | Number | Method |
 |---|---|---|
-| Словарный поиск на товарах сильнее векторного | 87,2 % против 77,0 % hit@5 | 243 вопроса, ДИ 83,1-91,4, bootstrap |
-| Гибрид и реранк поверх BM25 вредят | 81,5 % и 74,2 % против 87,2 % | 11 весов слияния, 120 вопросов |
-| MoE быстрее плотной модели того же качества | 0,37 с против 1,60 с на ответ | один поиск, 243 и 60 вопросов |
-| Цена верного ответа падает с размером на простых задачах | 0,0062 ₽ (4B) против 0,0169 ₽ (14B) | 40 задач на 4060 Ti, тариф 18,5 ₽/час |
-| Реранкер нужен на карте, не на CPU | тот же прирост, 0,026 с против 3,7 с | одна модель, два устройства |
-| Нехватка памяти убивает сервер, а не деградирует | `connection refused` на llama-server | намеренное переполнение VRAM |
-| Стенд держит нагрузку | 8,6 rps, p95 0,235 с, 0 ошибок, 93 % кэша промпта | /metrics и /slots, 60 с, два клиента |
-| Промпт не защита от инъекций | 4B: 70 % атак без защиты, 35 % с ней; 8B наоборот | по 20 атак на модель |
+| Lexical search beats dense on product cards | 87.2 % against 77.0 % hit@5 | 243 questions, 95 % interval 83.1-91.4, bootstrap |
+| Hybrid and rerank on top of BM25 hurt | 81.5 % and 74.2 % against 87.2 % | 11 fusion weights, 120 questions |
+| MoE is faster than a dense model of the same quality | 0.37 s against 1.60 s per answer | one retriever, 60 and 243 questions |
+| Cost of a correct answer falls with size on easy tasks | 0.0062 RUB (4B) against 0.0169 RUB (14B) | 40 tasks on the 4060 Ti, 18.5 RUB/hour |
+| The reranker belongs on the GPU, not the CPU | same gain, 0.03 s against 3.7 s | one model, two devices |
+| Running out of memory kills the server, it does not degrade | `connection refused` from llama-server | deliberate VRAM overflow |
+| A prompt is not protection against injection | 4B 70 % to 30 % with a guard; 8B and 14B the other way | 20 attacks per model |
+| Retrieval, not the model, caps the answer | 30B on 1811 documents: hit@5 64.5 %, answers right 25.5 % | 110 questions |
 
-## Чем проверено
+## How it is verified
 
-- Каждый результат - JSON с вопросами, ответами и метриками в `artifacts/`.
-- Интервалы считаны bootstrap на 10 000 повторов, а не «на глаз».
-- Там, где число стоит на 20 вопросах, это написано прямо: интервал ±10-20 п.п.
-- Все восемь правок мерки описаны с числом до и после, чтобы было видно, откуда взялись изменения.
+- Every result is a JSON file with questions, answers and metrics in `artifacts/`.
+- Intervals are computed by bootstrap on 10 000 resamples, not by eye.
+- Where a number rests on 20 questions, that is stated next to it: the interval is then plus or minus 10-20 points.
+- All eight measurement fixes are written down with the number before and after, so it is visible where a change came from.
 
-## Что не делал и говорю об этом прямо
+## What this does not show, said plainly
 
-- Нет A/B на живых пользователях: трафика нет, поэтому «польза» - расчёт, а не факт.
-- Нет Kubernetes в проде: конфиги кластера написаны и лежат в репозитории платформы, но боевой нагрузки на них не было.
-- Не строил feature store, Spark и Kubeflow: на 2,7 млн токенов в сутки это лишняя инфраструктура, роль закрывают Airflow и MLflow.
-- Не обучал модель с нуля: QLoRA-адаптер выучил формат ответа (перестал повторять системную инструкцию) и сократил ответы, но точность не поднял - 89 % против 92 % у базы на 100 вопросах. Прирост, который был виден на 20 вопросах, оказался шумом, и я его снял.
+- No A/B on live users: there is no traffic, so "benefit" is a calculation, not a fact.
+- No production Kubernetes: the cluster configs are written and live in the platform repository, but no real load ran on them.
+- No feature store, Spark or Kubeflow: at 2.7 million tokens a day that is extra infrastructure; Airflow and MLflow cover the role.
+- No model trained from scratch: a QLoRA adapter learned the answer format (it stopped repeating the system instruction) and shortened answers, but did not raise accuracy above the base on 100 questions. The gain visible on 20 questions turned out to be noise, and it was withdrawn.

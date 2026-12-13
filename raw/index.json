@@ -43,8 +43,8 @@
  },
  {
   "id": "LL-08",
-  "title": "A cloud model answered the same 40 questions for 0.56 kopecks each",
+  "title": "Cloud against local on the same 40 facts: 97.5 % against 95.0 %, and 15 times the latency",
   "result_type": "mixed",
-  "verdict": "Cloud and the smallest local build cost within 10 % per answer at this volume; the cloud wins on latency and setup effort, not on price."
+  "verdict": "Equal quality one answer apart, the card fifteen times faster, the cloud 25 % cheaper per correct answer at this volume: choose on latency and on where the data may live."
  }
 ]

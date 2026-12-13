@@ -94,6 +94,9 @@ for path in sorted(RAW.glob("*.json")):
 for path in list(ROOT.rglob("*.md")) + list(ROOT.rglob("*.json")):
     if ".git" in path.parts or path.parent in (RAW, ROOT / "raw" / "attempts"):
         continue
+    if path.name.endswith(".ru.md"):
+        # russian entry points for a russian employer; the cards stay English
+        continue
     text = path.read_text(encoding="utf-8", errors="ignore")
     hit = CYR.search(text)
     if hit:

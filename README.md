@@ -1,6 +1,8 @@
 # Local LLM measurements: own GPUs against cloud
 
-Engineering measurements taken on two home GPUs. Every number below was produced by a run on a real corpus, and the run itself is in `artifacts/` as JSON: questions, answers, latencies, memory.
+Russian: [README.ru.md](README.ru.md) · [CASE.ru.md](CASE.ru.md)
+
+Engineering measurements taken on two home GPUs. Every number below was produced by a run on a real corpus, and the run itself is in `raw/runs/` as JSON: questions, answers, latencies, memory.
 
 The point was not to try models. It was to answer the questions an interviewer or a client actually asks: what does a correct answer cost, where is the card's limit, what breaks under load, which retrieval works on product cards, can a judge be trusted, and what happens when memory runs out.
 
@@ -19,7 +21,7 @@ Closed experiments: **8** - 2 positive, 2 mixed, 4 negative.
 | [LL-05](results/LL-05.md) | Running out of VRAM kills the server on the 3090 and swaps the model on the 4060 | **Negative.** ollama evicts the first model and serves the second, llama-server dies with connection refused: memory pressure is a design constraint, not an error to handle. |
 | [LL-06](results/LL-06.md) | A guard prompt made injection worse on two builds out of three | **Negative.** The same guard helped a 4B build by 40 points and hurt 8B and 14B by 15 and 25: a guard prompt is an experiment per model, not a control. |
 | [LL-07](results/LL-07.md) | A QLoRA adapter fixed the answer format and moved accuracy nowhere | **Negative.** The adapter stopped the model echoing the instruction and shortened answers, and raised no correctness on 100 questions; the gain seen on 20 was noise. |
-| [LL-08](results/LL-08.md) | A cloud model answered the same 40 questions for 0.56 kopecks each | **Mixed.** Cloud and the smallest local build cost within 10 % per answer at this volume; the cloud wins on latency and setup effort, not on price. |
+| [LL-08](results/LL-08.md) | Cloud against local on the same 40 facts: 97.5 % against 95.0 %, and 15 times the latency | **Mixed.** Equal quality one answer apart, the card fifteen times faster, the cloud 25 % cheaper per correct answer at this volume: choose on latency and on where the data may live. |
 
 
 ## The rig

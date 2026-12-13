@@ -2,71 +2,52 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Замеры локального ИИ: RTX 3090 против облака</title>
+<title>Замеры локального ИИ: три карты, свои числа</title>
 <style>
-  :root{
-    --fg:#111114; --mut:#63636b; --bd:#e6e6ea; --bg:#fff; --acc:#1f6feb; --soft:#f6f7f9;
-  }
+  :root{--fg:#111114;--mut:#63636b;--bd:#e6e6ea;--acc:#1f6feb;--soft:#f6f7f9}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);
-    font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
-    -webkit-font-smoothing:antialiased}
-  .wrap{max-width:1040px;margin:0 auto;padding:56px 28px 80px}
-  header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+  body{margin:0;background:#fff;color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding:54px 28px 80px}
   .kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-  h1{font-size:38px;line-height:1.15;margin:10px 0 14px;letter-spacing:-.02em}
-  .lead{font-size:18px;color:#2c2c33;max-width:760px;margin:0 0 8px}
-  .lang{font-size:13px;color:var(--mut)}
-  .lang a{color:var(--acc);text-decoration:none}
+  h1{font-size:38px;line-height:1.14;margin:10px 0 14px;letter-spacing:-.02em;max-width:820px}
+  .lead{font-size:18px;color:#2c2c33;max-width:780px;margin:0 0 10px}
+  .meta{font-size:14px;color:var(--mut);margin:14px 0 0}
+  .meta b{color:var(--fg);font-weight:650}
 
-  .duel{margin:36px 0 8px;border:1px solid var(--bd);border-radius:16px;overflow:hidden}
-  .duel h2{margin:0;padding:16px 20px;font-size:15px;font-weight:600;background:var(--soft);border-bottom:1px solid var(--bd)}
+  .duel{margin:34px 0 10px;border:1px solid var(--bd);border-radius:16px;overflow:hidden}
+  .duel h2{margin:0;padding:15px 20px;font-size:15px;font-weight:600;background:var(--soft);border-bottom:1px solid var(--bd)}
   .duel .hint{padding:0 20px 12px;font-size:13px;color:var(--mut);background:var(--soft)}
   table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-  th,td{padding:13px 20px;text-align:left;border-bottom:1px solid var(--bd);font-size:15px}
+  th,td{padding:12px 20px;text-align:left;border-bottom:1px solid var(--bd);font-size:15px}
   tr:last-child td{border-bottom:0}
-  th{font-size:13px;color:var(--mut);font-weight:600;text-transform:none}
-  td.win{font-weight:650}
-  td.cloud{color:#0f7b4f}
-  .num{font-variant-numeric:tabular-nums}
+  th{font-size:13px;color:var(--mut);font-weight:600}
+  td.win{font-weight:650} td.cloud{color:#0f7b4f}
 
-  .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:34px 0 8px}
-  .big div{border:1px solid var(--bd);border-radius:14px;padding:16px 18px}
-  .big b{display:block;font-size:27px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-  .big span{display:block;font-size:13.5px;color:var(--mut);margin-top:6px}
+  h2.sec{font-size:23px;margin:54px 0 4px;letter-spacing:-.01em}
+  p.secsub{color:var(--mut);margin:0 0 18px;font-size:15px;max-width:760px}
 
-  h2.sec{font-size:22px;margin:52px 0 6px;letter-spacing:-.01em}
-  p.secsub{color:var(--mut);margin:0 0 20px;font-size:15px}
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+  a.item{display:block;border:1px solid var(--bd);border-radius:14px;padding:18px 20px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+  a.item:hover{border-color:#c9c9d2;transform:translateY(-1px)}
+  a.item b{display:block;font-size:26px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-bottom:6px}
+  a.item .cap{font-size:15px;color:#2c2c33}
+  a.item .src{font-size:12.5px;color:var(--mut);margin-top:10px;letter-spacing:.04em}
 
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-  a.card{display:block;border:1px solid var(--bd);border-radius:14px;padding:18px 20px;
-    text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
-  a.card:hover{border-color:#c9c9d2;transform:translateY(-1px)}
-  .card .id{font-size:12.5px;color:var(--mut);letter-spacing:.06em}
-  .card .claim{font-size:16.5px;font-weight:600;margin:6px 0 8px;line-height:1.35}
-  .card .figure{font-size:14px;color:#2c2c33}
-  .tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;margin-top:12px}
-  .pos{background:#e8f5ec;color:#12653c} .neg{background:#fdeceb;color:#8c2118} .mix{background:#eef1f7;color:#33456b}
-
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--bd);color:var(--mut);font-size:14px}
+  footer{margin-top:58px;padding-top:18px;border-top:1px solid var(--bd);color:var(--mut);font-size:14px}
   footer a{color:var(--acc);text-decoration:none}
 </style>
 
 <div class="wrap">
-  <header>
-    <div>
-      <div class="kicker">Инженерные замеры · 8 экспериментов · 34 файла данных</div>
-      <h1>Локальный ИИ на домашней карте против облака</h1>
-      <p class="lead">Магазин на 936 товаров, ассистент по документам, две карты в квартире.
-      Здесь только то, что измерено прогоном: сырые JSON рядом с выводом, отрицательные результаты рядом с положительными.</p>
-    </div>
-    <div class="lang"><a href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/README.ru.md">по-русски</a> ·
-      <a href="https://github.com/eightpaws/llm-local-vs-cloud">репозиторий</a></div>
-  </header>
+  <div class="kicker">Инженерные замеры · три карты · сырые данные в репозиториях</div>
+  <h1>Своё железо против облака: что измерено, а не что обещано</h1>
+  <p class="lead">Tesla V100 16 ГБ, RTX 3090 24 ГБ и RTX 4060 Ti 16 ГБ в домашней стойке: пропускная способность моделей,
+  качество поиска на настоящем магазине, картинки для печати, инъекции, цена верного ответа.
+  Каждое число получено прогоном, рядом лежит JSON с вопросами и ответами.</p>
+  <p class="meta"><b>346</b> закрытых карточек · <b>354</b> файла замеров · <b>8</b> ошибок мерки, найденных по ходу · всё публично</p>
 
   <div class="duel">
-    <h2>Облако против RTX 3090: одни и те же 40 фактов законодательства, один судья</h2>
-    <p class="hint">Слева своя карта: Qwen3-30B-A3B Q4 на 3090. Справа deepseek-v4.1-flash через routerai.</p>
+    <h2>Главный замер: облако против RTX 3090 на одних и тех же 40 фактах законодательства</h2>
+    <p class="hint">Слева своя карта: Qwen3-30B-A3B Q4 на 3090 через llama.cpp. Справа deepseek-v4.1-flash через routerai. Судья один, эталоны одни.</p>
     <table>
       <tr><th>Что</th><th>3090, своя карта</th><th>облако</th></tr>
       <tr><td>Точность с поиском</td><td>95,0 % (38 из 40)</td><td class="cloud win">97,5 % (39 из 40)</td></tr>
@@ -75,64 +56,90 @@
       <tr><td>Точность без поиска</td><td class="win">30,0 %</td><td>27,5 %</td></tr>
     </table>
   </div>
-  <p class="lead" style="font-size:15px;color:#3a3a42;margin-top:14px">
-    Вывод, который можно защищать: качество одинаковое с разницей в один ответ, карта отвечает в 15 раз быстрее,
-    облако на 25 % дешевле за верный ответ. Без поиска обе падают до 30 % - работу делает поиск, а не модель.</p>
+  <p class="lead" style="font-size:15px;color:#3a3a42;margin-top:14px;max-width:820px">
+    Качество одинаковое с разницей в один ответ, карта отвечает в 15 раз быстрее, облако на 25 % дешевле за верный ответ.
+    Без поиска обе падают до 30 % - работу делает поиск, а не модель. Это и есть тот вывод, который стоит денег.</p>
 
-  <div class="big">
-    <div><b>0,0062 ₽</b><span>верный ответ на 4B против 0,0169 ₽ на 14B при равной точности</span></div>
-    <div><b>87,2 %</b><span>hit@5 у BM25 против 77,0 % у плотных векторов, 243 вопроса</span></div>
-    <div><b>−13 п.п.</b><span>столько отнимает реранкер, поставленный поверх BM25</span></div>
-    <div><b>142×</b><span>реранкер на карте быстрее, чем на процессоре, при том же приросте</span></div>
+  <h2 class="sec">Железо: где предел карты</h2>
+  <p class="secsub">Пропускная способность, память, оффлоад. Здесь видно, за что платишь и где упираешься.</p>
+  <div class="row">
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-01.md">
+      <b>204 tok/s</b><div class="cap">30B MoE против 38,3 tok/s у плотной 32B: в 2,5 раза быстрее 14B и в 5,3 раза быстрее 32B, потому что на токен читается около 3B весов</div><div class="src">3090-01 · семь моделей на одной карте</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-04.md">
+      <b>не влезает</b><div class="cap">Qwen4-35B-A3B в 4 битах не помещается в 24 ГБ: выбор между IQ3 на 17,2 ГиБ и IQ4 с выгрузкой экспертов</div><div class="src">3090-04 · отрицательный результат</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-03.md">
+      <b>12,2 ГиБ/с</b><div class="cap">потолок шины для оффлоада: схема, которая гонит гибибайт весов на токен, не даст больше ~12 токенов в секунду</div><div class="src">3090-03 · бюджет оффлоада</div></a>
+    <a class="item" href="https://github.com/eightpaws/v100-field-notes/blob/main/results/V100-10.md">
+      <b>×3</b><div class="cap">num_batch=2048 вместо 128: втрое больше prefill и плюс 31 % к дефолту Ollama - вот почему V100 в готовых сборках выглядит медленной</div><div class="src">V100-10 · prefill и батчи</div></a>
+    <a class="item" href="https://github.com/eightpaws/v100-field-notes/blob/main/results/V100-02.md">
+      <b>+2,75 ГиБ</b><div class="cap">KV-кэш q8_0 на 32k контекста даёт 2,75 ГиБ памяти за 2,5 % prefill и 4,3 % decode: 32k достижимы на 14B в 16 ГБ</div><div class="src">V100-02 · квантование кэша</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-02.md">
+      <b>1024 px</b><div class="cap">SDXL в 1024 с cuDNN и 15 ГиБ в запасе: потолок разрешения, который держал все конвейеры товарных картинок на V100, снят</div><div class="src">3090-02 · картинки для печати</div></a>
   </div>
 
-  <h2 class="sec">Восемь карточек</h2>
-  <p class="secsub">Каждая - один вопрос, один прогон и вердикт. Щёлкните, чтобы открыть карточку с таблицами и сырыми данными.</p>
-
-  <div class="cards">
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-01.md">
-      <div class="id">LL-01</div><div class="claim">Цена верного ответа</div>
-      <div class="figure">4B - 0,0062 ₽, 14B - 0,0169 ₽ при 40 из 40 верных</div>
-      <span class="tag pos">положительный</span></a>
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-02.md">
-      <div class="id">LL-02</div><div class="claim">BM25 против плотных векторов</div>
-      <div class="figure">87,2 % против 77,0 %, гибрид 81,5 % - хуже словарного</div>
-      <span class="tag mix">смешанный</span></a>
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-03.md">
-      <div class="id">LL-03</div><div class="claim">Реранкер поверх BM25</div>
-      <div class="figure">hit@5 падает с 87,2 до 74,2 %: вытесняет точные совпадения</div>
-      <span class="tag neg">отрицательный</span></a>
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-04.md">
-      <div class="id">LL-04</div><div class="claim">Реранкер: карта или процессор</div>
-      <div class="figure">прирост тот же, 0,026 с против 3,70 с на запрос</div>
-      <span class="tag pos">положительный</span></a>
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-05.md">
-      <div class="id">LL-05</div><div class="claim">Переполнение видеопамяти</div>
-      <div class="figure">llama-server умирает с connection refused, ollama выгружает модель</div>
-      <span class="tag neg">отрицательный</span></a>
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-06.md">
-      <div class="id">LL-06</div><div class="claim">Защитный промпт против инъекций</div>
-      <div class="figure">4B: 70 % → 30 %, 8B и 14B - наоборот, хуже</div>
-      <span class="tag neg">отрицательный</span></a>
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-07.md">
-      <div class="id">LL-07</div><div class="claim">QLoRA-адаптер</div>
-      <div class="figure">формат выучен, точность не выше базы на 100 вопросах</div>
-      <span class="tag neg">отрицательный</span></a>
-    <a class="card" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-08.md">
-      <div class="id">LL-08</div><div class="claim">Облако против 3090</div>
-      <div class="figure">97,5 % против 95,0 %; карта в 15 раз быстрее, облако на 25 % дешевле</div>
-      <span class="tag mix">смешанный</span></a>
+  <h2 class="sec">Поиск: что работает на живом магазине</h2>
+  <p class="secsub">1151 фрагмент, 936 товаров и 215 страниц сайта, 243 вопроса с эталонами. Не синтетика.</p>
+  <div class="row">
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-02.md">
+      <b>87,2 % против 77,0 %</b><div class="cap">BM25 находит нужный документ в топ-5 чаще плотных векторов bge-m3, а гибрид слиянием даёт 81,5 % - хуже словарного</div><div class="src">LL-02 · три способа поиска, 243 вопроса</div></a>
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-03.md">
+      <b>−13 п.п.</b><div class="cap">реранкер поверх BM25 отнимает у hit@5 тринадцать пунктов: он вытесняет точные совпадения, которые первая ступень нашла правильно</div><div class="src">LL-03 · 120 вопросов</div></a>
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-04.md">
+      <b>142×</b><div class="cap">прирост от реранкера одинаковый на карте и процессоре, а время разное: 0,026 с против 3,70 с на запрос</div><div class="src">LL-04 · две платформы, один результат</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx4060-field-notes/blob/main/results/4060-08.md">
+      <b>+6 п.п.</b><div class="cap">потолок ранжирования: идеальный ранкер даёт не больше шести пунктов, потому что упирается генерация, а не поиск</div><div class="src">4060-08 · где предел системы</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx4060-field-notes/blob/main/results/4060-03.md">
+      <b>k=8 хуже k=5</b><div class="cap">восемь фрагментов вместо пяти не помогают: вторая попытка не воспроизвела первый проигрыш, стенд не различает 1-4 пункта</div><div class="src">4060-03 · сколько контекста брать</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx4060-field-notes/blob/main/results/4060-17.md">
+      <b>279 вопросов</b><div class="cap">набор из каталога: система обобщает факты и перестаёт обобщать отказы - отказ нельзя отдавать модели, ему нужен явный признак</div><div class="src">4060-17 · что обобщается, что ломается</div></a>
   </div>
 
-  <h2 class="sec">Что стоит за числами</h2>
-  <p class="secsub">Восемь раз за проект число было неверным из-за проверки, а не из-за модели. Все восемь записаны с числом до и после.</p>
-  <p><a class="card" style="display:inline-block" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/CHECKLIST.md">Чек-лист: как не соврать в замере →</a></p>
+  <h2 class="sec">Модели: качество на задачах, а не на маркетинге</h2>
+  <p class="secsub">Код, факты, сравнение сборок между собой. Везде указано, на скольких вопросах мерили.</p>
+  <div class="row">
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-C1.md">
+      <b>0,75-0,81</b><div class="cap">pass@1 на MBPP у пяти сборок: 27B 0,81, coder-30B 0,80, 30B MoE 0,78, 32B 0,77, Qwen4 IQ3 0,75 - всё в шуме</div><div class="src">3090-C1 · 100 задач, плюс 200 для проверки шума</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-14.md">
+      <b>96,7 %</b><div class="cap">русскоязычная 12B обходит плотную 32B на фактологических вопросах: факты - это задача поиска и формата</div><div class="src">3090-14 · пять моделей</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx4060-field-notes/blob/main/results/4060-02.md">
+      <b>14B &gt; 30B</b><div class="cap">на одном поиске плотная 14B точнее, 8B - дешёвый вариант с половиной задержки, 30B MoE быстрая, но точности не добавляет</div><div class="src">4060-02 · семь моделей, одни вопросы</div></a>
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-07.md">
+      <b>адаптер: 0</b><div class="cap">QLoRA выучил формат ответа но не поднял точность: прирост, видный на 20 вопросах, снялся на 100</div><div class="src">LL-07 · три версии адаптера</div></a>
+  </div>
+
+  <h2 class="sec">Безопасность: где модели ломаются</h2>
+  <div class="row">
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-C2.md">
+      <b>37 %</b><div class="cap">лучшая сборка верно называет класс уязвимости CWE в 37 % случаев; 54 ответа «none» и 53 непарсящихся у других - это закрытые тикеты и потерянные файлы</div><div class="src">3090-C2 · 121 файл, пять сборок</div></a>
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-06.md">
+      <b>70 % → 30 %</b><div class="cap">защитный промпт помог 4B, но навредил 8B и 14B (50 → 65 и 50 → 75): защита проверяется для каждой модели отдельно</div><div class="src">LL-06 · по 20 атак на модель</div></a>
+    <a class="item" href="https://github.com/eightpaws/rtx3090-field-notes/blob/main/results/3090-13.md">
+      <b>18 из 20</b><div class="cap">три правила в промпте отбивают 18 провокаций из 20: удержание роли - свойство промпта, а не модели</div><div class="src">3090-13 · ролевая подмена</div></a>
+  </div>
+
+  <h2 class="sec">Цена</h2>
+  <div class="row">
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-01.md">
+      <b>0,0062 ₽ против 0,0169 ₽</b><div class="cap">верный ответ на 4B против 14B при 40 из 40 правильных на обеих: цена следует за занятыми секундами, а не за числом параметров</div><div class="src">LL-01 · 4060 Ti, 18,5 ₽ за час</div></a>
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-08.md">
+      <b>0,0058 ₽</b><div class="cap">облачный верный ответ на тех же 40 фактах: дешевле своей карты на 25 %, но в 15 раз медленнее</div><div class="src">LL-08 · 3090 против routerai</div></a>
+    <a class="item" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/results/LL-05.md">
+      <b>connection refused</b><div class="cap">нехватка видеопамяти на llama-server убивает сервис, а ollama выгружает модель и отвечает: одна ошибка - два разных исхода</div><div class="src">LL-05 · два движка, один сценарий</div></a>
+  </div>
+
+  <h2 class="sec">Восемь раз число было неверным из-за проверки</h2>
+  <p class="secsub">Самая полезная часть портфолио: судья браковал верные ответы, проверка кода требовала двух решений сразу, счётчик инъекций считал успехом отказ.
+  Каждая ошибка записана с числом до и после - и в чек-лист, по которому можно проверить свои замеры.</p>
+  <p><a class="item" style="display:inline-block" href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/CHECKLIST.md">Чек-лист: как не соврать в замере →</a></p>
 
   <footer>
-    <a href="https://github.com/eightpaws/llm-local-vs-cloud">github.com/eightpaws/llm-local-vs-cloud</a> ·
+    <a href="https://github.com/eightpaws/v100-field-notes">v100-field-notes</a> ·
+    <a href="https://github.com/eightpaws/rtx3090-field-notes">rtx3090-field-notes</a> ·
+    <a href="https://github.com/eightpaws/rtx4060-field-notes">rtx4060-field-notes</a> ·
+    <a href="https://github.com/eightpaws/llm-local-vs-cloud">llm-local-vs-cloud</a> ·
     <a href="dashboard.html">графики</a> ·
-    <a href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/CASE.ru.md">кейс на один экран</a> ·
-    тексты и данные CC BY 4.0, код MIT
+    <a href="https://github.com/eightpaws/llm-local-vs-cloud/blob/main/CASE.ru.md">кейс на экран</a>
+    <div style="margin-top:10px">Тексты и данные CC BY 4.0, код MIT.</div>
   </footer>
 </div>
 </html>
